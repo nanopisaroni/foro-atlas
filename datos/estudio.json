@@ -1,0 +1,173 @@
+{
+ "ediciones": [
+  {
+   "anio": "2018",
+   "asistentes": 180,
+   "correos": 179,
+   "empresas": 151,
+   "actores": 2,
+   "capital": 1,
+   "directorio": 5,
+   "operaciones": 4,
+   "posteriores": 8
+  },
+  {
+   "anio": "2019",
+   "asistentes": 261,
+   "correos": 241,
+   "empresas": 203,
+   "actores": 4,
+   "capital": 0,
+   "directorio": 11,
+   "operaciones": 8,
+   "posteriores": 6
+  },
+  {
+   "anio": "2022",
+   "asistentes": 583,
+   "correos": 135,
+   "empresas": 348,
+   "actores": 5,
+   "capital": 0,
+   "directorio": 7,
+   "operaciones": 9,
+   "posteriores": 5
+  },
+  {
+   "anio": "2023",
+   "asistentes": 431,
+   "correos": 372,
+   "empresas": 311,
+   "actores": 9,
+   "capital": 2,
+   "directorio": 30,
+   "operaciones": 13,
+   "posteriores": 8
+  },
+  {
+   "anio": "2024",
+   "asistentes": 576,
+   "correos": 217,
+   "empresas": 388,
+   "actores": 8,
+   "capital": 1,
+   "directorio": 32,
+   "operaciones": 14,
+   "posteriores": 5
+  },
+  {
+   "anio": "2025",
+   "asistentes": 1041,
+   "correos": 856,
+   "empresas": 716,
+   "actores": 11,
+   "capital": 4,
+   "directorio": 32,
+   "operaciones": 16,
+   "posteriores": 3
+  },
+  {
+   "anio": "2026",
+   "asistentes": 1169,
+   "correos": 1004,
+   "empresas": 831,
+   "actores": 13,
+   "capital": 4,
+   "directorio": 23,
+   "operaciones": 21,
+   "posteriores": 0
+  }
+ ],
+ "inversores": {
+  "total": 58,
+  "con_asistencia": 16,
+  "asistente_antes_de_operar": [
+   {
+    "nombre": "Bio4",
+    "asistio": 2024,
+    "primera_operacion": 2026,
+    "estricto": true
+   },
+   {
+    "nombre": "Grupo Proaco",
+    "asistio": 2024,
+    "primera_operacion": 2024,
+    "estricto": false
+   },
+   {
+    "nombre": "Cámara de Comercio Exterior de Córdoba",
+    "asistio": 2022,
+    "primera_operacion": 2025,
+    "estricto": true
+   },
+   {
+    "nombre": "Kamay Ventures",
+    "asistio": 2023,
+    "primera_operacion": 2024,
+    "estricto": true
+   },
+   {
+    "nombre": "iThink VC",
+    "asistio": 2023,
+    "primera_operacion": 2024,
+    "estricto": true
+   },
+   {
+    "nombre": "Incutex",
+    "asistio": 2019,
+    "primera_operacion": 2022,
+    "estricto": true
+   },
+   {
+    "nombre": "Kalei Ventures",
+    "asistio": 2019,
+    "primera_operacion": 2022,
+    "estricto": true
+   },
+   {
+    "nombre": "Draper Cygnus",
+    "asistio": 2023,
+    "primera_operacion": 2026,
+    "estricto": true
+   },
+   {
+    "nombre": "Meet Capital",
+    "asistio": 2023,
+    "primera_operacion": 2025,
+    "estricto": true
+   },
+   {
+    "nombre": "Agencia Córdoba Innovar y Emprender",
+    "asistio": 2018,
+    "primera_operacion": 2023,
+    "estricto": true
+   },
+   {
+    "nombre": "Alaya Capital",
+    "asistio": 2018,
+    "primera_operacion": 2022,
+    "estricto": true
+   },
+   {
+    "nombre": "Wayra",
+    "asistio": 2019,
+    "primera_operacion": 2025,
+    "estricto": true
+   }
+  ],
+  "antes_estricto": 11,
+  "rondas": {
+   "total": 9,
+   "con_inversor_previo": 6,
+   "monto_total": 46.72500000000001,
+   "monto_con_previo": 19.7,
+   "inversores_unicos": 33,
+   "inversores_en_listas": 10
+  },
+  "timing": {
+   "pre": 5,
+   "post": 6,
+   "n": 17
+  }
+ }
+}

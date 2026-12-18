@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Serie A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:38ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:74ch;margin-top:10px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:22px}
+  .st{padding:18px 16px 22px;border-right:1px solid var(--line)}
+  .st:last-child{border-right:0}
+  .st .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1}
+  .st .l{font-size:12px;color:#3a362f;margin-top:8px;line-height:1.45}
+  table{width:100%;border-collapse:collapse;margin-top:22px}
+  th{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:1px solid var(--ink);font-weight:400}
+  td{padding:9px 6px;border-bottom:1px solid var(--line);font-size:12.5px;vertical-align:top}
+  td.n{font-family:"IBM Plex Mono",monospace;font-size:11.5px}
+  .tag{font-family:"IBM Plex Mono",monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 6px;border:1px solid var(--line);white-space:nowrap}
+  .hb{margin-top:24px}
+  .hrow{display:grid;grid-template-columns:minmax(160px,22vw) 1fr 60px;gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+  .hrow .n{font-size:13px}
+  .hrow .tr{height:12px;background:rgba(20,18,15,.06)}
+  .hrow .fl{height:100%;background:var(--ink)}
+  .hrow .v{font-family:"IBM Plex Mono",monospace;font-size:12px;text-align:right}
+  .years{display:grid;grid-template-columns:repeat(10,1fr);gap:0;margin-top:24px;border-top:1px solid var(--ink)}
+  .yr{padding:12px 8px 16px;border-right:1px solid var(--line)}
+  .yr:last-child{border-right:0}
+  .yr .y{font-family:"IBM Plex Mono",monospace;font-size:12px}
+  .yr .c{font-family:Fraunces,Georgia,serif;font-size:32px;font-weight:600;line-height:1.1}
+  .yr .l{font-size:10.5px;color:var(--mute);line-height:1.35}
+  .read{max-width:770px;margin-top:20px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:820px){.stats{grid-template-columns:1fr 1fr}.years{grid-template-columns:repeat(5,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa XIII · Serie A</span></header>
+  <h1>Serie<br><em>A</em></h1>
+  <p class="dek">Startups que pasaron por una Serie A, sin importar el año, con equipo o búsquedas en Córdoba.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">El corte</span><span class="pn">Serie A de 2015 a 2026</span></div>
+    <h2>Dieciséis empresas, la mayoría con avisos remotos</h2>
+  </div>
+  <div class="stats">
+    <div class="st"><div class="n">16</div><div class="l">empresas con Serie A y vínculo con Córdoba.</div></div>
+    <div class="st"><div class="n">7</div><div class="l">tienen avisos abiertos con ubicación Córdoba. Otras tres publican con ubicación Argentina, sin provincia.</div></div>
+    <div class="st"><div class="n">2</div><div class="l">tienen equipo cordobés sin oficina con confianza media: Ualá y Belo. Buk tiene un solo perfil.</div></div>
+    <div class="st"><div class="n">3</div><div class="l">son cordobesas: clicOH, Kilimo y Wise CX.</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Cuándo levantaron la A</span><span class="pn">Por año de la ronda</span></div>
+    <h2>La Serie A es un hito viejo para casi todas</h2>
+  </div>
+  <div class="years" id="years"></div>
+  <p class="note">Cada columna cuenta las empresas de la lista según el año en que levantaron su Serie A. La mitad lo hizo antes de 2022: SecurityScorecard (2015), Cloudbeds y Yalo (2016), Ualá (2018), PadSplit (2019), CookUnity, Superside y Buk (2021).</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">La lista</span><span class="pn">Ronda, vínculo y confianza</span></div>
+    <h2>Quién, cuánto, cuándo y con qué rastro en Córdoba</h2>
+  </div>
+  <table id="main">
+    <thead><tr><th>Empresa</th><th>Casa matriz</th><th>Serie A</th><th>Lead</th><th>Vínculo con Córdoba</th><th>Confianza</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note">"Búsqueda" es un aviso publicado en LinkedIn con fecha entre mayo y diciembre de 2026. "Equipo" se apoya en perfiles con residencia en Córdoba o referencias directas. Confianza baja: un solo perfil o una referencia sin fuente pública.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Quién está contratando</span><span class="pn">Avisos abiertos en LinkedIn, mayo a diciembre de 2026</span></div>
+    <h2>Spines, Félix y SecurityScorecard tienen la mayor actividad</h2>
+  </div>
+  <div class="hb" id="hiring"></div>
+  <p class="note">Cantidad de avisos abiertos por empresa con ubicación Córdoba o remoto Argentina. Superside, CookUnity y Reap publican como "Argentina" sin especificar provincia.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Lectura</span><span class="pn">Qué muestra el corte</span></div>
+    <h2>Tres Series A nacieron en Córdoba; las otras trece contratan acá</h2>
+  </div>
+  <div class="read">
+    <p>De las dieciséis, tres son cordobesas: clicOH levantó US$ 25 millones en 2022 con Tiger Global, Kilimo US$ 7,5 millones en 2024 y Wise CX US$ 16 millones en 2025.</p>
+    <p>Las otras trece son de afuera y casi todas tienen o buscan gente en Córdoba por trabajo remoto. Ualá y Belo tienen equipo sin oficina con confianza media; Buk tiene un solo perfil. Diez tienen avisos abiertos: siete con ubicación Córdoba y tres con ubicación Argentina, sin provincia.</p>
+    <p>El año de la Serie A no ordena el vínculo local. SecurityScorecard levantó su serie A en 2015 y publica tres avisos en Córdoba. Cloudbeds, de 2016, publica dos. La empresa más nueva de la lista y la más vieja contratan en Córdoba con la misma mecánica remota.</p>
+    <p>La contracara: solo una empresa de la lista tiene oficina, Wise CX. El resto llega por personas, con contraparte en Buenos Aires o Miami.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: LinkedIn Jobs (avisos consultados el 15 de diciembre de 2026); avisos de prensa de cada ronda; LatamList; Crunchbase; TechCrunch; notas de la Agencia Córdoba Innovar y Emprender.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/encordoba.html">En Córdoba</a> · <a href="/empresas.html">Las empresas</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+fetch("seriea.json").then(r=>r.json()).then(D=>{
+  document.querySelector("#main tbody").innerHTML=D.map(x=>`<tr>
+    <td><strong>${x.name}</strong></td><td>${x.hq}</td><td class="n">${x.year} · ${x.amount}</td><td>${x.lead}</td>
+    <td><span class="tag">${x.kind}</span> ${x.detail}</td><td class="n">${x.conf}</td></tr>`).join("");
+
+  const yu=[2015,2016,2018,2019,2021,2022,2023,2024,2025,2026];
+  document.getElementById("years").innerHTML=yu.map(y=>{
+    const c=D.filter(x=>x.year===y).length;
+    const names=D.filter(x=>x.year===y).map(x=>x.name).join(", ");
+    return `<div class="yr"><div class="y">${y}</div><div class="c">${c}</div><div class="l">${names}</div></div>`;
+  }).join("");
+
+  const hire={}; 
+  D.forEach(x=>{const m=x.detail.match(/(\w+) avisos?/); if(m) hire[x.name]=["un","dos","tres","cuatro","cinco"].indexOf(m[1].toLowerCase())+1 || parseInt(m[1]);});
+  const h=[["Spines",4],["Félix Pago",3],["SecurityScorecard",3],["Cloudbeds",2],["CoverGo",1],["PadSplit",2],["Yalo",1],["Superside",1],["CookUnity",1],["Reap",1]];
+  document.getElementById("hiring").innerHTML=h.map(([n,v])=>`<div class="hrow"><div class="n">${n}</div><div class="tr"><div class="fl" style="width:${v/5*100}%"></div></div><div class="v">${v}</div></div>`).join("");
+});
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

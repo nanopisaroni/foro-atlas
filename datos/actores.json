@@ -1,0 +1,1520 @@
+{
+ "actores": [
+  {
+   "nombre": "Gobierno de Córdoba",
+   "corto": "Gobierno de Córdoba",
+   "tipo": "Sector público",
+   "pais": "Argentina",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 6,
+   "ops": [
+    "Cierre del anillo de la Circunvalación de Córdoba capital (17 km nuevos)",
+    "Autovía Punilla (variante Costa Azul–Molinari)",
+    "Autovía Calamuchita (Alta Gracia–Villa Ciudad de América)",
+    "Autopista Ruta Nacional 19 – tramo San Francisco–Córdoba",
+    "Acueducto Interprovincial Santa Fe–Córdoba (Etapa I, Coronda–San Francisco)",
+    "Circunvalación de Río Cuarto (42 km)"
+   ],
+   "capital_sumable_usd_m": 1381.9,
+   "desde": 2019,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Vialidad Provincial",
+   "corto": "Vialidad Provincial",
+   "tipo": "Sector público",
+   "pais": "Argentina",
+   "roles": [
+    "institucion"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Cierre del anillo de la Circunvalación de Córdoba capital (17 km nuevos)"
+   ],
+   "capital_sumable_usd_m": 698.0,
+   "desde": 2019,
+   "hasta": 2019,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Stellantis",
+   "corto": "Stellantis",
+   "tipo": "Corporativo",
+   "pais": "Internacional",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Polo Industrial Córdoba (Ferreyra): nueva familia de pick-ups y planta de motores Multijet 2.2"
+   ],
+   "capital_sumable_usd_m": 385.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Renault",
+   "corto": "Renault",
+   "tipo": "Corporativo",
+   "pais": "Francia",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Renault Santa Isabel: nueva pick-up mediana (Niágara)"
+   ],
+   "capital_sumable_usd_m": 350.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "IFC – Corporación Financiera Internacional (Grupo Banco Mundial)",
+   "corto": "IFC",
+   "tipo": "DFI",
+   "pais": "Global",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "IFC – préstamo vinculado a sostenibilidad a la Provincia de Córdoba (RN 8 / A-005 y circunvalación Río Cuarto)",
+    "Circunvalación de Río Cuarto (42 km)"
+   ],
+   "capital_sumable_usd_m": 300.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": "invitado"
+  },
+  {
+   "nombre": "Caminos de las Sierras",
+   "corto": "Caminos de las Sierras",
+   "tipo": "Empresa pública",
+   "pais": "Argentina",
+   "roles": [
+    "empresa"
+   ],
+   "operaciones": 3,
+   "ops": [
+    "Autovía Punilla (variante Costa Azul–Molinari)",
+    "Autovía Calamuchita (Alta Gracia–Villa Ciudad de América)",
+    "Viaducto (altonivel) Vélez Sársfield – Circunvalación, RN 36"
+   ],
+   "capital_sumable_usd_m": 272.1,
+   "desde": 2024,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "YPF Luz",
+   "corto": "YPF Luz",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Parque Eólico General Levalle"
+   ],
+   "capital_sumable_usd_m": 250.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "CAF – Banco de Desarrollo de América Latina y el Caribe",
+   "corto": "CAF",
+   "tipo": "DFI",
+   "pais": "Regional",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 5,
+   "ops": [
+    "Préstamo CAF – Programa de Infraestructura de Conectividad Vial (autovía alternativa RN 38)",
+    "Préstamo CAF – Rehabilitación Integral del Canal Los Molinos",
+    "Préstamo CAF – Refuncionalización del Sistema de Agua Potable de Córdoba Capital (Etapa I)",
+    "Reversión del Gasoducto Norte (Gasoducto de Integración Federal)",
+    "Autovía Punilla (variante Costa Azul–Molinari)"
+   ],
+   "capital_sumable_usd_m": 130.0,
+   "desde": 2021,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Holcim",
+   "corto": "Holcim",
+   "tipo": "Corporativo",
+   "pais": "Suiza",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Holcim Malagueño: nueva línea integral de clinker y molienda de cemento"
+   ],
+   "capital_sumable_usd_m": 120.0,
+   "desde": 2021,
+   "hasta": 2021,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Aceitera General Deheza",
+   "corto": "Aceitera General Deheza",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor",
+    "socio"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "Promaíz (AGD + Bunge): ampliación de la planta de molienda de maíz",
+    "AGD: relocalización de planta y centro logístico en Laguna Larga"
+   ],
+   "capital_sumable_usd_m": 115.2,
+   "desde": 2024,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Bunge",
+   "corto": "Bunge",
+   "tipo": "Corporativo",
+   "pais": "Internacional",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Promaíz (AGD + Bunge): ampliación de la planta de molienda de maíz"
+   ],
+   "capital_sumable_usd_m": 110.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Promaíz",
+   "corto": "Promaíz",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Promaíz (AGD + Bunge): ampliación de la planta de molienda de maíz"
+   ],
+   "capital_sumable_usd_m": 110.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Bio4",
+   "corto": "Bio4",
+   "tipo": "Empresa",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Bio4 Río Cuarto: ampliación de bioetanol de maíz y captura de CO2"
+   ],
+   "capital_sumable_usd_m": 70.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Grupo Proaco",
+   "corto": "Grupo Proaco",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Distrito Córdoba Shopping – torres DUO (Villa Cabrera)"
+   ],
+   "capital_sumable_usd_m": 50.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "IRSA",
+   "corto": "IRSA",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Distrito Córdoba Shopping – torres DUO (Villa Cabrera)"
+   ],
+   "capital_sumable_usd_m": 50.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Volkswagen",
+   "corto": "Volkswagen",
+   "tipo": "Corporativo",
+   "pais": "Alemania",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Volkswagen Centro Industrial Córdoba: línea de ensamblaje de camiones y buses"
+   ],
+   "capital_sumable_usd_m": 50.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Agencia Córdoba de Inversión y Financiamiento",
+   "corto": "ACIF",
+   "tipo": "Sector público",
+   "pais": "Argentina",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Duplicación Camino San Antonio (RP A-104), Circunvalación–Villa Rivadavia"
+   ],
+   "capital_sumable_usd_m": 48.7,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Chediack",
+   "corto": "Chediack",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "empresa"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Viaducto (altonivel) Vélez Sársfield – Circunvalación, RN 36"
+   ],
+   "capital_sumable_usd_m": 42.1,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Banco de la Provincia de Córdoba",
+   "corto": "Banco de la Provincia de Córdoba",
+   "tipo": "Banca",
+   "pais": "Argentina",
+   "roles": [
+    "financiador",
+    "socio"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "BID Invest – memorando con el Banco de la Provincia de Córdoba para inversiones de impacto",
+    "Polo 52 – expansión Distrito Este (parque industrial y comercial)"
+   ],
+   "capital_sumable_usd_m": 40.0,
+   "desde": 2024,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Polo 52",
+   "corto": "Polo 52",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Polo 52 – expansión Distrito Este (parque industrial y comercial)"
+   ],
+   "capital_sumable_usd_m": 40.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "EPEC",
+   "corto": "EPEC",
+   "tipo": "Empresa pública",
+   "pais": "Argentina",
+   "roles": [
+    "empresa"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "EPEC – 11 proyectos de generación renovable (28,5 MW)"
+   ],
+   "capital_sumable_usd_m": 39.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Grupo Dinosaurio",
+   "corto": "Grupo Dinosaurio",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Parque Solar Deán Funes (Grupo Dinosaurio)"
+   ],
+   "capital_sumable_usd_m": 30.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Aeropuertos Argentina",
+   "corto": "Aeropuertos Argentina",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Aeropuerto Internacional Ambrosio Taravella – ampliación y modernización"
+   ],
+   "capital_sumable_usd_m": 26.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Biofarma",
+   "corto": "Biofarma",
+   "tipo": "Empresa",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Biofarma: nueva planta de nutrición animal"
+   ],
+   "capital_sumable_usd_m": 20.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Cámara de Comercio Exterior de Córdoba",
+   "corto": "CaCEC",
+   "tipo": "Cámara",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Puerto Seco de Córdoba (CaCEC)"
+   ],
+   "capital_sumable_usd_m": 20.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": "invitado"
+  },
+  {
+   "nombre": "FPT Industrial",
+   "corto": "FPT Industrial",
+   "tipo": "Corporativo",
+   "pais": "Italia",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "FPT Industrial (Iveco Group) Córdoba: nueva línea de motores a GNC"
+   ],
+   "capital_sumable_usd_m": 20.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Nuevocentro Shopping",
+   "corto": "Nuevocentro Shopping",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nuevocentro Shopping – ampliación oeste (24.000 m²)"
+   ],
+   "capital_sumable_usd_m": 15.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Latitud",
+   "corto": "Latitud",
+   "tipo": "Fondo VC",
+   "pais": "Regional",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "Anyone AI",
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 7.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Emerald Technology Ventures",
+   "corto": "Emerald Technology Ventures",
+   "tipo": "Fondo VC",
+   "pais": "Suiza",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Kilimo"
+   ],
+   "capital_sumable_usd_m": 7.5,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Kamay Ventures",
+   "corto": "Kamay Ventures",
+   "tipo": "Fondo VC",
+   "pais": "Regional",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Kilimo"
+   ],
+   "capital_sumable_usd_m": 7.5,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Salkantay Ventures",
+   "corto": "Salkantay Ventures",
+   "tipo": "Fondo VC",
+   "pais": "Perú",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Kilimo"
+   ],
+   "capital_sumable_usd_m": 7.5,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "The Yield Lab Latam",
+   "corto": "The Yield Lab Latam",
+   "tipo": "Fondo VC",
+   "pais": "Regional",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Kilimo"
+   ],
+   "capital_sumable_usd_m": 7.5,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "iThink VC",
+   "corto": "iThink VC",
+   "tipo": "Fondo VC",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Kilimo"
+   ],
+   "capital_sumable_usd_m": 7.5,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "FNV",
+   "corto": "FNV",
+   "tipo": "Fondo VC",
+   "pais": "Chile",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 6.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Fen Ventures",
+   "corto": "Fen Ventures",
+   "tipo": "Fondo VC",
+   "pais": "Chile",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 6.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "First Check",
+   "corto": "First Check",
+   "tipo": "Fondo VC",
+   "pais": "Estados Unidos",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 6.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Incutex",
+   "corto": "Incutex",
+   "tipo": "Sin clasificar",
+   "pais": "",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 6.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": "confirmó"
+  },
+  {
+   "nombre": "Kalei Ventures",
+   "corto": "Kalei Ventures",
+   "tipo": "Sin clasificar",
+   "pais": "",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 6.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": "confirmó"
+  },
+  {
+   "nombre": "NOA Capital",
+   "corto": "NOA Capital",
+   "tipo": "Fondo VC",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Wibond"
+   ],
+   "capital_sumable_usd_m": 6.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Bioetanol Río Cuarto",
+   "corto": "Bioetanol Río Cuarto",
+   "tipo": "Empresa",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Parque Industrial y Logístico Bioetanol (Río Cuarto)"
+   ],
+   "capital_sumable_usd_m": 3.4,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Dalus Capital",
+   "corto": "Dalus Capital",
+   "tipo": "Fondo VC",
+   "pais": "México",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Satellites on Fire"
+   ],
+   "capital_sumable_usd_m": 2.7,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Draper Associates",
+   "corto": "Draper Associates",
+   "tipo": "Fondo VC",
+   "pais": "Estados Unidos",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Satellites on Fire"
+   ],
+   "capital_sumable_usd_m": 2.7,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Draper Cygnus",
+   "corto": "Draper Cygnus",
+   "tipo": "Fondo VC",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Satellites on Fire"
+   ],
+   "capital_sumable_usd_m": 2.7,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "VitaminºC",
+   "corto": "VitaminºC",
+   "tipo": "Fondo VC",
+   "pais": "Brasil",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Satellites on Fire"
+   ],
+   "capital_sumable_usd_m": 2.7,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Meet Capital",
+   "corto": "Meet Capital",
+   "tipo": "Fondo VC",
+   "pais": "México",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Avedian"
+   ],
+   "capital_sumable_usd_m": 2.2,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Canvas Ventures",
+   "corto": "Canvas Ventures",
+   "tipo": "Fondo VC",
+   "pais": "Estados Unidos",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Anyone AI"
+   ],
+   "capital_sumable_usd_m": 1.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Global Founders Capital",
+   "corto": "Global Founders Capital",
+   "tipo": "Fondo VC",
+   "pais": "Alemania",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Anyone AI"
+   ],
+   "capital_sumable_usd_m": 1.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "H20",
+   "corto": "H20",
+   "tipo": "Fondo VC",
+   "pais": "Regional",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Anyone AI"
+   ],
+   "capital_sumable_usd_m": 1.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Lotux VC",
+   "corto": "Lotux VC",
+   "tipo": "Fondo VC",
+   "pais": "México",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Anyone AI"
+   ],
+   "capital_sumable_usd_m": 1.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Magma Partners",
+   "corto": "Magma Partners",
+   "tipo": "Fondo VC",
+   "pais": "Chile",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Anyone AI"
+   ],
+   "capital_sumable_usd_m": 1.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Agencia Córdoba Innovar y Emprender",
+   "corto": "Agencia Córdoba Innovar y Emprender",
+   "tipo": "Sector público",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nippy"
+   ],
+   "capital_sumable_usd_m": 1.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": "invitado"
+  },
+  {
+   "nombre": "BID – Banco Interamericano de Desarrollo",
+   "corto": "BID",
+   "tipo": "DFI",
+   "pais": "Regional",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nippy"
+   ],
+   "capital_sumable_usd_m": 1.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": "invitado"
+  },
+  {
+   "nombre": "Boost",
+   "corto": "Boost",
+   "tipo": "Inversor semilla",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nippy"
+   ],
+   "capital_sumable_usd_m": 1.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Enlace",
+   "corto": "Enlace",
+   "tipo": "Inversor semilla",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nippy"
+   ],
+   "capital_sumable_usd_m": 1.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Sandbox",
+   "corto": "Sandbox",
+   "tipo": "Inversor semilla",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nippy"
+   ],
+   "capital_sumable_usd_m": 1.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Venture Do",
+   "corto": "Venture Do",
+   "tipo": "Inversor semilla",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nippy"
+   ],
+   "capital_sumable_usd_m": 1.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Y Combinator",
+   "corto": "Y Combinator",
+   "tipo": "Aceleradora",
+   "pais": "Estados Unidos",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Sytex"
+   ],
+   "capital_sumable_usd_m": 0.5,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Fondo Kuwaití",
+   "corto": "Fondo Kuwaití",
+   "tipo": "DFI",
+   "pais": "Kuwait",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "Fondo Kuwaití – préstamo Bloque A del Acueducto Biprovincial",
+    "Acueducto Interprovincial Santa Fe–Córdoba (Etapa I, Coronda–San Francisco)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2022,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Fondo OPEP (OFID)",
+   "corto": "Fondo OPEP (OFID)",
+   "tipo": "DFI",
+   "pais": "Internacional",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "Fondo OPEP – préstamo Bloque D del Acueducto Biprovincial",
+    "Acueducto Interprovincial Santa Fe–Córdoba (Etapa I, Coronda–San Francisco)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2025,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Saudi Fund for Development",
+   "corto": "Saudi Fund for Development",
+   "tipo": "DFI",
+   "pais": "Arabia Saudita",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 2,
+   "ops": [
+    "Fondo Saudí – préstamo Bloques B y C del Acueducto Biprovincial",
+    "Acueducto Interprovincial Santa Fe–Córdoba (Etapa I, Coronda–San Francisco)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "500 Global",
+   "corto": "500 Global",
+   "tipo": "Fondo VC",
+   "pais": "Estados Unidos",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "WiseCX"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Acelerar España",
+   "corto": "Acelerar España",
+   "tipo": "Acelerador",
+   "pais": "España",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "WiseCX"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Acerma",
+   "corto": "Acerma",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nodo – parque logístico-industrial de ZLT"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Alaya Capital",
+   "corto": "Alaya Capital",
+   "tipo": "Fondo VC",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Alaya Capital (Alaya III)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": "confirmó"
+  },
+  {
+   "nombre": "BID Invest (Grupo BID)",
+   "corto": "BID Invest",
+   "tipo": "DFI",
+   "pais": "Regional",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "BID Invest – memorando con el Banco de la Provincia de Córdoba para inversiones de impacto"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Cantera Dumesnil",
+   "corto": "Cantera Dumesnil",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nodo – parque logístico-industrial de ZLT"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "ENARSA",
+   "corto": "ENARSA",
+   "tipo": "Empresa pública",
+   "pais": "Argentina",
+   "roles": [
+    "empresa"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Reversión del Gasoducto Norte (Gasoducto de Integración Federal)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "EWA Capital",
+   "corto": "EWA Capital",
+   "tipo": "Fondo VC",
+   "pais": "Colombia",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "WiseCX"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Engageware",
+   "corto": "Engageware",
+   "tipo": "Corporativo",
+   "pais": "Estados Unidos",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Aivo (adquirida por Engageware)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Federico Cola",
+   "corto": "Federico Cola",
+   "tipo": "Persona",
+   "pais": "Argentina",
+   "roles": [
+    "persona"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Pampa Start (Pampa 2)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "GIZ – Cooperación Alemana",
+   "corto": "GIZ",
+   "tipo": "Cooperación",
+   "pais": "Alemania",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Villa María New Energy: planta de e-metanol e hidrógeno verde"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Gobierno de Santa Fe",
+   "corto": "Gobierno de Santa Fe",
+   "tipo": "Sector público",
+   "pais": "Argentina",
+   "roles": [
+    "financiador"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Acueducto Interprovincial Santa Fe–Córdoba (Etapa I, Coronda–San Francisco)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Hernán Crespo",
+   "corto": "Hernán Crespo",
+   "tipo": "Persona",
+   "pais": "Argentina",
+   "roles": [
+    "persona"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Alaya Capital (Alaya III)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Inversores ángeles (s/d)",
+   "corto": "Inversores ángeles (s/d)",
+   "tipo": "Ángeles",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Comparaencasa"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2019,
+   "hasta": 2019,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Luciano Nicora",
+   "corto": "Luciano Nicora",
+   "tipo": "Persona",
+   "pais": "Argentina",
+   "roles": [
+    "persona"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Pampa Start (Pampa 2)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": "confirmó"
+  },
+  {
+   "nombre": "Manuel Ron",
+   "corto": "Manuel Ron",
+   "tipo": "Persona",
+   "pais": "Argentina",
+   "roles": [
+    "persona"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Pampa Start (Pampa 2)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Menara Construcciones",
+   "corto": "Menara Construcciones",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nodo – parque logístico-industrial de ZLT"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Pampa Start",
+   "corto": "Pampa Start",
+   "tipo": "Fondo VC",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Pampa Start (Pampa 2)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": "confirmó"
+  },
+  {
+   "nombre": "Prosegur",
+   "corto": "Prosegur",
+   "tipo": "Corporativo",
+   "pais": "España",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "VN Global (adquirida por Prosegur)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2019,
+   "hasta": 2019,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Rafael Ibáñez",
+   "corto": "Rafael Ibáñez",
+   "tipo": "Persona",
+   "pais": "Argentina",
+   "roles": [
+    "persona"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Pampa Start (Pampa 2)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2023,
+   "hasta": 2023,
+   "foro_2022": "confirmó"
+  },
+  {
+   "nombre": "Roberto Souviron",
+   "corto": "Roberto Souviron",
+   "tipo": "Persona",
+   "pais": "Argentina",
+   "roles": [
+    "persona"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Alaya Capital (Alaya III)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2022,
+   "hasta": 2022,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "SEG Ingeniería",
+   "corto": "SEG Ingeniería",
+   "tipo": "Empresa",
+   "pais": "Argentina",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Villa María New Energy: planta de e-metanol e hidrógeno verde"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Techint",
+   "corto": "Techint",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "empresa"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Reversión del Gasoducto Norte (Gasoducto de Integración Federal)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Transportadora de Gas del Norte",
+   "corto": "TGN",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Gasoducto Manuel Belgrano (Tratayén–La Carlota)"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Wayra",
+   "corto": "Wayra",
+   "tipo": "Corporate VC",
+   "pais": "España",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "WiseCX"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2025,
+   "hasta": 2025,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "ZLT – Zonas Logísticas Terrestres",
+   "corto": "ZLT",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nodo – parque logístico-industrial de ZLT"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "eab New Energy",
+   "corto": "eab New Energy",
+   "tipo": "Empresa",
+   "pais": "Alemania",
+   "roles": [
+    "inversor"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Villa María New Energy: planta de e-metanol e hidrógeno verde"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2026,
+   "hasta": 2026,
+   "foro_2022": ""
+  },
+  {
+   "nombre": "Üveg",
+   "corto": "Üveg",
+   "tipo": "Corporativo",
+   "pais": "Argentina",
+   "roles": [
+    "socio"
+   ],
+   "operaciones": 1,
+   "ops": [
+    "Nodo – parque logístico-industrial de ZLT"
+   ],
+   "capital_sumable_usd_m": 0.0,
+   "desde": 2024,
+   "hasta": 2024,
+   "foro_2022": ""
+  }
+ ]
+}

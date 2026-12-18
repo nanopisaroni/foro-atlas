@@ -1,0 +1,1132 @@
+{
+ "stats": {
+  "cohorte": 97,
+  "con_antecedente": 13,
+  "escuelas": 6,
+  "motorola": "50 a 100"
+ },
+ "escuelas": [
+  {
+   "n": "Motorola / Intel",
+   "d": "MACS (2001–2016), 500 a 1.000 profesionales y 50 a 100 empresas derivadas, según la estimación que cita La Voz. Intel sumó 270 empleados en diez años. Es la escuela más grande y la más anterior a la cohorte.",
+   "k": 2
+  },
+  {
+   "n": "Santex",
+   "d": "Software factory de 1999. Eduardo Coll trabajó más de una década antes de fundar Exomindset y seguir en Incutex.",
+   "k": 1
+  },
+  {
+   "n": "Claro",
+   "d": "Los tres socios de Wilab se conocieron allí y renunciaron en 2018.",
+   "k": 1
+  },
+  {
+   "n": "Fiat Chrysler",
+   "d": "Los cuatro socios de Rocbird, exestudiantes de la UTN, salieron de un equipo de innovación premiado en Brasil.",
+   "k": 1
+  },
+  {
+   "n": "Fintech regional",
+   "d": "Rexi sale de Mercado Libre, Bitso, Naranja X y Pomelo. ONE, de Mobbex, Empretienda, Mercado Pago y Bitso.",
+   "k": 2
+  },
+  {
+   "n": "Startups previas",
+   "d": "Wibond (ClickyPass), Anyone AI (Deep Vision AI), clicOH (Ruselim).",
+   "k": 3
+  }
+ ],
+ "rows": [
+  {
+   "e": "Exomindset",
+   "a": 2019,
+   "f": "Eduardo Coll; Leonardo Milocco",
+   "p": "Coll: Santex, más de una década, y cofundador de Incutex. Milocco: sector automotor.",
+   "s": "Santex",
+   "fu": "La Voz, 05/04/2024",
+   "c": "alta"
+  },
+  {
+   "e": "Rocbird",
+   "a": 2018,
+   "f": "Franco Scapin; Marcelo Gutiérrez; Gastón Di Giuseppe; Bruno Magnano Marinelli",
+   "p": "Se conocieron en Fiat Chrysler, en un equipo de innovación premiado en Brasil.",
+   "s": "Fiat Chrysler",
+   "fu": "La Voz, 30/07/2023",
+   "c": "alta"
+  },
+  {
+   "e": "Wilab",
+   "a": 2018,
+   "f": "Tomás Achával; Javier Roberts; Emeric Ureel",
+   "p": "Se conocieron trabajando en Claro y renunciaron en 2018.",
+   "s": "Claro",
+   "fu": "Punto a Punto",
+   "c": "alta"
+  },
+  {
+   "e": "ONE",
+   "a": 2023,
+   "f": "Atilio Cerban; Alejandro Pasccon",
+   "p": "Años construyendo pagos en Mobbex, Empretienda, Mercado Pago y Bitso.",
+   "s": "Fintech regional",
+   "fu": "Notas de prensa",
+   "c": "alta"
+  },
+  {
+   "e": "Rexi",
+   "a": 2025,
+   "f": "Ignacio Berardi; Teo Zavalia Gahan; Sebastián García",
+   "p": "Mercado Libre, Bitso, Naranja X y Pomelo.",
+   "s": "Fintech regional",
+   "fu": "Forbes, 05/03/2026",
+   "c": "alta"
+  },
+  {
+   "e": "Avedian",
+   "a": 2017,
+   "f": "Guillermo, Pablo y Facundo Tabares",
+   "p": "Médico, abogado y contador. Sin antecedente tech.",
+   "s": "Familia",
+   "fu": "Notas de prensa",
+   "c": "alta"
+  },
+  {
+   "e": "Satellites on Fire",
+   "a": 2020,
+   "f": "Franco Rodríguez Viau; Joaquín Chamo; Ulises López Pacholczak",
+   "p": "Tenían 16 años. Sin empleo previo.",
+   "s": "Sin empleo previo",
+   "fu": "Earthshot Prize",
+   "c": "alta"
+  },
+  {
+   "e": "clicOH",
+   "a": 2018,
+   "f": "Agustín Novillo Saravia; Emiliano Segura; Juan Martín Altamirano",
+   "p": "Novillo Saravia cofundó Ruselim, limpieza B2B, hasta 2018. Segura: sin dato.",
+   "s": "Startups previas",
+   "fu": "LinkedIn y notas",
+   "c": "media"
+  },
+  {
+   "e": "Wibond",
+   "a": 2019,
+   "f": "Ezequiel Bucai",
+   "p": "Cofundó y vendió ClickyPass antes de la pandemia.",
+   "s": "Startups previas",
+   "fu": "LinkedIn y notas",
+   "c": "media"
+  },
+  {
+   "e": "Anyone AI",
+   "a": 2022,
+   "f": "Agustín Caverzasi; Rafael Szuminski",
+   "p": "Caverzasi fue CEO y cofundador de Deep Vision AI, vendida a IntelliSite.",
+   "s": "Startups previas",
+   "fu": "LinkedIn",
+   "c": "media"
+  },
+  {
+   "e": "Splight",
+   "a": 2021,
+   "f": "Thomas Vadora; un socio",
+   "p": "Un cofundador fue director ejecutivo de Distrocuyo.",
+   "s": "Utility",
+   "fu": "Notas de prensa",
+   "c": "media"
+  },
+  {
+   "e": "Nippy",
+   "a": 2019,
+   "f": "Diego Amondaray; Florencia Moroni",
+   "p": "Amondaray viene de la abogacía laboral y corporativa.",
+   "s": "Sin antecedente tech",
+   "fu": "LinkedIn",
+   "c": "media"
+  },
+  {
+   "e": "Kigüi",
+   "a": 2021,
+   "f": "Mauricio Kremer y dos socios",
+   "p": "Se conocieron en un MBA. Kremer viene de consumo masivo.",
+   "s": "MBA y consumo masivo",
+   "fu": "Notas de prensa",
+   "c": "media"
+  },
+  {
+   "e": "Kenility",
+   "a": 2019,
+   "f": "Pablo Abbate; Vanesa Teruel",
+   "p": "Abbate: Mensa y AppDetex. Teruel: Garavaglia y Asociados, Nissi Group y Claro. No hay fuente pública de Santex.",
+   "s": "Software de EE.UU.",
+   "fu": "RocketReach y LinkedIn",
+   "c": "baja"
+  },
+  {
+   "e": "Ualabee",
+   "a": 2017,
+   "f": "Joaquín Di Mario; Alexis Picón",
+   "p": "Di Mario en movilidad desde 2015.",
+   "s": "Movilidad",
+   "fu": "Notas de prensa",
+   "c": "baja"
+  },
+  {
+   "e": "Xtract",
+   "a": 2020,
+   "f": "Tomás Marconi; Jesús De Gruttola; Alejandro Bezdjian",
+   "p": "Se conocieron trabajando juntos. La empresa no se nombra.",
+   "s": "Sin dato",
+   "fu": "La Voz",
+   "c": "baja"
+  },
+  {
+   "e": "Sytex",
+   "a": 2019,
+   "f": "Juan Álvarez; Juanjo Ferrero; Federico García Dura; Mariano Lisiotti",
+   "p": "Sin dato público.",
+   "s": "Sin dato",
+   "fu": "—",
+   "c": "sin dato"
+  },
+  {
+   "e": "Filadd",
+   "a": 2018,
+   "f": "Guillermo Bruchmann T.; Agustín Trombotto; Nicolás Ferrer; Joaquín Olmedo",
+   "p": "Sin dato público.",
+   "s": "Sin dato",
+   "fu": "—",
+   "c": "sin dato"
+  },
+  {
+   "e": "WiseCX",
+   "a": 2017,
+   "f": "David Cabrera; Pablo Cavallo",
+   "p": "Cabrera es de Las Varillas y vendía sistemas a comercios locales. Cavallo es de la UTN y venía de WebCentrix.",
+   "s": "WiseCX",
+   "fu": "Infonegocios y Perfil",
+   "c": "alta"
+  },
+  {
+   "e": "Darwoft",
+   "a": 2010,
+   "f": "Santiago Porta; Waldemar Krumrick; Cecilia Mariani",
+   "p": "Mariani viene de Motorola e Intel y es de Leones. Porta y Krumrick arrancaron la empresa en 2010.",
+   "s": "Motorola / Intel",
+   "fu": "Darwoft y entrevistas",
+   "c": "alta"
+  }
+ ],
+ "perfil_stats": {
+  "socios": 853,
+  "startups": 319,
+  "edad": 34.5,
+  "mujeres": 21.1,
+  "universitarios": 81
+ },
+ "perfiles": [
+  {
+   "n": "Eduardo Coll",
+   "e": "Exomindset",
+   "r": "CEO y fundador",
+   "f": "Ingeniero en Sistemas, UNC",
+   "t": [
+    [
+     "Antes",
+     "Más de una década en Santex"
+    ],
+    [
+     "",
+     "Cofundador de Incutex"
+    ],
+    [
+     "2019",
+     "Funda Exomindset en La Calera"
+    ]
+   ],
+   "d": "La escuela Santex en su forma más directa: gestión, redes y luego empresa propia."
+  },
+  {
+   "n": "Pablo Abbate",
+   "e": "Kenility",
+   "r": "CEO y cofundador",
+   "f": "Ingeniero en Sistemas, UTN",
+   "t": [
+    [
+     "Antes",
+     "Más de 20 años en IT"
+    ],
+    [
+     "",
+     "Mensa y AppDetex"
+    ],
+    [
+     "2019",
+     "Kenility, con Vanesa Teruel"
+    ]
+   ],
+   "d": "Perfil de software de EE.UU. antes de armar la factory propia."
+  },
+  {
+   "n": "Vanesa Teruel",
+   "e": "Kenility",
+   "r": "Managing Director y cofundadora",
+   "f": "Abogacía",
+   "t": [
+    [
+     "Antes",
+     "Garavaglia y Asociados"
+    ],
+    [
+     "",
+     "Nissi Group"
+    ],
+    [
+     "",
+     "Claro"
+    ],
+    [
+     "2019",
+     "Kenility"
+    ]
+   ],
+   "d": "La pata financiera y legal del equipo."
+  },
+  {
+   "n": "Franco Scapin",
+   "e": "Rocbird",
+   "r": "Cofundador y CDAO",
+   "f": "Ingeniero en Sistemas, UTN",
+   "t": [
+    [
+     "Antes",
+     "Fiat Chrysler, equipo de innovación"
+    ],
+    [
+     "2018",
+     "Rocbird, con tres socios de la UTN"
+    ]
+   ],
+   "d": "Datos y analítica avanzada armados por un equipo que venía de la industria automotriz."
+  },
+  {
+   "n": "Tomás Achával",
+   "e": "Wilab",
+   "r": "CEO y cofundador",
+   "f": "Ingeniería Electrónica, UCC",
+   "t": [
+    [
+     "Antes",
+     "Claro"
+    ],
+    [
+     "2018",
+     "Wilab"
+    ],
+    [
+     "2020",
+     "Alchemist Accelerator"
+    ]
+   ],
+   "d": "Tres socios se conocieron en Claro y renunciaron juntos."
+  },
+  {
+   "n": "Agustín Novillo Saravia",
+   "e": "clicOH",
+   "r": "CEO y cofundador",
+   "f": "—",
+   "t": [
+    [
+     "2016-2018",
+     "Gerente general, Grupo Ruselim"
+    ],
+    [
+     "2018",
+     "Funda clicOH"
+    ],
+    [
+     "2021",
+     "Y Combinator W21"
+    ]
+   ],
+   "d": "Primero una empresa de limpieza B2B; después logística para ecommerce."
+  },
+  {
+   "n": "Ezequiel Bucai",
+   "e": "Wibond",
+   "r": "CEO y cofundador",
+   "f": "Contador Público y Licenciado en Administración, UCC",
+   "t": [
+    [
+     "2013",
+     "ClickyPass"
+    ],
+    [
+     "2019",
+     "ClassPass compra ClickyPass"
+    ],
+    [
+     "2020",
+     "Wibond"
+    ],
+    [
+     "2022",
+     "Y Combinator W22"
+    ]
+   ],
+   "d": "Dos startups vendidas o financiadas antes de los 32 años."
+  },
+  {
+   "n": "Agustín Caverzasi",
+   "e": "Anyone AI",
+   "r": "CEO y cofundador",
+   "f": "UNC",
+   "t": [
+    [
+     "Antes",
+     "CEO y cofundador de Deep Vision AI"
+    ],
+    [
+     "",
+     "Deep Vision vendida a IntelliSite"
+    ],
+    [
+     "2022",
+     "Anyone AI"
+    ]
+   ],
+   "d": "Serie anterior en visión por computadora, ahora formación de ingenieros de IA."
+  },
+  {
+   "n": "Thomas Vadora",
+   "e": "Splight",
+   "r": "CTO y cofundador",
+   "f": "UNC y University of Toronto",
+   "t": [
+    [
+     "2021",
+     "Funda Splight"
+    ],
+    [
+     "2026",
+     "24 años, radicado en el Área de la Bahía"
+    ]
+   ],
+   "d": "El fundador cordobés más joven de la cohorte con ronda grande."
+  },
+  {
+   "n": "Fernando Llaver",
+   "e": "Splight",
+   "r": "CEO y cofundador",
+   "f": "—",
+   "t": [
+    [
+     "Antes",
+     "Director ejecutivo de Distrocuyo"
+    ],
+    [
+     "2021",
+     "Splight"
+    ]
+   ],
+   "d": "La empresa salió de ver el cuello de botella de la transmisión eléctrica desde adentro."
+  },
+  {
+   "n": "Atilio Cerban",
+   "e": "ONE",
+   "r": "CEO y cofundador",
+   "f": "Colegio Universitario IES",
+   "t": [
+    [
+     "Antes",
+     "CEO de Mobbex"
+    ],
+    [
+     "2020-2022",
+     "Empretienda, vendida a Ualá"
+    ],
+    [
+     "",
+     "Mercado Pago y Bitso"
+    ],
+    [
+     "2022",
+     "Funda ONE"
+    ]
+   ],
+   "d": "Veinte años de pagos pasando por cuatro empresas."
+  },
+  {
+   "n": "Ignacio Berardi",
+   "e": "Rexi",
+   "r": "CEO y cofundador",
+   "f": "Harvard MBA",
+   "t": [
+    [
+     "Antes",
+     "Mercado Libre, Bitso, Naranja X y Pomelo"
+    ],
+    [
+     "2025",
+     "Rexi, con Zavalia Gahan y García"
+    ],
+    [
+     "2025",
+     "US$ 1,2 M pre-semilla"
+    ]
+   ],
+   "d": "El equipo se armó con gente de cinco fintech de la región."
+  },
+  {
+   "n": "Diego Amondaray",
+   "e": "Nippy",
+   "r": "CEO y cofundador",
+   "f": "Abogado",
+   "t": [
+    [
+     "Antes",
+     "Derecho laboral y corporativo"
+    ],
+    [
+     "2020",
+     "Nippy, con Florencia Moroni"
+    ]
+   ],
+   "d": "El único del lote que viene de la abogacía y no del software."
+  },
+  {
+   "n": "Mauricio Kremer",
+   "e": "Kigüi",
+   "r": "CEO y cofundador",
+   "f": "MBA",
+   "t": [
+    [
+     "Antes",
+     "Diez años en consumo masivo"
+    ],
+    [
+     "2021",
+     "Kigüi, con dos ejecutivos del MBA"
+    ]
+   ],
+   "d": "Retail y desperdicio de alimentos, mirados desde adentro del consumo."
+  },
+  {
+   "n": "Joaquín Di Mario",
+   "e": "Ualabee",
+   "r": "CEO y cofundador",
+   "f": "UTN",
+   "t": [
+    [
+     "2015",
+     "Trabajo en movilidad"
+    ],
+    [
+     "2017",
+     "Ualabee"
+    ]
+   ],
+   "d": "Datos de transporte público como producto."
+  },
+  {
+   "n": "Franco Rodríguez Viau",
+   "e": "Satellites on Fire",
+   "r": "Cofundador",
+   "f": "Universidad de St. Gallen",
+   "t": [
+    [
+     "2020",
+     "Funda con 16 años"
+    ],
+    [
+     "2026",
+     "Finalista del Earthshot Prize"
+    ]
+   ],
+   "d": "La cohorte más joven: sin empleador previo, directo de la escuela al satélite."
+  },
+  {
+   "n": "Cecilia Mariani",
+   "e": "Darwoft",
+   "r": "CEO y cofundadora",
+   "f": "—",
+   "t": [
+    [
+     "Antes",
+     "Motorola e Intel"
+    ],
+    [
+     "2010",
+     "Darwoft, en Córdoba"
+    ],
+    [
+     "Hoy",
+     "Más de 250 empleados y base en Arlington"
+    ]
+   ],
+   "d": "De Leones a una software factory con presencia en Argentina, Colombia y Estados Unidos."
+  },
+  {
+   "n": "Santiago Porta",
+   "e": "Darwoft",
+   "r": "CTO y cofundador",
+   "f": "18 años en arquitectura de software",
+   "t": [
+    [
+     "2010",
+     "Funda Darwoft con Krumrick"
+    ],
+    [
+     "Hoy",
+     "CTO"
+    ]
+   ],
+   "d": "La pata técnica de la empresa desde el primer día."
+  },
+  {
+   "n": "Waldemar Krumrick",
+   "e": "Darwoft",
+   "r": "CTO y cofundador",
+   "f": "15 años en ingeniería y arquitectura",
+   "t": [
+    [
+     "2010",
+     "Funda Darwoft"
+    ],
+    [
+     "Hoy",
+     "Socio y arquitecto de soluciones"
+    ]
+   ],
+   "d": "Pasó de ingeniero a arquitecto dentro de la misma empresa."
+  },
+  {
+   "n": "David Cabrera",
+   "e": "WiseCX",
+   "r": "CEO y cofundador",
+   "f": "—",
+   "t": [
+    [
+     "Antes",
+     "Vendía sistemas a comercios de Las Varillas"
+    ],
+    [
+     "2016",
+     "Arranca WebCentrix, después Wise CX"
+    ],
+    [
+     "2025",
+     "WiseCX adquiere Keepcon"
+    ]
+   ],
+   "d": "Creció y vive en Las Varillas. Armó una empresa de 160 empleados fuera de la capital."
+  },
+  {
+   "n": "Pablo Cavallo",
+   "e": "WiseCX",
+   "r": "CTO y cofundador",
+   "f": "UTN",
+   "t": [
+    [
+     "Antes",
+     "WebCentrix"
+    ],
+    [
+     "2019-2022",
+     "Head of Product, WebCentrix"
+    ],
+    [
+     "2022",
+     "CTO de WiseCX"
+    ]
+   ],
+   "d": "La pata de producto y tecnología del equipo."
+  }
+ ],
+ "cruce": {
+  "contactos": 20658,
+  "foro_personas": 3510,
+  "matches": 182,
+  "pct": 5.2,
+  "founders": 85,
+  "hojas": 27,
+  "repiten": 50,
+  "repiten_pct": 27.5,
+  "general_pct": 10.3,
+  "por_anio": [
+   [
+    "2018",
+    15
+   ],
+   [
+    "2019",
+    22
+   ],
+   [
+    "2022",
+    19
+   ],
+   [
+    "2023",
+    46
+   ],
+   [
+    "2024",
+    43
+   ],
+   [
+    "2025",
+    36
+   ],
+   [
+    "2026",
+    75
+   ]
+  ]
+ },
+ "listado": [
+  {
+   "n": "ALEJO BARRIO",
+   "e": "Moltar",
+   "r": "CEO & Founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Agustin Alvarez",
+   "e": "Jemer",
+   "r": "Managing Director & Co-founder",
+   "y": "2023, 2024, 2025, 2026",
+   "a": ""
+  },
+  {
+   "n": "Agustin Caverzasi",
+   "e": "Anyone AI",
+   "r": "Founder & CEO",
+   "y": "2026",
+   "a": "Deep Vision AI"
+  },
+  {
+   "n": "Agustin Schiavio",
+   "e": "Mycorium Biotech",
+   "r": "CEO",
+   "y": "2023, 2025",
+   "a": ""
+  },
+  {
+   "n": "Agustín Ramello de la Vega",
+   "e": "Invera",
+   "r": "Founder & CEO",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "Agustín Baca",
+   "e": "Ulifeon",
+   "r": "CCO/ Cofounder",
+   "y": "2024, 2025",
+   "a": ""
+  },
+  {
+   "n": "Alejandro Robles",
+   "e": "Omaly AI",
+   "r": "CEO & Co-Founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Andrea Rodriguez Valdez",
+   "e": "Proptech Latam",
+   "r": "Founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "CAROLINA FOGLIATO",
+   "e": "CTX0",
+   "r": "Founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Carlos Cesar",
+   "e": "UX CAPITAL",
+   "r": "Founder & CEO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Cefe Lascano",
+   "e": "Sublimis",
+   "r": "Co-Founder & CEO",
+   "y": "2019",
+   "a": ""
+  },
+  {
+   "n": "Connie Ansaldi",
+   "e": "Cux IA",
+   "r": "Foundress - CEO",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Cristian Senyl",
+   "e": "Ascentio Technologies",
+   "r": "CEO",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "Damian Rivadeneira",
+   "e": "ReForest Latam",
+   "r": "CEO & Founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Dan Hirsch",
+   "e": "Skater Elephant",
+   "r": "Co-founder & CPO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Dante Pusiol",
+   "e": "Spinlock",
+   "r": "CEO",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "David Sferco",
+   "e": "Aimanager",
+   "r": "CEO & Chief Commercial Officer",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Diego Casali",
+   "e": "Dicsys",
+   "r": "Co Founder & President",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Diego Cohen",
+   "e": "Propin",
+   "r": "CEO & Co-Founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Diego Ponce",
+   "e": "agrohub",
+   "r": "CEO AgroHub",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "EZEQUIEL LISTOFFSKY",
+   "e": "somosrecurso.com",
+   "r": "Founder Stam",
+   "y": "2019",
+   "a": ""
+  },
+  {
+   "n": "Emanuel Bravi",
+   "e": "Avansys",
+   "r": "CEO & Co-Founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Enzo Moriconi",
+   "e": "PILL.AR",
+   "r": "Co-founder & CEO",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Gaston Fonzo",
+   "e": "Digital Hub",
+   "r": "Founder & CEO",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Germán Serrano",
+   "e": "Ab Astra",
+   "r": "CEO & Co-Founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Hernan Haro",
+   "e": "MrPink VC",
+   "r": "Founder",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "Ignacio Arguello Ontiveros",
+   "e": "Omnimed AI",
+   "r": "CEO and Co-founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Iñaki Apezteguia",
+   "e": "Crossing Capital",
+   "r": "Co Founder / Chief Research Officer",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Jairo Trad",
+   "e": "Kilimo",
+   "r": "CEO & Co-Founder",
+   "y": "2023, 2026",
+   "a": "Desarrollo de hardware"
+  },
+  {
+   "n": "Joaquin Di Mario",
+   "e": "Ualabee",
+   "r": "CEO & CO FOUNDER",
+   "y": "2019, 2023",
+   "a": "Movilidad desde 2015"
+  },
+  {
+   "n": "Jose Luis Romanutti",
+   "e": "AR Consultores",
+   "r": "Managing Partner and CEO at AR Consultores",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Juan Assenza",
+   "e": "NETBEL S.A.",
+   "r": "CEO",
+   "y": "2019",
+   "a": ""
+  },
+  {
+   "n": "Juan Avila",
+   "e": "Creativos Digitales",
+   "r": "Co-Founder, CEO",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Juan Cabrera",
+   "e": "Xperiment Ventures",
+   "r": "Co-Founder",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "Juan Cruz Forgioni",
+   "e": "Motivia",
+   "r": "Co-Founder & CEO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Juan Cruz Valdez Rojas",
+   "e": "iThink VC",
+   "r": "Founder & General Partner",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "Juan Pablo Rybecky",
+   "e": "Mosca App",
+   "r": "Mosca App — CEO & Co-Founder",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Julia Mensa",
+   "e": "NUNATAK BIOTECH",
+   "r": "Co-founder & CEO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Julián Aguirre Littvik",
+   "e": "Masterbrand.ai",
+   "r": "CEO/Founder en MasterBrand.ai",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Lucas Lezcano Velez",
+   "e": "IMITAB ( CONICET- UNVM)",
+   "r": "CEO & Co-founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Lucas Pesse",
+   "e": "Terrand",
+   "r": "Co-founder & CEO",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "Lucas Posada",
+   "e": "Takenos",
+   "r": "Co-founder & CEO",
+   "y": "2023",
+   "a": "Trabajo corporativo previo"
+  },
+  {
+   "n": "Luciano Joaquín Alfonso",
+   "e": "bravilo AI",
+   "r": "Founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Luciano Ranzoni",
+   "e": "Aurelia",
+   "r": "CEO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Marcelo Moreno",
+   "e": "PayFun",
+   "r": "Founder y CEO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Marcos Heyd",
+   "e": "PACKGO",
+   "r": "CEO",
+   "y": "2019",
+   "a": ""
+  },
+  {
+   "n": "Marcos Lozada Freytes",
+   "e": "BircleAI",
+   "r": "Co-Founder",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Maria Martinez Plinio",
+   "e": "We chill out",
+   "r": "CEO & Founder",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Mariano Sáenz",
+   "e": "Winclap",
+   "r": "Co-founder & CEO",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Marina Baima",
+   "e": "Ennoia.lat",
+   "r": "Co-Founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Maximiliano Tourmente",
+   "e": "Gameet",
+   "r": "CEO",
+   "y": "2024, 2025, 2026",
+   "a": "Biólogo, investigador del CONICET"
+  },
+  {
+   "n": "Michael Basch",
+   "e": "Atento Capital",
+   "r": "Founder, Chief Executive Officer, General Partner",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Nico Ramos",
+   "e": "Eureka Labs",
+   "r": "Managing Partner and CEO",
+   "y": "2026",
+   "a": "Aivo (gerente general) y Endeavor"
+  },
+  {
+   "n": "Nicolas Fiorillo",
+   "e": "Aston",
+   "r": "CEO",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Pablo Romero",
+   "e": "Calice",
+   "r": "CFO & COO Co-Founder",
+   "y": "2023, 2024",
+   "a": "10 años en pharma y tech"
+  },
+  {
+   "n": "Paolo Bianciotti",
+   "e": "DRIMCOM",
+   "r": "Founder & CEO",
+   "y": "2022",
+   "a": ""
+  },
+  {
+   "n": "Sebastián Zaera",
+   "e": "BioBlends",
+   "r": "CEO & Co-founder",
+   "y": "2026",
+   "a": "Producteca y Delterra"
+  },
+  {
+   "n": "Simon Carpman",
+   "e": "EffiCast inc",
+   "r": "CEO & Founder",
+   "y": "2024",
+   "a": ""
+  },
+  {
+   "n": "Tamara Halac",
+   "e": "Co-innova",
+   "r": "President and Co-founder",
+   "y": "2018, 2019, 2022",
+   "a": "Coworking, desde 2015"
+  },
+  {
+   "n": "Teófilo Beato",
+   "e": "Andén Tech",
+   "r": "Co-founder & Chief Public Affairs",
+   "y": "2026",
+   "a": ""
+  },
+  {
+   "n": "Tomás Sarmiento",
+   "e": "narwhal hub",
+   "r": "Co-Founder",
+   "y": "2025",
+   "a": ""
+  },
+  {
+   "n": "Yas Garcia",
+   "e": "Jump",
+   "r": "CEO- Director Data e Inteligencia Artificial",
+   "y": "2023",
+   "a": ""
+  },
+  {
+   "n": "javier surra",
+   "e": "Duo0",
+   "r": "Founder & CEO",
+   "y": "2023",
+   "a": ""
+  }
+ ]
+}

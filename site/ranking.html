@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Córdoba en el mapa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:34ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:70ch;margin-top:10px}
+
+  /* ranking bars */
+  .rb{display:grid;grid-template-columns:190px 1fr 70px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+  .rb .name{font-family:Fraunces,Georgia,serif;font-size:18px;font-weight:600}
+  .rb .track{height:18px;background:rgba(20,18,15,.07)}
+  .rb .fill{height:100%;background:var(--ink)}
+  .rb.me .fill{background:var(--accent)}
+  .rb.me .name{color:var(--accent)}
+  .rb .v{font-family:"IBM Plex Mono",monospace;font-size:12px;text-align:right}
+
+  /* vc columns */
+  .cols{display:flex;align-items:flex-end;gap:26px;height:230px;margin-top:34px;border-bottom:1px solid var(--ink);padding:0 8px}
+  .col{flex:1;position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+  .col .bar{background:var(--ink)}
+  .col .val{font-family:"IBM Plex Mono",monospace;font-size:11px;margin-bottom:8px;white-space:nowrap}
+  .col .yr{position:absolute;bottom:-22px;left:0;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute)}
+  .col .big{position:absolute;top:-4px;right:0;font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:var(--accent);white-space:nowrap}
+  .colnote{margin-top:40px}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:24px}
+  .card{border-top:1px solid var(--line);padding-top:12px}
+  .card .kk{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3vw,44px);font-weight:600;line-height:1}
+  .card .ll{font-size:12.5px;line-height:1.5;color:#3a362f;margin-top:6px}
+  .card .src{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mute);margin-top:6px}
+
+  .read{max-width:770px;margin-top:20px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .read h3{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:400;margin:34px 0 10px}
+  ul.f{list-style:none;padding:0;margin:0;max-width:770px}
+  ul.f li{border-bottom:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:14px;line-height:1.55}
+  ul.f li b{font-family:Fraunces,Georgia,serif;font-size:16px;font-weight:600}
+  ul.f li .ix{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--accent);padding-top:3px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:760px){.rb{grid-template-columns:110px 1fr 50px}.grid2{grid-template-columns:1fr}.cols{gap:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa VII · Córdoba en el mapa</span></header>
+  <h1>Córdoba<br><em>en el mapa</em></h1>
+  <p class="dek">Dónde está el ecosistema cordobés en los rankings y en el capital, entre 2018 y 2026.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">Índice de ciudades</span><span class="pn">StartupBlink 2026</span></div>
+    <h2>Segunda de Argentina, 228 del mundo, 13 de Sudamérica</h2>
+  </div>
+  <div id="rb"></div>
+  <p class="note">Posición global de las ciudades argentinas en el índice 2026 (barra más larga, peor puesto). Córdoba bajó 15 puestos respecto de 2025, cuando estaba en el 213. Buenos Aires está en el 86; Rosario en el 629 y Mendoza en el 755. En el índice hay 1.500 ciudades.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Valor</span><span class="pn">Startup Genome, GSER 2024</span></div>
+    <h2>US$ 321 millones de valor de ecosistema, 14 en América Latina</h2>
+  </div>
+  <div class="grid2">
+    <div class="card"><div class="kk">#14</div><div class="ll">ecosistema de América Latina en el GSER 2024.</div><div class="src">Startup Genome, 2024</div></div>
+    <div class="card"><div class="kk">+287%</div><div class="ll">crecimiento anual compuesto del valor de ecosistema entre 2021 y 2023. Pasó a US$ 321 millones. En el GSER 2025 fue el único de América Latina que siguió creciendo: +9%.</div><div class="src">Startup Genome, 2024 y 2025</div></div>
+    <div class="card"><div class="kk">Top 10</div><div class="ll">en talento accesible dentro de América Latina: la métrica de costo y disponibilidad de talento técnico.</div><div class="src">GSER 2024</div></div>
+    <div class="card"><div class="kk">20+</div><div class="ll">incubadoras y 8 instituciones de capital emprendedor, el triple que seis años antes. La inversión Serie A creció 167%.</div><div class="src">GSER 2024</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Capital</span><span class="pn">Agencia Córdoba Innovar y Emprender, 2012–2025</span></div>
+    <h2>El capital sube en ciclos y depende de dos o tres operaciones</h2>
+  </div>
+  <div class="cols" id="cols"></div>
+  <p class="note colnote">Monto invertido en startups cordobesas por año, en millones de dólares. 2021 y 2023 estimados a partir de las variaciones que publica el informe. En 2022 la ronda de clicOH (US$ 25 millones) explicó el 53% del total; en 2024 una operación de US$ 12 millones. En 2025 fueron US$ 10,7 millones, 62,5% menos que 2024, con mediana de US$ 200.000 y ticket promedio de US$ 509.000.</p>
+  <p class="note" style="max-width:76ch">El largo plazo: entre 2012 y 2025 hubo 280 rondas de 147 startups. El promedio pasó de 6 rondas y US$ 1,9 millones por año (2012–2015) a 18 y US$ 5,5 millones (2016–2020) y a 33 y US$ 20,5 millones (2021–2025). El 71% del capital fue extranjero, sobre todo de fondos institucionales; el local ganó en 2013, 2017, 2018, 2019 y 2025.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Factores</span><span class="pn">Qué explica la posición</span></div>
+    <h2>Talento barato, capital escaso, política pública activa</h2>
+  </div>
+  <ul class="f">
+    <li><span class="ix">01</span><div><b>Talento universitario.</b> La UNC, la UTN y las privadas producen ingenieros y programadores a un costo que en el GSER la ubica en el top 10 latinoamericano de talento accesible. Es el factor que más se repite en las dos metodologías.</div></li>
+    <li><span class="ix">02</span><div><b>Costo por ronda.</b> El top 20 latinoamericano en "bang for buck": con el mismo capital se compra más meses de pista que en Buenos Aires, Santiago o São Paulo.</div></li>
+    <li><span class="ix">03</span><div><b>Política provincial.</b> La Agencia coinvirtió en el 30% de las rondas del período y en 83 startups desde 2017; sus tickets son menores que los privados.</div></li>
+    <li><span class="ix">04</span><div><b>Oferta de fondos.</b> Ocho instituciones de capital emprendedor, el triple que en 2018, más una red de ángeles que en los años buenos puso más que los fondos.</div></li>
+    <li><span class="ix">05</span><div><b>Especialización.</b> Agtech, healthtech, biotech y economía del conocimiento. Son sectores con valor de exportación y con compradores internacionales.</div></li>
+    <li><span class="ix">06</span><div><b>El techo.</b> La mediana de ronda es de US$ 200.000 y en 2025 hubo US$ 10,7 millones en total. Faltan series A grandes y salidas: el valor de ecosistema se mide por valuaciones y exits, y ahí Córdoba sigue siendo chica.</div></li>
+    <li><span class="ix">07</span><div><b>Los rankings son ruidosos.</b> StartupBlink pondera cantidad de startups, inversores y noticias; Startup Genome, valor de ecosistema y financiación. Córdoba quedó 14 en América Latina en 2024 y cayó 15 puestos globales en 2026. Un solo año de pocas rondas mueve el puesto.</div></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Lectura</span><span class="pn">Qué significa</span></div>
+    <h2>Talento, costo y capital</h2>
+  </div>
+  <div class="read">
+    <p>Córdoba se sostiene en dos patas: gente formada a bajo costo y una política pública que financia la primera ronda. Con eso llegó al puesto 14 de América Latina en el GSER 2024 y al segundo lugar de Argentina en StartupBlink. El valor de ecosistema creció 287% entre 2021 y 2023, más rápido que el promedio de la región.</p>
+    <p>El problema es la profundidad. El capital anual se mueve con una o dos operaciones y la mediana de ronda es de US$ 200.000. En 2025, con el mejor año de capital local desde 2018, el total fue de US$ 10,7 millones. Un ecosistema que depende de rondas semilla y de coinversión pública no puede sostener puestos altos en rankings que miden valuaciones.</p>
+    <p>Los dos rankings dicen lo mismo con distinta vara. Startup Genome premia a Córdoba por talento y costo; StartupBlink la castiga cuando el flujo de rondas se enfría. Con dos puntos de serie, 15 puestos de diferencia en StartupBlink no describen un cambio de ecosistema.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: StartupBlink Global Startup Ecosystem Index 2026; Startup Genome GSER 2024 y 2025; Estudio del Capital Emprendedor en la Provincia de Córdoba 2012–2025 (Agencia Córdoba Innovar y Emprender); Córdoba Startup Monitor 2026.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/coinvertidas.html">Cartera de la Agencia</a> · <a href="/impacto.html">Otras líneas</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+const ranks=[["Buenos Aires",86],["Córdoba",228],["Rosario",629],["Mendoza",755]];
+document.getElementById("rb").innerHTML = ranks.map(([n,v])=>`<div class="rb ${n==="Córdoba"?"me":""}"><div class="name">${n}</div><div class="track"><div class="fill" style="width:${v/800*100}%"></div></div><div class="v">#${v}</div></div>`).join("");
+
+const vc=[[2021,8.6,""],[2022,46.8,"clicOH 25 M"],[2023,7.9,""],[2024,28.5,"una ronda de 12 M"],[2025,10.7,""]];
+const max=46.8;
+document.getElementById("cols").innerHTML = vc.map(([y,v,ann])=>`<div class="col"><div class="val">${v.toFixed(1).replace(".",",")}</div>${ann?`<div class="big">${ann}</div>`:""}<div class="bar" style="height:${v/max*80}%"></div><div class="yr">${y}</div></div>`).join("");
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Córdoba 2018 a 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f2eee4; --ink:#14120f; --mute:#6f6a60; --line:#cfc8b8; --accent:#b23a12; --accent-soft:#e8c7b8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .serif{font-family:Fraunces,Georgia,serif}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin:0 0 6px}
+  .plate-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .plate-num{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  .plate-title{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 4px}
+  .rule{height:1px;background:var(--line);margin:18px 0}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:64ch}
+
+  /* portada */
+  header.cover{min-height:92vh;display:flex;flex-direction:column;justify-content:space-between;padding:36px 0 20px}
+  .cover .top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;
+                font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+  .cover h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(70px,15vw,210px);line-height:.84;
+            letter-spacing:-.045em;margin:0}
+  .cover h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .cover .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.6vw,34px);font-weight:300;line-height:1.22;max-width:22ch;margin:26px 0 0}
+  .cover .bot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+  .cover .bot .num{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute);line-height:1.7}
+  .cover .bot .big{font-family:Fraunces,Georgia,serif;font-size:clamp(54px,9vw,140px);font-weight:300;line-height:.8}
+
+  /* ediciones */
+  .ediciones{display:grid;grid-template-columns:repeat(7,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+  .ed{padding:16px 14px 18px;border-right:1px solid var(--line);position:relative}
+  .ed:last-child{border-right:0}
+  .ed .y{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute);letter-spacing:.08em}
+  .ed .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.4vw,54px);font-weight:600;line-height:1;margin:8px 0 2px;letter-spacing:-.02em}
+  .ed .c{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--mute)}
+  .ticks{display:flex;flex-wrap:wrap;gap:2px;margin-top:12px;align-content:flex-start;height:120px}
+  .ticks i{width:3px;height:9px;background:var(--ink);opacity:.55;display:block}
+  .ed.gap{background:repeating-linear-gradient(135deg,rgba(0,0,0,.045) 0 2px,transparent 2px 6px)}
+  .ed.gap .n{color:var(--mute)}
+
+  /* matriz */
+  .matrix{border-top:1px solid var(--ink);margin-top:14px}
+  .mrow{display:grid;grid-template-columns:minmax(160px,24vw) repeat(7,1fr);align-items:center;
+        border-bottom:1px solid var(--line);min-height:30px;cursor:default}
+  .mrow.head{border-bottom:1px solid var(--ink);min-height:26px}
+  .mrow .name{font-family:Inter,sans-serif;font-size:12px;padding:4px 8px 4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mrow.head .name,.mrow.head .cell{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;color:var(--mute)}
+  .cell{height:30px;position:relative;display:flex;align-items:center;justify-content:center}
+  .cell + .cell{border-left:1px solid rgba(0,0,0,.06)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--ink);display:block}
+  .ring{width:11px;height:11px;border:1.6px solid var(--accent);border-radius:50%;display:block;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+  .mrow:hover{background:rgba(178,58,18,.055)}
+  .mrow:hover .name{font-weight:500}
+  .mrow.off .name{color:var(--mute)}
+  .mrow.off .dot{background:var(--mute);opacity:.7}
+  .mrow.off .ring{border-color:var(--mute)}
+  .mrow.dividir{min-height:24px;border-bottom:1px solid var(--ink);background:rgba(0,0,0,.03)}
+  .mrow.dividir .name{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+
+  /* rondas */
+  .rounds{margin-top:18px}
+  .r{display:grid;grid-template-columns:minmax(120px,18vw) 58px 76px 1fr;gap:0 14px;align-items:baseline;
+     padding:14px 0;border-bottom:1px solid var(--line)}
+  .r:first-child{border-top:1px solid var(--ink)}
+  .r .rn{font-family:Fraunces,Georgia,serif;font-size:19px;font-weight:600;line-height:1.1}
+  .r .ry,.r .rm{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--mute)}
+  .r .rm{font-weight:500;color:var(--ink)}
+  .r .inv{font-size:12px;line-height:1.9;color:#3a362f}
+  .r .inv span{white-space:nowrap;margin-right:12px;padding:2px 0;border-bottom:1px dotted transparent}
+  .r .inv span.pre{color:var(--accent);border-bottom-color:var(--accent)}
+  .r .inv span.pre::before{content:"● ";font-size:9px;vertical-align:1px}
+  .r .inv span::before{content:"○ ";font-size:9px;vertical-align:1px;color:var(--mute)}
+  .bar{height:3px;background:var(--ink);margin-top:6px;opacity:.85}
+
+  /* texto */
+  .read{margin-top:26px;max-width:760px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,23px);line-height:1.5;font-weight:300;margin:0 0 18px}
+  .read p b{font-weight:600}
+  .read .lead::first-letter{float:left;font-size:4.2em;line-height:.8;padding:4px 14px 0 0;font-weight:900}
+  .foot{margin-top:40px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:46ch}
+  a{color:inherit}
+  @media (max-width:760px){
+    .ediciones{grid-template-columns:repeat(4,1fr)}
+    .ed{border-bottom:1px solid var(--line)}
+    .matrix{overflow-x:auto}
+    .mrow{grid-template-columns:minmax(130px,40vw) repeat(7,34px)}
+    .r{grid-template-columns:1fr 46px 64px;grid-auto-rows:auto}
+    .r .inv{grid-column:1 / -1}
+  }
+</style>
+</head>
+<body>
+
+<header class="cover wrap">
+  <div class="top"><span>Atlas mínimo</span><span>Foro de Inversiones · Córdoba · 2018 a 2026</span></div>
+  <div>
+    <h1>FORO<br><em>2018 a 26</em></h1>
+    <p class="dek">Siete ediciones y nueve rondas. Quién figura en cada lista y quién estaba antes de que el dinero cambiara de manos.</p>
+  </div>
+  <div class="bot">
+    <div class="num">4.241 registros (únicos por edición)<br>2.535 correos distintos<br>2.103 empresas distintas<br>33 inversores · 9 rondas</div>
+    <div class="big">7<span style="font-size:.3em;letter-spacing:0;vertical-align:.6em"> ed.</span></div>
+  </div>
+</header>
+
+<section class="wrap" style="padding-top:70px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Placa I</span><span class="plate-num">Inscriptos por edición</span></div>
+    <h2 class="plate-title">La platea crece, y la lista se llena de gente que no decide</h2>
+  </div>
+  <div class="ediciones" id="ediciones"></div>
+  <p class="note" style="margin-top:12px">Cada trazo es un registro. Los 4.241 registros son únicos dentro de cada edición; una misma persona puede figurar en varias. La suma de correos distintos es 2.535. Las ediciones de 2018, 2019 y 2022 son listas de invitación; 2023 a 2026 son inscripciones. 2026 además tiene acreditación: 522 filas y 427 correos, el 41,7% de los inscriptos con correo. No hubo edición en 2020 ni en 2021.</p>
+</section>
+
+<section class="wrap" style="padding-top:90px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Placa II</span><span class="plate-num">Inversores de rondas · matrices de presencia</span></div>
+    <h2 class="plate-title">Los que financian están en la lista antes o después</h2>
+  </div>
+  <div class="matrix" id="matrix"></div>
+  <p class="note" style="margin-top:12px">● figura en la lista de esa edición. ○ inversor en una ronda de ese año. Filas ordenadas por primera edición. Los 33 inversores que aparecen en las nueve rondas con monto. Diez de ellos figuran en alguna edición.</p>
+</section>
+
+<section class="wrap" style="padding-top:90px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Placa III</span><span class="plate-num">Nueve rondas con monto</span></div>
+    <h2 class="plate-title">US$ 19,7 millones de 46,7 pasaron por un inversor que se sentó en la platea</h2>
+  </div>
+  <div class="rounds" id="rounds"></div>
+  <p class="note" style="margin-top:12px">En rojo, inversores que figuran en una lista del foro antes o en el año de la ronda. Seis de las nueve rondas tienen al menos uno. En 2026 no hay ningún caso posterior: la edición es de julio y la ronda de Satellites on Fire es de abril.</p>
+</section>
+
+<section class="wrap" style="padding-top:100px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Placa IV</span><span class="plate-num">Lectura</span></div>
+    <h2 class="plate-title">Una red de financiamiento, sin prueba de causa</h2>
+  </div>
+  <div class="read">
+    <p class="lead">Las listas mezclan fondos de venture capital, corporativos, organismos públicos y cámaras. El 42,2% del capital de las nueve rondas cordobesas con monto (US$ 19,7 M de US$ 46,7 M) pasó por un inversor que figura en una lista antes o en el año de la ronda. El foro es un lugar donde la red se mira a sí misma, y la única razón por la que se puede estudiar.</p>
+    <p>El dato que más resiste es anterior a cualquier ronda: <b>11 de los 58 inversores</b> que operan en Córdoba figuran en una lista antes de su primera compra en la provincia. No prueba que el foro los haya traído. Marca el momento en que entran a la conversación.</p>
+    <p>El corte del Monitor da una diferencia grande, 49,1% contra 23,3% de empresas con capital (n=55 y n=163), que se achica a 20,8 puntos al emparejar por etapa, sector y socios. Sigue siendo selección: las que van ya estaban en ronda.</p>
+    <p class="para">Faltan fechas de ronda y registro de reuniones. Con esos datos cada caso se puede fechar y comparar. Sin ellos el vínculo queda en una coincidencia de año.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: listados de inscripción por edición (2018 a 2026); tracker de inversiones de Córdoba; planilla de capital; Córdoba Startup Monitor 2026; Agencia Córdoba Innovar y Emprender.</div>
+  <div class="col">Estudio completo: <a href="https://cordoba-inversiones.vercel.app/estudio">cordoba-inversiones.vercel.app/estudio</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+const A = ["2018","2019","2022","2023","2024","2025","2026"];
+fetch("data.json").then(r=>r.json()).then(D=>{
+  // Placa I
+  const ed = document.getElementById("ediciones");
+  A.forEach((y,i)=>{
+    const c = D.cuentas[i];
+    const d = document.createElement("div");
+    d.className = "ed";
+    const ticks = Math.round(c/16);
+    d.innerHTML = `<div class="y">${y}</div><div class="n">${c.toLocaleString("es-AR")}</div>
+      <div class="c">registros</div><div class="ticks">${"<i></i>".repeat(ticks)}</div>`;
+    ed.appendChild(d);
+  });
+  // Placa II
+  const m = document.getElementById("matrix");
+  const head = document.createElement("div");
+  head.className = "mrow head";
+  head.innerHTML = `<div class="name">INVERSOR</div>` + A.map(y=>`<div class="cell">${y.slice(2)}</div>`).join("");
+  m.appendChild(head);
+  const dentro = D.inversores.filter(i=>i.primera).sort((a,b)=>a.primera-b.primera || a.nombre.localeCompare(b.nombre));
+  const fuera = D.inversores.filter(i=>!i.primera).sort((a,b)=>a.nombre.localeCompare(b.nombre));
+  const invs = dentro.concat(fuera);
+  invs.forEach(inv=>{
+    if(!inv.primera && inv===fuera[0]){
+      const d = document.createElement("div");
+      d.className = "mrow dividir";
+      d.innerHTML = `<div class="name">Sin edición (${fuera.length})</div>` + A.map(()=>`<div class="cell"></div>`).join("");
+      m.appendChild(d);
+    }
+    const row = document.createElement("div");
+    row.className = "mrow" + (inv.primera ? "" : " off");
+    row.title = inv.nombre + (inv.primera ? ` — primera edición ${inv.primera}` : " — sin edición");
+    row.innerHTML = `<div class="name">${inv.nombre}</div>` +
+      A.map(y=>{
+        const has = inv.anios.includes(+y);
+        const rnd = inv.rondas.some(r=>String(r.anio)===y);
+        return `<div class="cell">${has?'<span class="dot"></span>':''}${rnd?'<span class="ring"></span>':''}</div>`;
+      }).join("");
+    m.appendChild(row);
+  });
+  // Placa III
+  const rd = document.getElementById("rounds");
+  const max = Math.max(...D.rondas.map(r=>r.monto||0));
+  D.rondas.forEach(r=>{
+    const el = document.createElement("div");
+    el.className = "r";
+    const chips = r.inversores.map(n=>`<span class="${r.previos.includes(n)?'pre':''}">${n}</span>`).join("");
+    el.innerHTML = `<div class="rn">${r.empresa}</div><div class="ry">${r.anio}</div>
+      <div class="rm">US$ ${String(r.monto).replace(".",",")} M</div>
+      <div class="inv">${chips}<div class="bar" style="width:${Math.max(3,(r.monto||0)/max*100)}%"></div></div>`;
+    rd.appendChild(el);
+  });
+});
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

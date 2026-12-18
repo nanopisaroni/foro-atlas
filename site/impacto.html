@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Otras líneas de impacto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-bottom:6px}
+  .plate-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .plate-num{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  .plate-title{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 4px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:66ch}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  a{color:inherit}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:30ch;margin:0 0 46px}
+
+  /* fichas */
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+  .card{padding:18px 16px 22px;border-right:1px solid var(--line)}
+  .card:last-child{border-right:0}
+  .card .k{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4.4vw,64px);font-weight:600;line-height:.95;letter-spacing:-.02em}
+  .card .k small{font-size:.45em;font-weight:300;color:var(--mute)}
+  .card .l{font-size:11.5px;line-height:1.45;margin-top:8px;color:#3a362f}
+  .card .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mute);margin-top:6px}
+  .card.up .k{color:var(--accent)}
+
+  /* barras */
+  .units{display:grid;grid-template-columns:repeat(46,1fr);gap:2px;margin-top:26px;max-width:100%}
+  .units i{display:block;padding-bottom:100%;background:rgba(20,18,15,.16)}
+  .units i.on{background:var(--accent)}
+  .unitread{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute);margin-top:12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .unitread span{display:inline-block;width:10px;height:10px}
+  .unitread .u1{background:rgba(20,18,15,.16)}
+  .unitread .u2{background:var(--accent);margin-left:10px}
+  .bars{margin-top:26px}
+  .brow{display:grid;grid-template-columns:minmax(200px,30vw) 1fr 110px;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .brow .bl{font-size:12.5px}
+  .brow .bl b{display:block;font-family:Fraunces,Georgia,serif;font-size:17px;font-weight:600}
+  .track{height:22px;background:rgba(0,0,0,.05);position:relative}
+  .fill{height:100%;background:var(--ink)}
+  .fill.accent{background:var(--accent)}
+  .brow .bv{font-family:"IBM Plex Mono",monospace;font-size:12px;text-align:right}
+
+  /* anios */
+  .ybars{display:flex;align-items:flex-end;gap:6px;height:120px;margin-top:22px;border-bottom:1px solid var(--ink)}
+  .yb{flex:1;background:rgba(20,18,15,.13);position:relative}
+  .yb b{position:absolute;bottom:0;left:0;right:0;background:var(--ink);display:block}
+  .yb span{position:absolute;bottom:-18px;left:0;font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--mute)}
+  .legend{font-size:11.5px;color:var(--mute);margin-top:26px;font-family:"IBM Plex Mono",monospace}
+
+  .read{max-width:760px;margin-top:30px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:52ch}
+  @media (max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.card{border-bottom:1px solid var(--line)}.brow{grid-template-columns:1fr}.brow .bv{text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa V · Otras líneas de impacto</span></header>
+  <h1>Empleo,<br><em>empresas</em></h1>
+  <p class="dek">Empleo, facturación y financiamiento de las empresas que pasaron por el foro.</p>
+
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Comparación</span><span class="plate-num">Directorio del Monitor 2026</span></div>
+    <h2 class="plate-title">78 de las 333 fichas del Monitor tienen a una empresa que pasó por el foro</h2>
+  </div>
+  <div class="grid" id="cards"></div>
+  <p class="note" style="margin-top:12px">El Monitor tiene 333 fichas, de las cuales 232 están completas. En 78 aparece en alguna edición al menos una empresa con ese nombre. Se excluyen 4 fichas de instituciones: Agencia Córdoba Innovar y Emprender, CorLab, Escuela de Innovación y Kalei Ventures. La comparación es contra las 255 restantes.</p>
+</div>
+
+<section class="wrap" style="padding-top:80px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Escala</span><span class="plate-num">Empleo</span></div>
+    <h2 class="plate-title">Proyección: entre 0,15% y 0,25% del empleo privado registrado de Córdoba</h2>
+  </div>
+  <div class="units" id="units"></div>
+  <div class="unitread"><span class="u1"></span> 1 cuadrado = 500 puestos privados registrados en Córdoba · <span class="u2"></span> 1,5 a 2,6 cuadrados: proyección de empleo en las 78 empresas del foro</div>
+  <p class="note" style="margin-top:14px">Proyección, no medición. El Monitor publica 3.400 empleos en 205 startups relevadas (16,6 por empresa) y la distribución por rangos, sin detalle por empresa. El promedio de 16,6 aplicado a las 78 empresas del foro da 1.295 puestos. El promedio de los rangos da 757. Supuestos: el 16,6 es el promedio de las 205 startups del Monitor y no todas las 78 empresas del foro son startups; el empleo no se publica por empresa. La referencia provincial es el empleo privado registrado que informa SIPA: 509.000 puestos.</p>
+</section>
+
+<section class="wrap" style="padding-top:80px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Creación</span><span class="plate-num">Empresas</span></div>
+    <h2 class="plate-title">25 de las 94 startups fundadas desde 2018 en el Monitor pasaron por el foro</h2>
+  </div>
+  <div class="ybars" id="ybars"></div>
+  <div class="legend">FICHAS DEL MONITOR CON AÑO DE FUNDACIÓN (112) · LA PARTE NEGRA INDICA EMPRESAS QUE ESTUVIERON EN EL FORO</div>
+  <p class="note" style="margin-top:34px">En Córdoba se constituyeron 16.998 sociedades entre 2022 y 2025, según la Provincia. El Monitor relevó 94 startups fundadas desde 2018; 25 tienen presencia en las listas. El foro toca una parte chica de la creación empresarial y concentrada en el segmento de tecnología y salud.</p>
+</section>
+
+<section class="wrap" style="padding-top:80px">
+  <div class="plate">
+    <div class="plate-head"><span class="plate-num">Lectura</span><span class="plate-num">Qué significa</span></div>
+    <h2 class="plate-title">El foro reúne empresas que ya existían</h2>
+  </div>
+  <div class="read">
+    <p>El empleo de las empresas del foro pesa poco en la provincia. Pesa igual el resto del ecosistema startup: 3.400 puestos sobre 509.000 son 0,7%. La diferencia entre las empresas del foro y las demás es de 5 puntos o menos en empleados (94,5% contra 90,6%), facturación (76,8% contra 81,4%) y socios (2,9 contra 3,2).</p>
+    <p>La brecha grande está en el capital: 49,1% de las empresas del foro contra 23,3% de las otras. Después de emparejar por etapa, sector y socios quedan 20,8 puntos. El financiamiento público marca 50,9% contra 37,0%, con 13,9 puntos. En empleados, facturación y socios la diferencia es de 5 puntos o menos.</p>
+    <p>La creación de empresas sigue el mismo patrón. Las 25 startups fundadas desde 2018 que figuran en listas forman parte de una camada de 94 empresas que ya existía. La lista no concentra la creación: la reúne.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: Córdoba Startup Monitor 2026 (333 fichas); listados de inscripción del Foro 2018–2026; SIPA, empleo privado registrado por provincia (julio 2026); Provincia de Córdoba, sociedades constituidas 2022–2025.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="https://cordoba-inversiones.vercel.app/estudio">Estudio completo</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+fetch("impacto.json").then(r=>r.json()).then(D=>{
+  const cards=[
+    {k:D.en_listas, s:"DE "+D.monitor, l:`empresas del Monitor con presencia en listas del foro (n=${D.en_listas})`},
+    {k:D.empleados.si[0]+"%", s:"CONTRA "+D.empleados.no[0]+"%", l:`tienen al menos un empleado (n=${D.empleados.si[1]} y n=${D.empleados.no[1]})`},
+    {k:D.facturo.si[0]+"%", s:"CONTRA "+D.facturo.no[0]+"%", l:`facturaron el último año (n=${D.facturo.si[1]} y n=${D.facturo.no[1]})`},
+    {k:D.fin_publico.si[0]+"%", s:"CONTRA "+D.fin_publico.no[0]+"%", l:`recibieron financiamiento público (n=${D.fin_publico.si[1]} y n=${D.fin_publico.no[1]})`},
+  ];
+  document.getElementById("cards").innerHTML = cards.map(c=>
+    `<div class="card"><div class="k">${c.k}</div><div class="l">${c.l}</div><div class="s">${c.s}</div></div>`).join("");
+
+  // unit chart: 1 cuadrado = 500 puestos privados registrados en Córdoba
+  const sq = Math.round(D.empleo_privado_cordoba/500); // 1018
+  let html="";
+  for(let i=0;i<sq;i++){
+    if(i<2) html += `<i class="on"></i>`;
+    else if(i===2) html += `<i style="background:linear-gradient(to right,var(--accent) 66%,rgba(20,18,15,.16) 66%)"></i>`;
+    else html += `<i></i>`;
+  }
+  document.getElementById("units").innerHTML = html;
+
+  // empresas fundadas por año
+  const ys = (D.year_series||[]).filter(x=>x.anio>=2014 && x.anio<=2024);
+  const maxy = Math.max(...ys.map(x=>x.total), 1);
+  document.getElementById("ybars").innerHTML = ys.map(x=>
+    `<div class="yb" style="height:${Math.max(2,x.total/maxy*100)}%" title="${x.anio}: ${x.total} fichas, ${x.listas} en listas"><b style="height:${x.listas/x.total*100}%"></b><span>${String(x.anio).slice(2)}</span></div>`).join("");
+});
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Flujos de empleo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:36ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:72ch;margin-top:10px}
+  .legend{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute);margin-top:18px}
+  .sw{display:inline-block;width:22px;height:2px;vertical-align:3px;margin-right:6px}
+  .sw.a{background:var(--ink)} .sw.b{background:var(--accent)}
+
+  table{width:100%;border-collapse:collapse;margin-top:26px}
+  th{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:1px solid var(--ink);font-weight:400}
+  td{padding:8px 6px;border-bottom:1px solid var(--line);font-size:13px}
+  td.n{font-family:"IBM Plex Mono",monospace;font-size:12px}
+  tr.hl td{background:rgba(178,58,18,.07)}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:22px}
+  .st{padding:18px 16px 22px;border-right:1px solid var(--line)}
+  .st:last-child{border-right:0}
+  .st .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1}
+  .st .l{font-size:12px;color:#3a362f;margin-top:8px;line-height:1.45}
+  .st .s{font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:var(--mute);margin-top:6px}
+
+  .read{max-width:770px;margin-top:20px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:760px){.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa X · Flujos de empleo</span></header>
+  <h1>Los<br><em>flujos</em></h1>
+  <p class="dek">Cuántos puestos se crean por mes, cuántos se destruyen y por qué el saldo da negativo.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">Gran Córdoba</span><span class="pn">Encuesta de Indicadores Laborales, mensual</span></div>
+    <h2>Se contratan 11.000 personas por mes y se despiden 12.000</h2>
+  </div>
+  <div id="chart"></div>
+  <div class="legend"><span><i class="sw a"></i>tasa de entrada</span><span><i class="sw b"></i>tasa de salida</span><span>en % del empleo, mensual</span></div>
+  <p class="note">Tasas mensuales de entrada y salida de personal en empresas privadas de 10 o más empleados del Gran Córdoba. La serie empieza en 1998; acá se muestra desde 2018. La Encuesta de Indicadores Laborales se aplica a empresas grandes y medianas, así que describe el núcleo formal del mercado laboral, no a las micropymes ni al sector informal.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Promedios por año</span><span class="pn">Tasas mensuales, % del empleo</span></div>
+    <h2>El saldo fue positivo hasta 2023 y negativo desde 2024</h2>
+  </div>
+  <table id="t">
+    <thead><tr><th>Año</th><th>Entrada</th><th>Salida</th><th>Saldo</th><th>Rotación</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Cuánto es</span><span class="pn">Estimación a partir de las tasas</span></div>
+    <h2>El mercado contrata todo el tiempo y no crece</h2>
+  </div>
+  <div class="stats">
+    <div class="st"><div class="n">2,27%</div><div class="l">tasa de entrada promedio por mes en 2025. Con 509.000 puestos privados registrados son unos 11.600 ingresos mensuales.</div><div class="s">EIL, Gran Córdoba</div></div>
+    <div class="st"><div class="n">2,36%</div><div class="l">tasa de salida promedio. Unos 12.000 por mes. La diferencia de 0,08 puntos da el saldo negativo.</div><div class="s">EIL</div></div>
+    <div class="st"><div class="n">2,1%</div><div class="l">de rotación mensual promedio: cerca de un cuarto del empleo cambia de persona por año.</div><div class="s">EIL, Gran Córdoba</div></div>
+  </div>
+  <p class="note">Las cifras de personas son una aproximación: se aplica la tasa del Gran Córdoba al total de asalariados privados registrados de la provincia. La EIL releva empresas de 10 o más empleados en el Gran Córdoba; no cubre micropymes, ni el sector público, ni el trabajo informal.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Estructura</span><span class="pn">Asalariados registrados por rama</span></div>
+    <h2>La estructura casi no se movió</h2>
+  </div>
+  <table id="t2">
+    <thead><tr><th>Rama</th><th>2018</th><th>2026</th><th>Share 2018</th><th>Share 2026</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note">Asalariados registrados en el cuarto trimestre de 2018 y el primero de 2026. Comercio e industria son un quinto del empleo registrado cada uno; construcción bajó de 6,9% a 5,7% del total.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Lectura</span><span class="pn">Qué muestra el flujo</span></div>
+    <h2>No falta contratación: falta que el saldo cierre</h2>
+  </div>
+  <div class="read">
+    <p>El empleo privado registrado en Córdoba no se estancó porque las empresas hayan contratado poco. Se estancó porque contratan y despiden casi lo mismo. En el Gran Córdoba las altas representan 2,3% del empleo por mes y las bajas 2,4%: son unos 140.000 ingresos por año sobre un estante de 509.000 puestos.</p>
+    <p>Los años buenos se ven en el saldo. Entre 2021 y 2023 la entrada superó a la salida y el stock subió hasta 565.728 asalariados. Desde 2024 la salida supera la entrada todos los meses. No hubo un ajuste con un evento único: fue un goteo.</p>
+    <p>La estructura no explica la caída por sí sola. Comercio e industria conservan su peso, construcción perdió 1,2 puntos y transporte 1,1. Lo que cayó fue el volumen total, no la composición.</p>
+    <p>Ese es el límite de cualquier política de empleo fundada en crear empresas nuevas: para mover el stock hace falta que el flujo neto dure. Un programa que crea 3.000 puestos en startups equivale a dos semanas de rotación.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: Encuesta de Indicadores Laborales (Ministerio de Trabajo), Gran Córdoba, serie 1998–2026; serie provincial de empleo asalariado registrado, Q1 2026; EPH INDEC, 2º trimestre 2026; SIPA.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/empleo.html">El empleo</a> · <a href="/provincia.html">La provincia</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+fetch("flujos.json").then(r=>r.json()).then(A=>{
+  const S=A.filter(d=>typeof d.ent==="number" && typeof d.sal==="number" && d.ym>="2018-01");
+  const W=1100,H=300,pad=0;
+  const xs=(i)=>40+i*(W-60)/(S.length-1);
+  const ys=(v)=>H-20-v*40;  // 0 at bottom, 4% at top
+  const line=(key,cls)=>`<polyline fill="none" stroke="${cls}" stroke-width="1.2" points="${S.map((d,i)=>xs(i)+","+ys(d[key]).toFixed(1)).join(" ")}"/>`;
+  let g="";
+  for(let v=0;v<=4;v++) g+=`<line x1="0" x2="${W}" y1="${ys(v)}" y2="${ys(v)}" stroke="rgba(20,18,15,.08)"/><text x="2" y="${ys(v)-4}" font-size="10" fill="#6f6a60" font-family="IBM Plex Mono,monospace">${v}%</text>`;
+  const yrs=["2018","2019","2020","2021","2022","2023","2024","2025","2026"];
+  let lbl=yrs.map(y=>{const i=S.findIndex(d=>d.ym.startsWith(y)); return i<0?"":`<text x="${xs(i)}" y="${H-2}" font-size="10" fill="#6f6a60" font-family="IBM Plex Mono,monospace">${y}</text>`}).join("");
+  document.getElementById("chart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">${g}${line("ent","#14120f")}${line("sal","#b23a12")}${lbl}</svg>`;
+
+  // promedio anual
+  const by={};
+  S.forEach(d=>{const y=d.ym.slice(0,4); (by[y]=by[y]||[]).push(d)});
+  const rows=Object.keys(by).sort().slice(-10).map(y=>{
+    const a=by[y], e=a.reduce((s,d)=>s+d.ent,0)/a.length, x=a.reduce((s,d)=>s+d.sal,0)/a.length, r=a.reduce((s,d)=>s+d.rot,0)/a.length;
+    return `<tr class="${y>='2024'?'hl':''}"><td class="n">${y}</td><td class="n">${e.toFixed(2).replace(".",",")}</td><td class="n">${x.toFixed(2).replace(".",",")}</td><td class="n">${(e-x>0?"+":"")}${(e-x).toFixed(2).replace(".",",")}</td><td class="n">${r.toFixed(2).replace(".",",")}</td></tr>`;
+  }).join("");
+  document.querySelector("#t tbody").innerHTML=rows;
+
+  const sec=[["Industria manufacturera",106690,110127],["Comercio",105656,116029],["Servicios inmobiliarios y empresariales",76593,80830],["Enseñanza",45621,45020],["Transporte y almacenamiento",38766,33831],["Construcción",37240,31521],["Agricultura y ganadería",30170,34490],["Servicios sociales y de salud",27280,29473],["Hotelería y restaurantes",21864,22528]];
+  const t18=536330,t26=550710;
+  document.querySelector("#t2 tbody").innerHTML=sec.map(([n,a,b])=>`<tr><td>${n}</td><td class="n">${a.toLocaleString("es-AR")}</td><td class="n">${b.toLocaleString("es-AR")}</td><td class="n">${(100*a/t18).toFixed(1).replace(".",",")}%</td><td class="n">${(100*b/t26).toFixed(1).replace(".",",")}%</td></tr>`).join("");
+});
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

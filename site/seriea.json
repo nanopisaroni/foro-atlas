@@ -1,0 +1,178 @@
+[
+ {
+  "name": "SecurityScorecard",
+  "hq": "Nueva York",
+  "year": 2015,
+  "amount": "US$ 12,5 M",
+  "lead": "Sequoia",
+  "kind": "Búsqueda",
+  "detail": "Tres avisos en Córdoba entre noviembre y diciembre de 2026: dos de IA y uno de seguridad.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/senior-security-engineer-internet-scanning-detection-at-securityscorecard-4496141457"
+ },
+ {
+  "name": "Cloudbeds",
+  "hq": "San Diego",
+  "year": 2016,
+  "amount": "US$ 3,14 M",
+  "lead": "s/d",
+  "kind": "Búsqueda",
+  "detail": "Dos avisos en Córdoba, diciembre de 2026: customer recovery y onboarding.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/customer-recovery-coach-at-cloudbeds-4500431093"
+ },
+ {
+  "name": "Yalo",
+  "hq": "Ciudad de México",
+  "year": 2016,
+  "amount": "US$ 10 M",
+  "lead": "s/d",
+  "kind": "Búsqueda",
+  "detail": "Un aviso: Sr Staff Software Engineer, Córdoba, publicado el 1 de diciembre de 2026.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/sr-staff-software-engineer-at-yalo-4496717130"
+ },
+ {
+  "name": "Ualá",
+  "hq": "Buenos Aires",
+  "year": 2018,
+  "amount": "US$ 10 M",
+  "lead": "Soros Fund Management",
+  "kind": "Equipo",
+  "detail": "Ingenieros con residencia en Córdoba.",
+  "conf": "Media",
+  "src": "https://www.uala.com.ar/"
+ },
+ {
+  "name": "PadSplit",
+  "hq": "Atlanta",
+  "year": 2019,
+  "amount": "US$ 10 M",
+  "lead": "s/d",
+  "kind": "Búsqueda",
+  "detail": "Dos avisos en Córdoba entre noviembre y diciembre de 2026: inside sales y lifecycle marketing.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/inside-sales-manager-b2c-fully-remote-south-america-at-padsplit-4501998322"
+ },
+ {
+  "name": "CookUnity",
+  "hq": "Nueva York",
+  "year": 2021,
+  "amount": "US$ 15,5 M",
+  "lead": "Fuel Venture Capital",
+  "kind": "Búsqueda",
+  "detail": "Un aviso senior full stack, ubicación Argentina sin provincia, publicado el 17 de noviembre de 2026.",
+  "conf": "Baja",
+  "src": "https://ar.linkedin.com/jobs/view/senior-full-stack-engineer-backend-oriented-growth-platform-at-cookunity-4491718931"
+ },
+ {
+  "name": "Superside",
+  "hq": "Oslo y Miami",
+  "year": 2021,
+  "amount": "US$ 30 M",
+  "lead": "Prosus Ventures",
+  "kind": "Búsqueda",
+  "detail": "Un aviso de motion designer, ubicación Argentina sin provincia, publicado el 14 de diciembre de 2026.",
+  "conf": "Baja",
+  "src": "https://ar.linkedin.com/jobs/view/motion-designer-at-superside-4496924231"
+ },
+ {
+  "name": "Buk",
+  "hq": "Santiago",
+  "year": 2021,
+  "amount": "US$ 5 M",
+  "lead": "s/d",
+  "kind": "Equipo",
+  "detail": "Un desarrollador con residencia en Córdoba. Un solo perfil.",
+  "conf": "Baja",
+  "src": "https://www.buk.co/"
+ },
+ {
+  "name": "CoverGo",
+  "hq": "Hong Kong",
+  "year": 2022,
+  "amount": "US$ 15 M",
+  "lead": "SemperVirens",
+  "kind": "Búsqueda",
+  "detail": "Un aviso: solutions architect, Fully Remote, agosto de 2026.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/solutions-architect-insurance-fully-remote-at-covergo-insurtech-4451377982"
+ },
+ {
+  "name": "Reap",
+  "hq": "Hong Kong",
+  "year": 2022,
+  "amount": "US$ 40 M",
+  "lead": "Acorn Pacific Ventures",
+  "kind": "Búsqueda",
+  "detail": "Un aviso de engineering manager, ubicación Argentina sin provincia, publicado el 12 de diciembre de 2026.",
+  "conf": "Baja",
+  "src": "https://ar.linkedin.com/jobs/view/engineering-manager-treasury-at-reap-4492979671"
+ },
+ {
+  "name": "clicOH",
+  "hq": "Córdoba",
+  "year": 2022,
+  "amount": "US$ 25 M",
+  "lead": "Tiger Global",
+  "kind": "Local",
+  "detail": "Logística de e-commerce, fundada en Córdoba.",
+  "conf": "Alta",
+  "src": "https://www.clicoh.com/"
+ },
+ {
+  "name": "Félix Pago",
+  "hq": "Miami y Buenos Aires",
+  "year": 2023,
+  "amount": "US$ 15,5 M",
+  "lead": "Castle Island Ventures",
+  "kind": "Búsqueda",
+  "detail": "Tres avisos en Córdoba entre octubre y noviembre de 2026: datos, CRM y riesgo.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/data-scientist-credit-risk-at-f%C3%A9lix-4494936179"
+ },
+ {
+  "name": "Spines",
+  "hq": "Miami",
+  "year": 2024,
+  "amount": "US$ 16 M",
+  "lead": "Zeev Ventures",
+  "kind": "Búsqueda",
+  "detail": "Cuatro avisos en Córdoba, publicados entre mayo y julio de 2026.",
+  "conf": "Alta",
+  "src": "https://ar.linkedin.com/jobs/view/designer-illustrator-at-spines-4423369175"
+ },
+ {
+  "name": "Kilimo",
+  "hq": "Córdoba",
+  "year": 2024,
+  "amount": "US$ 7,5 M",
+  "lead": "Emerald",
+  "kind": "Local",
+  "detail": "Agtech cordobesa de conservación de agua.",
+  "conf": "Alta",
+  "src": "https://kilimo.com/"
+ },
+ {
+  "name": "Wise CX",
+  "hq": "Las Varillas, Córdoba",
+  "year": 2025,
+  "amount": "US$ 16 M",
+  "lead": "Wayra (Telefónica)",
+  "kind": "Oficina",
+  "detail": "Casa matriz en Las Varillas y oficina nueva en Córdoba.",
+  "conf": "Media",
+  "src": "https://www.telefonica.com/es/sala-comunicacion/prensa/wayra-refuerza-apuesta-wise-cx-impulsar-crecimiento-brasil-espana/"
+ },
+ {
+  "name": "Belo",
+  "hq": "Buenos Aires",
+  "year": 2026,
+  "amount": "US$ 14 M",
+  "lead": "Tether",
+  "kind": "Equipo",
+  "detail": "Ingenieros con residencia en Córdoba.",
+  "conf": "Media",
+  "src": "https://www.belo.app/"
+ }
+]

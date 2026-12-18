@@ -1,0 +1,186 @@
+{
+ "monitor": 333,
+ "en_listas": 78,
+ "resto": 255,
+ "excluidas": [
+  [
+   "Agencia Córdoba Innovar y Emprender",
+   "Sector público"
+  ],
+  [
+   "CorLab",
+   "Sector público"
+  ],
+  [
+   "Escuela de Innovación",
+   "Institución educativa"
+  ],
+  [
+   "Kalei Ventures",
+   "Fondo o inversor"
+  ]
+ ],
+ "empleados": {
+  "si": [
+   94.5,
+   55
+  ],
+  "no": [
+   90.6,
+   159
+  ]
+ },
+ "capital": {
+  "si": [
+   49.1,
+   55
+  ],
+  "no": [
+   23.3,
+   163
+  ]
+ },
+ "facturo": {
+  "si": [
+   76.8,
+   56
+  ],
+  "no": [
+   81.4,
+   167
+  ]
+ },
+ "fin_publico": {
+  "si": [
+   50.9,
+   55
+  ],
+  "no": [
+   37.0,
+   162
+  ]
+ },
+ "con_empleados": 52,
+ "con_empleados_n": 55,
+ "con_capital": 27,
+ "con_empleados_capital": 25,
+ "con_anio": 30,
+ "o_empleados": 52,
+ "n_empleados_resp": 55,
+ "post2018": 94,
+ "post2018_listas": 25,
+ "empleo": {
+  "monitor_total": 3400,
+  "promedio": 16.6,
+  "proyectado": 1295,
+  "por_rango": 757
+ },
+ "empleo_privado_cordoba": 509000,
+ "sociedades_2022_2025": 16998,
+ "year_series": [
+  {
+   "anio": 2001,
+   "total": 1,
+   "listas": 0
+  },
+  {
+   "anio": 2007,
+   "total": 2,
+   "listas": 0
+  },
+  {
+   "anio": 2011,
+   "total": 1,
+   "listas": 0
+  },
+  {
+   "anio": 2012,
+   "total": 2,
+   "listas": 0
+  },
+  {
+   "anio": 2014,
+   "total": 2,
+   "listas": 1
+  },
+  {
+   "anio": 2015,
+   "total": 1,
+   "listas": 1
+  },
+  {
+   "anio": 2016,
+   "total": 4,
+   "listas": 1
+  },
+  {
+   "anio": 2017,
+   "total": 5,
+   "listas": 2
+  },
+  {
+   "anio": 2018,
+   "total": 19,
+   "listas": 2
+  },
+  {
+   "anio": 2019,
+   "total": 23,
+   "listas": 6
+  },
+  {
+   "anio": 2020,
+   "total": 19,
+   "listas": 6
+  },
+  {
+   "anio": 2021,
+   "total": 23,
+   "listas": 7
+  },
+  {
+   "anio": 2022,
+   "total": 9,
+   "listas": 4
+  },
+  {
+   "anio": 2023,
+   "total": 1,
+   "listas": 0
+  }
+ ],
+ "sector_att": [
+  [
+   "Healthtech",
+   16
+  ],
+  [
+   "Agtech",
+   8
+  ],
+  [
+   "E-commerce",
+   5
+  ],
+  [
+   "Asistencia técnica",
+   5
+  ],
+  [
+   "Edtech",
+   4
+  ],
+  [
+   "Fintech",
+   4
+  ],
+  [
+   "Ambiente y Economía Circular",
+   4
+  ],
+  [
+   "Finanzas",
+   3
+  ]
+ ]
+}

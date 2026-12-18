@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Las empresas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:38ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:72ch;margin-top:10px}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:22px}
+  .st{padding:18px 16px 22px;border-right:1px solid var(--line)}
+  .st:last-child{border-right:0}
+  .st .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1}
+  .st .l{font-size:12px;color:#3a362f;margin-top:8px;line-height:1.45}
+
+  /* column charts */
+  .cols{display:flex;align-items:flex-end;gap:26px;height:200px;margin-top:30px;border-bottom:1px solid var(--ink);padding:0 6px}
+  .col{flex:1;position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+  .col .bar{background:var(--ink)}
+  .col .val{font-family:"IBM Plex Mono",monospace;font-size:11px;margin-bottom:8px}
+  .col .yr{position:absolute;bottom:-22px;left:0;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute)}
+
+  /* horizontal type bars */
+  .tb{margin-top:24px}
+  .tbrow{display:grid;grid-template-columns:minmax(220px,30vw) 1fr 70px;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+  .tbrow .n{font-size:13px}
+  .tbrow .tr{height:14px;background:rgba(20,18,15,.06)}
+  .tbrow .fl{height:100%;background:var(--ink)}
+  .tbrow.me .fl{background:var(--accent)}
+  .tbrow .v{font-family:"IBM Plex Mono",monospace;font-size:12px;text-align:right}
+
+  table{width:100%;border-collapse:collapse;margin-top:24px}
+  th{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:1px solid var(--ink);font-weight:400}
+  td{padding:7px 6px;border-bottom:1px solid var(--line);font-size:13px}
+  td.n{font-family:"IBM Plex Mono",monospace;font-size:12px}
+
+  .read{max-width:770px;margin-top:20px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.cols{gap:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa XI · Las empresas</span></header>
+  <h1>Las<br><em>empresas</em></h1>
+  <p class="dek">Las 2.103 empresas que aparecen en las listas del foro, clasificadas y seguidas edición por edición.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">El universo</span><span class="pn">Listas 2018 a 2026, nombres normalizados</span></div>
+    <h2>Dos mil empresas pasaron una vez, y casi nadie volvió</h2>
+  </div>
+  <div class="stats">
+    <div class="st"><div class="n">2.103</div><div class="l">empresas únicas en las siete ediciones del foro, tras normalizar nombres.</div></div>
+    <div class="st"><div class="n">1.713</div><div class="l">aparecen en una sola edición: el 81%.</div></div>
+    <div class="st"><div class="n">125</div><div class="l">aparecen en tres o más ediciones.</div></div>
+    <div class="st"><div class="n">78</div><div class="l">están en el Monitor 2026, el único registro con atributos por empresa.</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Cómo llegaron</span><span class="pn">Primera aparición por edición</span></div>
+    <h2>La caída de 2022 y el salto de 2025</h2>
+  </div>
+  <div class="cols" id="first"></div>
+  <p class="note">Empresas distintas que aparecen por primera vez en cada edición. No hay edición en 2020 ni en 2021. El salto de 2025 y 2026 viene de la inscripción abierta: 1.047 y 1.509 registros.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Qué tipo de organizaciones son</span><span class="pn">Clasificación por reglas</span></div>
+    <h2>Empresas, universidades, fondos y cámaras</h2>
+  </div>
+  <div class="tb" id="types"></div>
+  <p class="note">Reglas, en orden: dominio del correo .edu.ar o .gob.ar (102); ficha del Monitor 2026 o cartera de la Agencia (99); actor del tracker de inversiones (20); palabra completa del nombre: cámara, educativa, pública, fondo, corporación, estudio o medio (321). Sin señal, la empresa queda en «Empresa» (1.561). Las que tienen ficha en el Monitor o en la cartera se agrupan como «Startup» (99). La planilla trae la regla aplicada a cada fila.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">El recorrido</span><span class="pn">Cuántos años después siguen apareciendo</span></div>
+    <h2>De cada cohorte, cuántas vuelven</h2>
+  </div>
+  <div class="tb" id="cohorts"></div>
+  <p class="note">Porcentaje de las empresas que aparecen por primera vez en cada edición y vuelven a figurar en una posterior. La cohorte 2018 casi no tiene oportunidad: después estuvo 2019 y de ahí 2022, 2023. La 2022 casi no volvió.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Tamaño y madurez</span><span class="pn">Las 78 que están en el Monitor 2026</span></div>
+    <h2>Cuántas emplean, cuántas facturan, cuántas levantaron capital</h2>
+  </div>
+  <div class="stats">
+    <div class="st"><div class="n">52/55</div><div class="l">tienen al menos un empleado, sobre las que responden.</div></div>
+    <div class="st"><div class="n">27</div><div class="l">levantaron capital privado.</div></div>
+    <div class="st"><div class="n">25</div><div class="l">tienen empleados y capital, la categoría de mayor tamaño.</div></div>
+    <div class="st"><div class="n">30</div><div class="l">tienen año de fundación informado; el resto no.</div></div>
+  </div>
+  <p class="note">El Monitor no publica cantidad de empleados por empresa. El tamaño se aproxima con tres variables: tiene empleados, levantó capital, facturó. En el Monitor 2026, las startups con 30 empleados o más son cerca del 10% y explican la mayor parte del empleo del sector.</p>
+  <table id="sectors"><thead><tr><th>Industria</th><th>Empresas en el Monitor</th></tr></thead><tbody></tbody></table>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Los que más volvieron</span><span class="pn">Ediciones en las que figuran</span></div>
+    <h2>La cartera se repite más que las empresas</h2>
+  </div>
+  <table id="top"><thead><tr><th>Empresa</th><th>Tipo</th><th>Ediciones</th><th>Años</th></tr></thead><tbody></tbody></table>
+  <p class="note">Las primeras posiciones son la Agencia, la UNC, Kalei Ventures, Incutex, Alaya y Deloitte. La repetición de la red institucional es más fuerte que la de cualquier empresa productiva.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Lectura</span><span class="pn">Qué muestra el recorrido</span></div>
+    <h2>El foro convoca, las empresas pasan</h2>
+  </div>
+  <div class="read">
+    <p>De 2.103 empresas que figuran en alguna edición, 1.713 aparecieron una sola vez. La lista se renueva casi por completo cada año: el foro muestra al ecosistema y no sostiene una comunidad estable.</p>
+    <p>Las que vuelven son instituciones. La Agencia Córdoba Innovar y Emprender figura en seis ediciones, la UNC en cinco, Kalei Ventures en seis, Incutex en cinco. La continuidad es de los apoyadores, no de las empresas.</p>
+    <p>Las cohortes más jóvenes tienen las tasas de retorno más bajas. La edición 2022 incorporó 249 empresas nuevas y volvieron 43, el 17%. La de 2023, con 238 nuevas, retuvo el 32% y fue la que más firmas puso en el Monitor: 24.</p>
+    <p>Las 78 que llegaron al Monitor tienen perfil de startup: 52 de 55 responden que tienen empleados y 27 levantaron capital. Ese es el subconjunto que el foro deja ver y que la inversión cordobesa conoce.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: listados de inscripción del Foro 2018 a 2026 (4.241 registros; 2.203 nombres, 24 marcadores descartados, sufijos societarios y variantes por similitud fusionados); Córdoba Startup Monitor 2026 (333 fichas); tracker de inversiones de Córdoba; cartera de la Agencia Córdoba Innovar y Emprender. Clasificación por tipo: reglas del pie, sujetas a error.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/empleo.html">El empleo</a> · <a href="/impacto.html">Otras líneas</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+fetch("empresas.json").then(r=>r.json()).then(D=>{
+  const max=Math.max(...D.primeras.map(x=>x.n));
+  document.getElementById("first").innerHTML=D.primeras.map(x=>`<div class="col"><div class="val">${x.n}</div><div class="bar" style="height:${x.n/max*85}%"></div><div class="yr">${x.y}</div></div>`).join("");
+
+  const tmax=D.tipos[0][1];
+  document.getElementById("types").innerHTML=D.tipos.map(([n,v])=>`<div class="tbrow"><div class="n">${n}</div><div class="tr"><div class="fl" style="width:${v/tmax*100}%"></div></div><div class="v">${v.toLocaleString("es-AR")}</div></div>`).join("");
+
+  document.getElementById("cohorts").innerHTML=D.cohortes.filter(x=>x.y<2026).map(x=>`<div class="tbrow me"><div class="n">Primera aparición ${x.y} (${x.n})</div><div class="tr"><div class="fl" style="width:${x.pct_vuelven}%"></div></div><div class="v">${x.pct_vuelven.toFixed(0)}%</div></div>`).join("");
+
+  document.querySelector("#sectors tbody").innerHTML=D.monitor.sectores.map(([s,v])=>`<tr><td>${s}</td><td class="n">${v}</td></tr>`).join("");
+
+  const top=[...D.empresas].sort((a,b)=>b.ed-a.ed||b.n-a.n).slice(0,12);
+  document.querySelector("#top tbody").innerHTML=top.map(e=>`<tr><td>${e.nombre}</td><td>${e.tipo}</td><td class="n">${e.ed}</td><td class="n">${e.years.join(", ")}</td></tr>`).join("");
+});
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

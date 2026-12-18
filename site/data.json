@@ -1,0 +1,607 @@
+{
+ "anios": [
+  "2018",
+  "2019",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "cuentas": [
+  180,
+  261,
+  583,
+  431,
+  576,
+  1041,
+  1169
+ ],
+ "total_registros": 4241,
+ "correos": 2535,
+ "empresas": 2182,
+ "rondas": [
+  {
+   "empresa": "clicOH",
+   "anio": 2022,
+   "monto": 25.0,
+   "inversores": [
+    "Tiger Global",
+    "Carao Ventures"
+   ],
+   "previos": []
+  },
+  {
+   "empresa": "Wibond",
+   "anio": 2022,
+   "monto": 6.0,
+   "inversores": [
+    "Fen Ventures",
+    "Kalei Ventures",
+    "Incutex",
+    "Latitud",
+    "FNV",
+    "NOA Capital",
+    "First Check"
+   ],
+   "previos": [
+    "Kalei Ventures",
+    "Incutex"
+   ]
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "anio": 2026,
+   "monto": 2.7,
+   "inversores": [
+    "Dalus Capital",
+    "Draper Associates",
+    "VitaminºC",
+    "Draper Cygnus"
+   ],
+   "previos": [
+    "Draper Cygnus"
+   ]
+  },
+  {
+   "empresa": "Avedian",
+   "anio": 2025,
+   "monto": 2.2,
+   "inversores": [
+    "Meet Capital"
+   ],
+   "previos": [
+    "Meet Capital"
+   ]
+  },
+  {
+   "empresa": "Anyone AI",
+   "anio": 2022,
+   "monto": 1.5,
+   "inversores": [
+    "Global Founders Capital",
+    "Canvas Ventures",
+    "Latitud",
+    "Magma Partners",
+    "Lotux VC",
+    "H20"
+   ],
+   "previos": []
+  },
+  {
+   "empresa": "Nippy",
+   "anio": 2023,
+   "monto": 1.0,
+   "inversores": [
+    "BID",
+    "Agencia Córdoba Innovar",
+    "Enlace",
+    "Boost",
+    "Venture Do",
+    "Sandbox"
+   ],
+   "previos": [
+    "BID"
+   ]
+  },
+  {
+   "empresa": "Kilimo",
+   "anio": 2024,
+   "monto": 7.5,
+   "inversores": [
+    "Emerald Technology Ventures",
+    "Yield Lab",
+    "Salkantay",
+    "Kamay",
+    "iThink"
+   ],
+   "previos": [
+    "Kamay",
+    "iThink"
+   ]
+  },
+  {
+   "empresa": "Sytex",
+   "anio": 2022,
+   "monto": 0.5,
+   "inversores": [
+    "Y Combinator"
+   ],
+   "previos": []
+  },
+  {
+   "empresa": "Filadd",
+   "anio": 2021,
+   "monto": 0.325,
+   "inversores": [
+    "Alaya Capital",
+    "Incutex",
+    "Y Combinator",
+    "Endeavor Argentina"
+   ],
+   "previos": [
+    "Alaya Capital",
+    "Incutex",
+    "Endeavor Argentina"
+   ]
+  }
+ ],
+ "inversores": [
+  {
+   "nombre": "Agencia Córdoba Innovar",
+   "clave": "agencia cordoba innovar",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Nippy",
+     "anio": 2023
+    }
+   ]
+  },
+  {
+   "nombre": "Alaya Capital",
+   "clave": "alaya capital",
+   "anios": [
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "primera": 2018,
+   "rondas": [
+    {
+     "empresa": "Filadd",
+     "anio": 2021
+    }
+   ]
+  },
+  {
+   "nombre": "BID",
+   "clave": "bid",
+   "anios": [
+    2022,
+    2023
+   ],
+   "primera": 2022,
+   "rondas": [
+    {
+     "empresa": "Nippy",
+     "anio": 2023
+    }
+   ]
+  },
+  {
+   "nombre": "Boost",
+   "clave": "boost",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Nippy",
+     "anio": 2023
+    }
+   ]
+  },
+  {
+   "nombre": "Canvas Ventures",
+   "clave": "canvas ventures",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Anyone AI",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Carao Ventures",
+   "clave": "carao ventures",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "clicOH",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Dalus Capital",
+   "clave": "dalus capital",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Satellites on Fire",
+     "anio": 2026
+    }
+   ]
+  },
+  {
+   "nombre": "Draper Associates",
+   "clave": "draper associates",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Satellites on Fire",
+     "anio": 2026
+    }
+   ]
+  },
+  {
+   "nombre": "Draper Cygnus",
+   "clave": "draper cygnus",
+   "anios": [
+    2023,
+    2025,
+    2026
+   ],
+   "primera": 2023,
+   "rondas": [
+    {
+     "empresa": "Satellites on Fire",
+     "anio": 2026
+    }
+   ]
+  },
+  {
+   "nombre": "Emerald Technology Ventures",
+   "clave": "emerald technology ventures",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Kilimo",
+     "anio": 2024
+    }
+   ]
+  },
+  {
+   "nombre": "Endeavor Argentina",
+   "clave": "endeavor",
+   "anios": [
+    2018,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "primera": 2018,
+   "rondas": [
+    {
+     "empresa": "Filadd",
+     "anio": 2021
+    }
+   ]
+  },
+  {
+   "nombre": "Enlace",
+   "clave": "enlace",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Nippy",
+     "anio": 2023
+    }
+   ]
+  },
+  {
+   "nombre": "FNV",
+   "clave": "fnv",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Fen Ventures",
+   "clave": "fen ventures",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "First Check",
+   "clave": "first check",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Global Founders Capital",
+   "clave": "global founders capital",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Anyone AI",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "H20",
+   "clave": "h20",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Anyone AI",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Incutex",
+   "clave": "incutex",
+   "anios": [
+    2019,
+    2022,
+    2023,
+    2025,
+    2026
+   ],
+   "primera": 2019,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    },
+    {
+     "empresa": "Filadd",
+     "anio": 2021
+    }
+   ]
+  },
+  {
+   "nombre": "Kalei Ventures",
+   "clave": "kalei ventures",
+   "anios": [
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "primera": 2019,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Kamay",
+   "clave": "kamay ventures",
+   "anios": [
+    2023,
+    2025,
+    2026
+   ],
+   "primera": 2023,
+   "rondas": [
+    {
+     "empresa": "Kilimo",
+     "anio": 2024
+    }
+   ]
+  },
+  {
+   "nombre": "Latitud",
+   "clave": "latitud",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    },
+    {
+     "empresa": "Anyone AI",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Lotux VC",
+   "clave": "lotux vc",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Anyone AI",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Magma Partners",
+   "clave": "magma partners",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Anyone AI",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Meet Capital",
+   "clave": "meet capital",
+   "anios": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "primera": 2023,
+   "rondas": [
+    {
+     "empresa": "Avedian",
+     "anio": 2025
+    }
+   ]
+  },
+  {
+   "nombre": "NOA Capital",
+   "clave": "noa capital",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Wibond",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Salkantay",
+   "clave": "salkantay",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Kilimo",
+     "anio": 2024
+    }
+   ]
+  },
+  {
+   "nombre": "Sandbox",
+   "clave": "sandbox",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Nippy",
+     "anio": 2023
+    }
+   ]
+  },
+  {
+   "nombre": "Tiger Global",
+   "clave": "tiger global",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "clicOH",
+     "anio": 2022
+    }
+   ]
+  },
+  {
+   "nombre": "Venture Do",
+   "clave": "venture do",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Nippy",
+     "anio": 2023
+    }
+   ]
+  },
+  {
+   "nombre": "VitaminºC",
+   "clave": "vitaminoc",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Satellites on Fire",
+     "anio": 2026
+    }
+   ]
+  },
+  {
+   "nombre": "Y Combinator",
+   "clave": "y combinator",
+   "anios": [],
+   "primera": null,
+   "rondas": [
+    {
+     "empresa": "Sytex",
+     "anio": 2022
+    },
+    {
+     "empresa": "Filadd",
+     "anio": 2021
+    }
+   ]
+  },
+  {
+   "nombre": "Yield Lab",
+   "clave": "yield lab",
+   "anios": [
+    2025
+   ],
+   "primera": 2025,
+   "rondas": [
+    {
+     "empresa": "Kilimo",
+     "anio": 2024
+    }
+   ]
+  },
+  {
+   "nombre": "iThink",
+   "clave": "ithink vc",
+   "anios": [
+    2023
+   ],
+   "primera": 2023,
+   "rondas": [
+    {
+     "empresa": "Kilimo",
+     "anio": 2024
+    }
+   ]
+  }
+ ],
+ "monto_total": 46.725
+}

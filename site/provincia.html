@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: La provincia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:34ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:72ch;margin-top:10px}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:22px}
+  .st{padding:18px 16px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .st:nth-child(3n){border-right:0}
+  .st .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1}
+  .st .l{font-size:12px;color:#3a362f;margin-top:8px;line-height:1.45}
+  .st .s{font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:var(--mute);margin-top:6px}
+
+  ul.f{list-style:none;padding:0;margin:22px 0 0}
+  ul.f li{border-bottom:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:32px 1fr;gap:12px}
+  ul.f li .ix{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--accent);padding-top:4px}
+  ul.f li b{font-family:Fraunces,Georgia,serif;font-size:18px;font-weight:600;display:block;margin-bottom:3px}
+  ul.f li p{margin:0;font-size:13.5px;line-height:1.55;color:#2b2822}
+
+  .tl{margin-top:30px;border-top:1px solid var(--ink);padding-top:0}
+  .tlrow{display:grid;grid-template-columns:70px 1fr;border-bottom:1px solid var(--line);padding:14px 0;gap:14px}
+  .tlrow .y{font-family:Fraunces,Georgia,serif;font-size:26px;font-weight:600;line-height:1}
+  .tlrow .e b{font-size:13.5px;display:block;margin-bottom:2px}
+  .tlrow .e span{font-size:12.5px;color:var(--mute);line-height:1.5}
+  .tlrow.mark .y{color:var(--accent)}
+
+  .cols{display:flex;align-items:flex-end;gap:28px;height:200px;margin-top:30px;border-bottom:1px solid var(--ink);padding:0 8px}
+  .col{flex:1;position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+  .col .bar{background:var(--ink)}
+  .col .val{font-family:"IBM Plex Mono",monospace;font-size:11px;margin-bottom:8px}
+  .col .yr{position:absolute;bottom:-22px;left:0;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute)}
+
+  .read{max-width:770px;margin-top:20px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.st:nth-child(3n){border-right:1px solid var(--line)}.cols{gap:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa VIII · La provincia</span></header>
+  <h1>La<br><em>provincia</em></h1>
+  <p class="dek">Qué políticas tiene Córdoba, de qué vive, cuánto exporta, cuánto emplea y cómo retiene al talento.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">Los números de la ventana</span><span class="pn">2018 a 2026</span></div>
+    <h2>Una economía exportadora, con empleo formal en caída</h2>
+  </div>
+  <div class="stats">
+    <div class="st"><div class="n">US$ 10.913 M</div><div class="l">exportaciones 2025, 12,5% del total argentino. Tercera provincia exportadora.</div><div class="s">ProCórdoba / INDEC</div></div>
+    <div class="st"><div class="n">85%</div><div class="l">de los ingresos de exportación vienen de la agroindustria: maíz, subproductos de soja y soja.</div><div class="s">Bolsa de Cereales de Córdoba, 2025</div></div>
+    <div class="st"><div class="n">US$ 751 M</div><div class="l">exportaciones de servicios basados en conocimiento en 2025, 89% más que en 2016.</div><div class="s">PwC Economic GPS</div></div>
+    <div class="st"><div class="n">509.000</div><div class="l">puestos privados registrados en junio de 2026. Quince meses consecutivos de caída.</div><div class="s">SIPA</div></div>
+    <div class="st"><div class="n">10,5%</div><div class="l">desempleo en el Gran Córdoba en el segundo trimestre de 2026. Subocupación: 12,9%.</div><div class="s">EPH, INDEC</div></div>
+    <div class="st"><div class="n">US$ 75.790 M</div><div class="l">importaciones argentinas en 2025, 25% más que en 2024. El país no publica el corte por provincia.</div><div class="s">INDEC, ICA</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Política</span><span class="pn">Qué hizo la provincia</span></div>
+    <h2>Cinco instrumentos, tres décadas</h2>
+  </div>
+  <ul class="f">
+    <li><span class="ix">01</span><div><b>ProCórdoba (2001)</b><p>Agencia de promoción de exportaciones. Llevó las ventas de US$ 2.769 M en 2001 a US$ 10.909 M en 2025 y abrió 136 mercados. Es la pata comercial de la política.</p></div></li>
+    <li><span class="ix">02</span><div><b>Agencia Córdoba Innovar y Emprender (Ley 10.351, 2017)</b><p>Sociedad de economía mixta. Coinvierte con privados vía Asistencia Financiera a Mejor Fortuna: devuelve el dinero solo si hay venta o salida a bolsa en cinco años. Acumula 83 startups y el 30% de las rondas del período.</p></div></li>
+    <li><span class="ix">03</span><div><b>Ley de Economía del Conocimiento (2020)</b><p>Adhesión a la ley nacional 27.506 y régimen propio: estabilidad fiscal por diez años, exención de Ingresos Brutos, Sellos e Inmobiliario, subsidios a la contratación por seis meses y prácticas profesionales cofinanciadas.</p></div></li>
+    <li><span class="ix">04</span><div><b>Ley 11.160 de Promoción Industrial (2025)</b><p>Unifica los regímenes anteriores. Exención del 100% de Ingresos Brutos, Sellos e Inmobiliario por diez años, ampliable a quince según tipo de proyecto y ubicación. Premia radicación en parques industriales.</p></div></li>
+    <li><span class="ix">05</span><div><b>Clústers y planes sectoriales</b><p>CLAUTO (automotriz), Clúster de Biotecnología, clúster de software, Plan Estratégico 2030 de Ciencia y Tecnología, y la red de incubadoras de la UNC. La Agencia financia la etapa semilla y los clústers ordenan la demanda privada.</p></div></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Industrias</span><span class="pn">Los ocho sectores de la agencia de exportación</span></div>
+    <h2>Agroindustria, automotriz y conocimiento</h2>
+  </div>
+  <ul class="f">
+    <li><span class="ix">01</span><div><b>Agroindustria, alimentos y ganadería</b><p>El 85% del valor exportado. Maíz, soja, subproductos, carne y lácteos. Es la base de la balanza comercial provincial y la que más sufre cada sequía.</p></div></li>
+    <li><span class="ix">02</span><div><b>Automotriz y autopartista</b><p>Stellantis Córdoba pasó 1,5 millones de vehículos producidos y sumó la Fiat Titano y la RAM Dakota con US$ 385 M de inversión. La planta de motores produce 100.000 unidades por año, 70% de exportación. Es el sector industrial más grande de la provincia.</p></div></li>
+    <li><span class="ix">03</span><div><b>Economía del conocimiento</b><p>146 empresas y unos 3.000 puestos registrados en el sector según ProCórdoba. Exporta software, servicios informáticos y audiovisuales: US$ 751 M en 2025. Junto con CABA, Buenos Aires y Santa Fe concentra el 93% de las exportaciones del sector.</p></div></li>
+    <li><span class="ix">04</span><div><b>Biotecnología y ciencias de la vida</b><p>Herramienta de agtech, diagnóstico y fertilidad. El clúster organizó el primer congreso internacional del sector en 2025.</p></div></li>
+    <li><span class="ix">05</span><div><b>Metalurgia y maquinaria agrícola</b><p>Proveedores de la agroindustria: implementos, tolvas, sembradoras. Cadenas largas y salario industrial.</p></div></li>
+    <li><span class="ix">06</span><div><b>Biocombustibles, minería, turismo y creativas</b><p>Las cuatro restantes del listado oficial. Biocombustibles y minerales aportan divisas, turismo y audiovisual son intensivos en empleo.</p></div></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Comercio</span><span class="pn">Exportaciones de bienes, millones de USD</span></div>
+    <h2>Récord de exportaciones, con una importación que creció más</h2>
+  </div>
+  <div class="cols" id="cols"></div>
+  <p class="note" style="margin-top:40px">Córdoba exportó US$ 10.913 millones en 2025 (+6,6%) y US$ 10.300 millones en 2024 (+19,8%). De enero a septiembre de 2026 lleva US$ 8.919 millones, 11,5% del total argentino. Las importaciones provinciales no se publican: el INDEC solo corta las exportaciones por provincia. A nivel país las compras crecieron 25% en 2025, con autopartes, insumos industriales y energía entre los primeros rubros.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Talento</span><span class="pn">Universidad y retención</span></div>
+    <h2>La UNC forma, la provincia retiene seis de cada diez</h2>
+  </div>
+  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
+    <div class="st"><div class="n">180.000</div><div class="l">estudiantes en la Universidad Nacional de Córdoba.</div><div class="s">UNC</div></div>
+    <div class="st"><div class="n">7.120</div><div class="l">egresados de la UNC en 2023, el número más alto tras la pandemia.</div><div class="s">UNC / La Voz</div></div>
+    <div class="st"><div class="n">60%</div><div class="l">de los egresados de la UNC proyecta quedarse a vivir en Córdoba; en algunas carreras pasa el 70%.</div><div class="s">Anuario Estadístico UNC</div></div>
+    <div class="st"><div class="n">13,9%</div><div class="l">de la población de la provincia nació en otra provincia; 1,7% nació en el exterior.</div><div class="s">Censo 2022</div></div>
+  </div>
+  <p class="note">La retención se mide mal. El dato del 60% es una proyección de los egresados, no un seguimiento. Lo que sí muestran los números es que Córdoba forma para el país: la mitad de los estudiantes viene del interior o de otras provincias, y el ecosistema tecnológico compite con Buenos Aires por los mismos perfiles. En el Censo 2022, 530.118 personas que viven en Córdoba nacieron en otra provincia.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Cronología</span><span class="pn">La ventana 2018 a 2026</span></div>
+    <h2>Lo que cambió en estos ocho años</h2>
+  </div>
+  <div class="tl">
+    <div class="tlrow"><div class="y">2018</div><div class="e"><b>Crisis cambiaria y fin del ciclo</b><span>El dólar salta a 40 pesos y la tasa sube. La inversión en startups cordobesas es mínima.</span></div></div>
+    <div class="tlrow"><div class="y">2019</div><div class="e"><b>Ley 27.506, economía del conocimiento</b><span>Régimen nacional de promoción fiscal. Córdoba adhiere en 2020 con régimen propio.</span></div></div>
+    <div class="tlrow"><div class="y">2020</div><div class="e"><b>Pandemia</b><span>Las rondas caen de 30 a 16. Córdoba lanza el programa Impulso Covid.</span></div></div>
+    <div class="tlrow"><div class="y">2021</div><div class="e"><b>Rebote</b><span>Vuelven las rondas y el teletrabajo consolida salarios en dólares para el sector software.</span></div></div>
+    <div class="tlrow mark"><div class="y">2022</div><div class="e"><b>Pico de inversión: 49 rondas y US$ 46,8 M</b><span>clicOH levanta US$ 25 M. La mitad del año es una sola operación.</span></div></div>
+    <div class="tlrow"><div class="y">2023</div><div class="e"><b>Sequía e inflación</b><span>Las exportaciones caen por la seca; la inversión vuelve a US$ 7,9 M.</span></div></div>
+    <div class="tlrow"><div class="y">2024</div><div class="e"><b>RIGI y ajuste</b><span>Ley 27.742. El capital sube a US$ 28,5 M con una ronda de 12 M. El empleo formal entra en caída.</span></div></div>
+    <div class="tlrow"><div class="y">2025</div><div class="e"><b>Ley 11.160 y capital local</b><span>Promoción industrial con exenciones de 10 a 15 años. El capital local supera al extranjero por primera vez desde 2019: US$ 10,7 M.</span></div></div>
+    <div class="tlrow"><div class="y">2026</div><div class="e"><b>Récord exportador y empleo en declive</b><span>Exportaciones por US$ 8.919 M en nueve meses. El empleo privado registrado cae 15 meses seguidos.</span></div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Lectura</span><span class="pn">Qué es Córdoba en esta ventana</span></div>
+    <h2>Provincia exportadora, con una startup que no llega a peso</h2>
+  </div>
+  <div class="read">
+    <p>Córdoba es, ante todo, una provincia exportadora. Vende US$ 10.900 millones por año, el 12,5% del país, y el 85% de eso es agroindustria. La automotriz es el segundo pilar industrial. La economía del conocimiento es la tercera: US$ 751 millones y 146 empresas.</p>
+    <p>La inversión de riesgo cordobesa es chica al lado de eso. US$ 10,7 millones en 2025 son 0,1% de las exportaciones. Por eso importa tanto que la Agencia haya coinvertido en el 30% de las rondas: sin ese actor, la semilla desaparece.</p>
+    <p>La ventana 2018 a 2026 muestra dos procesos en simultáneo. La provincia construyó herramientas de política (economía del conocimiento en 2020, promoción industrial en 2025) y las exportaciones marcaron récord. Pero el empleo formal cayó quince meses seguidos y el desempleo subió a 10,5%. La economía del conocimiento y las startups no absorben ese empleo.</p>
+    <p>El talento es la ventaja comparativa y la fuga a la vez. La UNC tiene 180.000 estudiantes y forma para todo el país; seis de cada diez egresados quieren quedarse. Los que se van ya no se van a Buenos Aires: se van a la computadora, a un destino que paga en dólares.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: INDEC (EPH, ICA, Censo 2022, origen provincial de exportaciones); SIPA; Agencia ProCórdoba; Bolsa de Cereales de Córdoba; PwC Economic GPS 2026; Legislatura de Córdoba (Ley 10.649 y Ley 11.160); UNC; Ministerio de Producción de Córdoba; Startup Genome GSER 2024.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/ranking.html">Córdoba en el mapa</a> · <a href="/coinvertidas.html">Cartera de la Agencia</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+const ex=[[2024,10300,""],[2025,10913,"+6,6%"]];
+const max=10913;
+document.getElementById("cols").innerHTML = ex.map(([y,v,l])=>`<div class="col"><div class="val">${(v/1000).toFixed(1).replace(".",",")}</div><div class="bar" style="height:${v/max*80}%"></div><div class="yr">${y}${l?" · "+l:""}</div></div>`).join("");
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

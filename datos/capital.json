@@ -1,0 +1,477 @@
+{
+ "actualizado": "2026-11-26",
+ "oficial": {
+  "rondas_2012_2025": 280,
+  "startups_2012_2025": 147,
+  "capital_2025_usd_m": 10.7,
+  "startups_2025": 21,
+  "ticket_promedio_2025_usd_k": 509,
+  "mediana_2025_usd_k": 200,
+  "institucional_2025_pct": 75,
+  "fondos_locales_2025_pct": 63,
+  "fuente": "https://archivoprensa.cba.gov.ar/informacion-general/capital-emprendedor-en-cordoba-2025-cerro-como-el-tercer-ano-con-mayor-inversion-en-startups/"
+ },
+ "rondas": [
+  {
+   "empresa": "clicOH",
+   "anio": 2022,
+   "etapa": "serie A",
+   "monto_usd_m": 25.0,
+   "inversores": "Tiger Global (lead), Carao Ventures",
+   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Wibond",
+   "anio": 2022,
+   "etapa": "semilla",
+   "monto_usd_m": 6.0,
+   "inversores": "Fen Ventures (lead), Kalei Ventures, Incutex, Latitud, FNV, NOA Capital, First Check",
+   "fuente": "https://eleconomista.com.ar/negocios/wibond-cerro-ronda-inversiones-us-6-millones-n54429",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "anio": 2026,
+   "etapa": "semilla",
+   "monto_usd_m": 2.7,
+   "inversores": "Dalus Capital (lead), Draper Associates, VitaminºC, Draper Cygnus",
+   "fuente": "https://latamlist.com/satellites-on-fire-raises-2-7m/",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Avedian",
+   "anio": 2025,
+   "etapa": "semilla",
+   "monto_usd_m": 2.2,
+   "inversores": "Meet Capital (lead), ángeles y family offices",
+   "fuente": "https://www.latamrepublic.com/avedian-raises-usd-2-2m-led-by-meet-capital-to-accelerate-its-global-healthtech-expansion/",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Anyone AI",
+   "anio": 2022,
+   "etapa": "pre-semilla",
+   "monto_usd_m": 1.5,
+   "inversores": "Global Founders Capital (lead), Canvas Ventures, Latitud, Magma Partners, Lotux VC, H20",
+   "fuente": "https://latamlist.com/anyone-ai-secures-1-5-million-pre-seed-round/",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Nippy",
+   "anio": 2023,
+   "etapa": "pre-semilla",
+   "monto_usd_m": 1.0,
+   "inversores": "BID, Agencia Córdoba Innovar, Enlace, Boost, Venture Do, Sandbox",
+   "fuente": "https://techla.pro/2023/01/30/nippy-levanta-su-ronda-pre-seed-para-ayudar-a-trabajadores-independientes/",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Kilimo",
+   "anio": 2024,
+   "etapa": "serie A",
+   "monto_usd_m": 7.5,
+   "inversores": "Emerald Technology Ventures (lead), Yield Lab, Salkantay, Kamay, iThink",
+   "fuente": "https://www.lavoz.com.ar/negocios/la-cordobesa-kilimo-sigue-levantando-capital-recaudo-us-75-millones-en-una-nueva-ronda-de-inversion/",
+   "confianza": "verificado"
+  },
+  {
+   "empresa": "Sytex",
+   "anio": 2022,
+   "etapa": "semilla",
+   "monto_usd_m": 0.5,
+   "inversores": "Y Combinator",
+   "fuente": "https://seedtable.com/companies/sytex",
+   "confianza": "declarado"
+  },
+  {
+   "empresa": "Filadd",
+   "anio": 2021,
+   "etapa": "semilla",
+   "monto_usd_m": 0.325,
+   "inversores": "Alaya Capital, Incutex, Y Combinator, Endeavor Argentina",
+   "fuente": "https://seedtable.com/companies/filadd",
+   "confianza": "declarado"
+  }
+ ],
+ "empresas": [
+  {
+   "empresa": "clicOH",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2018,
+   "capital_usd_m": 33.0,
+   "inversores": "Tiger Global, Carao Ventures",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "201-500",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Splight",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2021,
+   "capital_usd_m": 26.5,
+   "inversores": "sin dato",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "80",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Kilimo",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2019,
+   "capital_usd_m": 15.0,
+   "inversores": "Emerald, Yield Lab, Salkantay, Kamay, iThink, Alaya",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "más de 50",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Fligoo",
+   "ciudad": "Córdoba y San Francisco",
+   "primera_ronda": 2013,
+   "capital_usd_m": null,
+   "inversores": "NXTP, Alaya, Xperiment",
+   "estado_dato": "sin monto consistente",
+   "estado": "opera",
+   "empleados": "51-200",
+   "nota": "Los agregadores informan entre USD 25 mil y USD 8,8 M. Falta una fuente primaria.",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Wibond",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2019,
+   "capital_usd_m": 6.05,
+   "inversores": "Kalei, Incutex, Fen Ventures, Latitud, FNV, NOA, First Check",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Comparaencasa",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2019,
+   "capital_usd_m": 5.5,
+   "inversores": "ángeles",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "51-200",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Winclap",
+   "ciudad": "Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": 3.15,
+   "inversores": "Alaya, Wayra, Acelerar España",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2026,
+   "capital_usd_m": 2.7,
+   "inversores": "Dalus, Draper Associates, VitaminºC, Draper Cygnus",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Avedian",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2025,
+   "capital_usd_m": 2.2,
+   "inversores": "Meet Capital, ángeles",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "directorio"
+  },
+  {
+   "empresa": "Anyone AI",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2022,
+   "capital_usd_m": 1.5,
+   "inversores": "Global Founders Capital, Canvas, Latitud, Magma, Lotux, H20",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Nippy",
+   "ciudad": "Río Cuarto",
+   "primera_ronda": 2023,
+   "capital_usd_m": 1.0,
+   "inversores": "BID, Agencia Córdoba Innovar, Enlace, Boost, Venture Do, Sandbox",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "11-50",
+   "monitor": "directorio"
+  },
+  {
+   "empresa": "Sytex",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2022,
+   "capital_usd_m": 0.5,
+   "inversores": "Y Combinator",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "22",
+   "monitor": "directorio"
+  },
+  {
+   "empresa": "Filadd",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2021,
+   "capital_usd_m": 0.325,
+   "inversores": "Alaya, Incutex, Y Combinator, Endeavor",
+   "estado_dato": "con monto",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "directorio"
+  },
+  {
+   "empresa": "Mobbex",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2019,
+   "capital_usd_m": 0.04,
+   "inversores": "Start-Up Chile, Alaya",
+   "estado_dato": "con monto (grant)",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "directorio"
+  },
+  {
+   "empresa": "PillAr",
+   "ciudad": "Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": null,
+   "inversores": "SF500",
+   "estado_dato": "sin monto público",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Autotall",
+   "ciudad": "Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": null,
+   "inversores": "Alaya",
+   "estado_dato": "sin monto público",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Corvus",
+   "ciudad": "Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": null,
+   "inversores": "Emerging Ventures Fund",
+   "estado_dato": "sin monto público",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "One Infinite",
+   "ciudad": "Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": null,
+   "inversores": "Explorer Latam VC",
+   "estado_dato": "sin monto público",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "ForMe",
+   "ciudad": "Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": null,
+   "inversores": "MELI Fund",
+   "estado_dato": "sin monto público",
+   "estado": "opera",
+   "empleados": "sin dato",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "WiseCX",
+   "ciudad": "Las Varillas y Córdoba",
+   "primera_ronda": null,
+   "capital_usd_m": 2.17,
+   "inversores": "Wayra, EWA Capital, Acelerar España, 500 Global",
+   "estado_dato": "con monto (acumulado)",
+   "estado": "opera",
+   "empleados": "160",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Bircle AI",
+   "ciudad": "Córdoba",
+   "primera_ronda": 2023,
+   "capital_usd_m": null,
+   "inversores": "sin dato público",
+   "estado_dato": "sin monto público",
+   "estado": "opera",
+   "empleados": "41",
+   "monitor": "directorio"
+  }
+ ],
+ "acumulados": [
+  {
+   "empresa": "WiseCX",
+   "monto_usd_m": 2.17,
+   "inversores": "Wayra, EWA Capital, Acelerar España, 500 Global",
+   "nota": "Capital acumulado. Wayra no publicó el monto de la ronda de 2025. 160 personas entre Las Varillas y Córdoba."
+  },
+  {
+   "empresa": "Splight",
+   "monto_usd_m": 26.5,
+   "inversores": "sin dato",
+   "nota": "Capital acumulado de todas sus rondas."
+  },
+  {
+   "empresa": "Comparaencasa",
+   "monto_usd_m": 5.5,
+   "inversores": "ángeles",
+   "nota": "Capital acumulado informado en 2019."
+  },
+  {
+   "empresa": "Winclap",
+   "monto_usd_m": 3.15,
+   "inversores": "Alaya, Wayra, Acelerar España",
+   "nota": "Capital acumulado. No hay año publicado."
+  },
+  {
+   "empresa": "Mobbex",
+   "monto_usd_m": 0.04,
+   "inversores": "Start-Up Chile",
+   "nota": "Grant de 2019, no una ronda de equity."
+  }
+ ],
+ "equipos": [
+  {
+   "empresa": "Escala",
+   "casa_matriz": "Miami, EE.UU.",
+   "vinculo": "Fundador radicado en Córdoba (Alfonso Santiago)",
+   "evidencia": "Perfil LinkedIn del fundador y nota de prensa",
+   "ronda": "Ronda 2024",
+   "monto_usd_m": 12.0,
+   "inversores": "High Alpha y otros",
+   "fuente": "https://www.highalpha.com/news/escala-completes-12m-round-to-consolidate-its-position-as-the-leading-crm-for-hispanic-smbs",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Akua",
+   "casa_matriz": "Bogotá, Colombia",
+   "vinculo": "Equipo en Córdoba",
+   "evidencia": "Referencia directa. Sin fuente pública.",
+   "ronda": "Semilla extendida, octubre 2025",
+   "monto_usd_m": 8.5,
+   "inversores": "Flourish, Cathay Latam, Atlantico, Honey Island, 4UM, Krealo",
+   "fuente": "https://latamlist.com/colombian-paytech-akua-raises-8-5m-seed-round/",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Betterfly",
+   "casa_matriz": "Santiago de Chile",
+   "vinculo": "Equipo en Córdoba. Cerró operaciones en Argentina en 2025.",
+   "evidencia": "Referencia directa. Sin fuente pública.",
+   "ronda": "Serie C, febrero 2022",
+   "monto_usd_m": 125.0,
+   "inversores": "Glade Brook Capital Partners (lead)",
+   "fuente": "https://coverager.com/betterfly-raises-125-million/",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Ualá",
+   "casa_matriz": "Buenos Aires",
+   "vinculo": "Equipo: ingenieros con residencia en Córdoba",
+   "evidencia": "Tres perfiles LinkedIn con ubicación Córdoba",
+   "ronda": "Serie E, 2024",
+   "monto_usd_m": 300.0,
+   "inversores": "Allianz X (lead)",
+   "fuente": "https://www.uala.com.ar/",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Belo",
+   "casa_matriz": "Buenos Aires",
+   "vinculo": "Equipo: ingenieros con residencia en Córdoba",
+   "evidencia": "Dos perfiles LinkedIn con ubicación Córdoba",
+   "ronda": "Serie A, 2026",
+   "monto_usd_m": 14.0,
+   "inversores": "Tether (lead)",
+   "fuente": "https://latamlist.com/belo-raises-14m-series-a-led-by-tether/",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Rebill",
+   "casa_matriz": "Buenos Aires",
+   "vinculo": "Equipo en Córdoba entre 2023 y 2024",
+   "evidencia": "Perfil LinkedIn con cargo y ciudad",
+   "ronda": "Pre-Serie A",
+   "monto_usd_m": 5.4,
+   "inversores": "sin dato",
+   "fuente": "https://thesaasnews.com/news/rebill-raises-5-4m-pre-series-a/",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Cucuru",
+   "casa_matriz": "Argentina y México",
+   "vinculo": "Cofundador radicado en Córdoba (Marcos Lisandro López)",
+   "evidencia": "Perfil LinkedIn",
+   "ronda": "sin dato",
+   "monto_usd_m": null,
+   "inversores": "Kalei Ventures, Latitud",
+   "fuente": "https://www.linkedin.com/in/marcos-lisandro-l%C3%B3pez",
+   "monitor": "directorio"
+  },
+  {
+   "empresa": "Bonda",
+   "casa_matriz": "Córdoba",
+   "vinculo": "Socio con base en Córdoba (Carlos Marozzi)",
+   "evidencia": "Perfil LinkedIn",
+   "ronda": "sin dato",
+   "monto_usd_m": null,
+   "inversores": "sin dato",
+   "fuente": "https://www.bonda.com/",
+   "monitor": "no figura"
+  },
+  {
+   "empresa": "Buk",
+   "casa_matriz": "Santiago de Chile",
+   "vinculo": "Un desarrollador con residencia en Córdoba",
+   "evidencia": "Perfil LinkedIn",
+   "ronda": "Acumulado, 4 rondas",
+   "monto_usd_m": 135.0,
+   "inversores": "sin dato",
+   "fuente": "https://www.buk.cl/",
+   "monitor": "no figura"
+  }
+ ],
+ "monitor2026": {
+  "universo": 319,
+  "relevadas": 205,
+  "directorio": 193,
+  "fundadores": 853,
+  "empleados": 3400,
+  "facturacion_usd_m": 27,
+  "financiadas_pct": 50.2,
+  "vc_pct": 20.2,
+  "mas_1m_pct": 18.4,
+  "url": "https://corlab.cordoba.gob.ar/wp-content/uploads/2026/11/2026-Cordoba-Startup-Monitor.pdf",
+  "nota": "Anuario presentado el 26/11/2026. Relevamiento entre marzo y junio de 2026."
+ }
+}

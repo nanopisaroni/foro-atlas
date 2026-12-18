@@ -1,0 +1,1190 @@
+[
+ {
+  "nombre": "Empujón",
+  "anio": 2026,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "empujon",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Resistia",
+  "anio": 2026,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "resistia",
+  "en_foro": [
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Rexia",
+  "anio": 2026,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "rexia",
+  "en_foro": [
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "SoyGREEN",
+  "anio": 2026,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "soygreen",
+  "en_foro": [
+   2024,
+   2025
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Trama",
+  "anio": 2026,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "trama",
+  "en_foro": [
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Avansys",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "avansys",
+  "en_foro": [
+   2025
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "CyanoMin",
+  "anio": 2025,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "cyanomin",
+  "en_foro": [
+   2024,
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "DigPatho",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "digpatho",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "ErgoLab",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "ergolab",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Filintech",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "filintech",
+  "en_foro": [
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Kairoo",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "kairoo",
+  "en_foro": [
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Laurel AI",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "laurel ai",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Microbigs",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "microbigs",
+  "en_foro": [
+   2025,
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Retrip",
+  "anio": 2025,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "retrip",
+  "en_foro": [
+   2025
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Sellers Latam",
+  "anio": 2025,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "sellers latam",
+  "en_foro": [
+   2024,
+   2025,
+   2026
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Tintte",
+  "anio": 2025,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "tintte",
+  "en_foro": [
+   2024,
+   2026
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "VetKiosk",
+  "anio": 2025,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "vetkiosk",
+  "en_foro": [
+   2025
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Agilpay",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "agilpay",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Aquared",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "aquared",
+  "en_foro": [
+   2025
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Ciudad + Limpia",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "ciudad limpia",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Comparacreditos",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "comparacreditos",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "E-recycle",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "e recycle",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Embryoxite",
+  "anio": 2024,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "embryoxite",
+  "en_foro": [
+   2023,
+   2024
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Gameet",
+  "anio": 2024,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "gameet",
+  "en_foro": [
+   2024,
+   2025,
+   2026
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Insights",
+  "anio": 2024,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "insights",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Mothus",
+  "anio": 2024,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "mothus",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "PILL.AR",
+  "anio": 2024,
+  "programa": "Semilla",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "pill ar",
+  "en_foro": [
+   2024,
+   2025
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "RiderBoost",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "riderboost",
+  "en_foro": [
+   2024
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Sembrala",
+  "anio": 2024,
+  "programa": "Triple F",
+  "sitio": "",
+  "fuente": "Nota de prensa de la Agencia",
+  "nota": "",
+  "k": "sembrala",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Accefy",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://accefy.io/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "accefy",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Adaptio",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://www.adaptio.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "adaptio",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Agro24",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://landing.agro24.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "agro24",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Agrobait",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.agrobait.com/web/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "agrobait",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Agrohub",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://agrohub.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "agrohub",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Agropago",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.agropago.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "agropago",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Aipha-G",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://aiphag.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "aipha g",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "ArGeo",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://argeo.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "argeo",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Autotall",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://autotall.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "autotall",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Bastó",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://www.xn--bast-tqa.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "basto",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Biodrone",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.biodrone.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "biodrone",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "BIOT",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://briste.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "biot",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Cabono",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://cabono.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "cabono",
+  "en_foro": [
+   2023,
+   2025,
+   2026
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Caecus Lab",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://caecuslab.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "caecus lab",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Capazeta",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://capazeta.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "capazeta",
+  "en_foro": [
+   2024,
+   2025
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Carbon Neutral+",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://carbonneutralplus.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "carbon neutral",
+  "en_foro": [
+   2024
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Castor Oil Argentina",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://www.castoroilargentina.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "castor oil argentina",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Ceres Demeter",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.ceresdemeter.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "ceres demeter",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Compara en Casa",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.comparaencasa.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "compara en casa",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Creativos Digitales",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.creativos-digitales.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "creativos digitales",
+  "en_foro": [
+   2025
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "E-valuados",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://e-valuados.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "e valuados",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Ebers",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://ebersmed.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "ebers",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Factoris",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://factoris.co/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "factoris",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Febo Asoma",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.facebook.com/FeboAsomaSolucionesSolares/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "febo asoma",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "ForMe",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://formetips.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "forme",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Full Audits",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://fullaudits.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "full audits",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Futuro Hidropónico",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.futurohidroponico.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "futuro hidroponico",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Genga",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://mercado.genganar.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "genga",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Inteligencia Educativa",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://inteligenciaeducativa.net/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "inteligencia educativa",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Invera",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://invera.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "invera",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Kilimo",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.kilimo.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "kilimo",
+  "en_foro": [
+   2023,
+   2025,
+   2026
+  ],
+  "en_monitor": true,
+  "en_ronda": true
+ },
+ {
+  "nombre": "Loopfarms",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.loopfarms.net/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "loopfarms",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "MindCo",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.mindcotine.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "mindco",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Mobbex",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.mobbex.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "mobbex",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Motmi",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.motmi.rehab/es/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "motmi",
+  "en_foro": [
+   2019
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Nippy",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://nippy.la/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "nippy",
+  "en_foro": [
+   2024
+  ],
+  "en_monitor": true,
+  "en_ronda": true
+ },
+ {
+  "nombre": "Nobracks",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://nobracks.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "nobracks",
+  "en_foro": [
+   2023,
+   2024,
+   2026
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Oliver Sports",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://tryoliver.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "oliver sports",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Optiagro",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://optiagro.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "optiagro",
+  "en_foro": [
+   2019
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Ottaa Project",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.ottaaproject.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "ottaa project",
+  "en_foro": [
+   2018
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "PackGo",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://packgo.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "packgo",
+  "en_foro": [
+   2019
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Poniio",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://poniio.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "poniio",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Procens",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.procens.org/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "procens",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Prócer",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://procertecnologias.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "procer",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Qubik",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.qubik-tech.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "qubik",
+  "en_foro": [
+   2024
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Radar +10",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://mas10.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "radar 10",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Rapiboy",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://rapiboy.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "rapiboy",
+  "en_foro": [
+   2024
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Rapihogar",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.rapihogar.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "rapihogar",
+  "en_foro": [
+   2019,
+   2025
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Reciu",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "http://reciu.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "reciu",
+  "en_foro": [
+   2019
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Samply",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.gosamply.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "samply",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Seed Matriz",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://seedmatriz.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "seed matriz",
+  "en_foro": [
+   2024,
+   2025,
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Selectivity Life",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://selectivity.life/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "selectivity life",
+  "en_foro": [
+   2023,
+   2024,
+   2025
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Siembro",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.siembro.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "siembro",
+  "en_foro": [
+   2018,
+   2019
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Tiendoo",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://tiendoo.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "tiendoo",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Tracestory",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.tracestory.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "tracestory",
+  "en_foro": [
+   2024,
+   2026
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Ualabee",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://ualabee.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "ualabee",
+  "en_foro": [
+   2019,
+   2023,
+   2025
+  ],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Weco",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://wecoart.com/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "weco",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Wibond",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.wibond.com.ar/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "wibond",
+  "en_foro": [],
+  "en_monitor": false,
+  "en_ronda": true
+ },
+ {
+  "nombre": "Wilab",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://wilab.io/",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "wilab",
+  "en_foro": [],
+  "en_monitor": true,
+  "en_ronda": false
+ },
+ {
+  "nombre": "Xcapit",
+  "anio": "",
+  "programa": "Fondo de coinversión",
+  "sitio": "https://www.xcapit.com",
+  "fuente": "Grilla de coinvertidos, sitio de la Agencia",
+  "nota": "",
+  "k": "xcapit",
+  "en_foro": [
+   2023
+  ],
+  "en_monitor": false,
+  "en_ronda": false
+ }
+]

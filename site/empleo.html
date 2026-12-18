@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: El empleo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:36ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:72ch;margin-top:10px}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:22px}
+  .st{padding:18px 16px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .st:last-child{border-right:0}
+  .st .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1}
+  .st .l{font-size:12px;color:#3a362f;margin-top:8px;line-height:1.45}
+  .st .s{font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:var(--mute);margin-top:6px}
+
+  /* quarterly chart */
+  .chart{margin-top:34px;position:relative;height:280px;border-bottom:1px solid var(--ink);display:flex;align-items:flex-end;gap:3px;padding:0 4px}
+  .qb{flex:1;background:rgba(20,18,15,.32);position:relative}
+  .qb.hi{background:var(--accent)}
+  .qb.last{background:var(--ink)}
+  .xl{display:flex;justify-content:space-between;margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mute)}
+  .ann{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--accent);position:absolute;top:-16px;left:0}
+
+  /* sector rows */
+  .srow{display:grid;grid-template-columns:minmax(180px,26vw) 1fr 92px 72px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+  .srow .sn{font-size:13px}
+  .srow .tr{height:16px;background:rgba(20,18,15,.06);position:relative}
+  .srow .fl{height:100%;background:var(--ink)}
+  .srow.neg .fl{background:var(--accent)}
+  .srow .pv{font-family:"IBM Plex Mono",monospace;font-size:12px;text-align:right}
+  .srow .ab{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute);text-align:right}
+
+  .read{max-width:770px;margin-top:20px}
+  .read p{font-family:Fraunces,Georgia,serif;font-size:clamp(18px,1.8vw,22px);line-height:1.5;font-weight:300;margin:0 0 16px}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.srow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa IX · El empleo</span></header>
+  <h1>El<br><em>empleo</em></h1>
+  <p class="dek">Cuánto empleo privado hay en Córdoba, cuánto se creó desde 2018 y cuánto es informal.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">El punto de llegada</span><span class="pn">Junio y agosto de 2026</span></div>
+    <h2>Quince meses de caída y 44% de informalidad</h2>
+  </div>
+  <div class="stats">
+    <div class="st"><div class="n">509.000</div><div class="l">puestos privados registrados en junio de 2026, 1,9% menos que un año antes.</div><div class="s">SIPA</div></div>
+    <div class="st"><div class="n">−15.018</div><div class="l">asalariados registrados menos que en el pico del cuarto trimestre de 2023.</div><div class="s">Serie provincial, Q1 2026</div></div>
+    <div class="st"><div class="n">44,2%</div><div class="l">de los ocupados del Gran Córdoba son informales. Subió 2,2 puntos en un año.</div><div class="s">EPH, 2º trimestre 2026</div></div>
+    <div class="st"><div class="n">−5.071</div><div class="l">empresas empleadoras menos entre diciembre de 2023 y agosto de 2026.</div><div class="s">Superintendencia de Riesgos del Trabajo</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Serie</span><span class="pn">Asalariados registrados en Córdoba, por trimestre</span></div>
+    <h2>Todo lo que se creó entre 2020 y 2023 se devolvió en dos años</h2>
+  </div>
+  <div class="chart" id="chart"></div>
+  <div class="xl"><span>2018</span><span>2019</span><span>2020</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+  <p class="note">Asalariados registrados de la provincia, suma de ramas (incluye enseñanza y salud; el dato de empleo privado que informa SIPA es 509.000). El eje no arranca en cero: el mínimo de la serie es 518.000 y el máximo 566.000. El pico marcado en rojo es el cuarto trimestre de 2023 (565.728); el punto negro es el primero de 2026 (550.710). En 2018 el nivel era 536.330.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">De dónde salen y a dónde van</span><span class="pn">Variación Q4 2023 a Q1 2026</span></div>
+    <h2>La industria y la construcción explican la caída</h2>
+  </div>
+  <div id="sect"></div>
+  <p class="note">Variación de asalariados registrados por rama entre el cuarto trimestre de 2023 y el primero de 2026. Industria manufacturera perdió 7.013 puestos; construcción 2.732. Comercio cae 1.624 y transporte 1.651. Solo crecen hotelería y restaurantes, agricultura y servicios comunitarios.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Creación</span><span class="pn">Empresas empleadoras y startups</span></div>
+    <h2>Menos empresas, y las startups no alcanzan a compensar</h2>
+  </div>
+  <div class="stats" style="grid-template-columns:repeat(3,1fr)">
+    <div class="st"><div class="n">59.226</div><div class="l">empresas empleadoras en 2018. En 2024 eran 55.365.</div><div class="s">Serie provincial de empresas</div></div>
+    <div class="st"><div class="n">3.400</div><div class="l">empleos declara el Monitor 2026 en 205 startups relevadas. 16,6 por empresa.</div><div class="s">Córdoba Startup Monitor 2026</div></div>
+    <div class="st"><div class="n">0,7%</div><div class="l">del empleo privado registrado representaría ese total. Las 80 empresas del foro, entre 0,15% y 0,26%.</div><div class="s">Cálculo propio</div></div>
+  </div>
+  <p class="note">La Agencia informa que los equipos de las startups coinvertidas promedian 16 personas sin contar a los fundadores. Con 83 startups coinvertidas serían unos 1.300 puestos, menos de 0,3% del empleo privado registrado. La creación de empleo ocurre en el resto de la economía, y ahí la Provincia perdió empresas empleadoras.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Lectura</span><span class="pn">Qué dice el dato</span></div>
+    <h2>Empleo: 2,7% de crecimiento y todo devuelto</h2>
+  </div>
+  <div class="read">
+    <p>Entre el cuarto trimestre de 2018 y el primero de 2026 el empleo registrado en Córdoba creció 2,7%. Todo ese aumento se produjo entre 2020 y 2023 y se perdió después: el pico fue 565.728 y el último dato 550.710.</p>
+    <p>La caída reciente tiene nombre: industria manufacturera y construcción, los dos sectores más intensivos en trabajo formal. El comercio y el transporte también cayeron. Solo crecieron hotelería, agricultura y servicios comunitarios, que son los salarios más bajos de la estructura.</p>
+    <p>La economía del conocimiento, que exporta US$ 751 millones, no compensa. Con 146 empresas y unos 3.000 puestos registrados, no llega a 0,6% del empleo privado. Las startups informan 3.400 empleos en 205 empresas: el mismo orden.</p>
+    <p>Y el sector informal absorbido es el que más creció. El 44,2% de los ocupados del Gran Córdoba trabaja sin registro. La caída del empleo formal se reparte entre desocupación, subocupación y trabajo no registrado: por eso el desempleo sube a la vez que la informalidad.</p>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: Ministerio de Trabajo, serie provincial de empleo y empresas (SIPA, Q1 2026); EPH INDEC, segundo trimestre 2026; Superintendencia de Riesgos del Trabajo; Córdoba Startup Monitor 2026; Agencia Córdoba Innovar y Emprender; Censo 2022.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/provincia.html">La provincia</a> · <a href="/ranking.html">Córdoba en el mapa</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+fetch("empleo.json").then(r=>r.json()).then(S=>{
+  const min=500000, max=570000;
+  document.getElementById("chart").innerHTML = S.map(d=>{
+    const h=Math.max(2,(d.v-min)/(max-min)*100);
+    const hi=(d.y===2023&&d.q===4), last=(d.y===2026&&d.q===1);
+    return `<div class="qb ${hi?'hi':''} ${last?'last':''}" style="height:${h}%" title="${d.q}º trim ${d.y}: ${d.v.toLocaleString('es-AR')}"></div>`;
+  }).join("");
+});
+const sect=[["Industria manufacturera",-6.0,-7013],["Construcción",-8.0,-2732],["Comercio",-1.4,-1624],["Transporte y almacenamiento",-4.7,-1651],["Servicios inmobiliarios y empresariales",-2.2,-1824],["Intermediación financiera",-4.4,-343],["Enseñanza",-3.3,-1513],["Servicios sociales y de salud",-1.5,-463],["Hotelería y restaurantes",2.9,664],["Agricultura",2.9,962],["Servicios comunitarios",1.9,527]];
+const m=Math.max(...sect.map(x=>Math.abs(x[1])));
+document.getElementById("sect").innerHTML = sect.map(([n,p,a])=>`<div class="srow ${p<0?'neg':''}"><div class="sn">${n}</div><div class="tr"><div class="fl" style="width:${Math.abs(p)/m*100}%"></div></div><div class="pv">${p>0?'+':''}${String(p).replace(".",",")}%</div><div class="ab">${a>0?'+':''}${a.toLocaleString('es-AR')}</div></div>`).join("");
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>
