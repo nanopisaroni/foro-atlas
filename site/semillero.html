@@ -76,6 +76,24 @@
   <p class="note">Hace falta mirar cuántas empresas de destino siguen activas. En varias filas ese dato no está en las fuentes de este corte y queda como sin dato. Los 54 fundadores de las listas del foro sin trayectoria anterior siguen pendientes.</p>
 </section>
 
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Universidades</span><span class="pn">Formación de fundadores, con fuente pública</span></div>
+    <h2>Dónde estudiaron, cuando hay fuente</h2>
+  </div>
+  <div class="stats" id="ustats"></div>
+  <p class="note" id="unota"></p>
+  <table id="uconteos">
+    <thead><tr><th>Universidad</th><th>Grupo</th><th>n fundadores</th><th>Fundadores</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <table id="uvincs">
+    <thead><tr><th>Fundador</th><th>Empresa</th><th>Universidad</th><th>Detalle</th><th>Nivel</th><th>Fuente</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note" id="usin"></p>
+</section>
+
 <footer class="wrap foot">
   <div class="col">Fuentes: site/fundadores.json; mapa público de ángeles de Córdoba (corte 15/12/2026); datos/capital.json; notas de NowVertical, Jobsity, iProUP, InfoNegocios, Incutex y Punto a Punto citadas en cada fila.</div>
   <div class="col"><a href="/">Atlas del Foro</a> · <a href="/fundadores.html">Fundadores</a> · <a href="/puerta.html">Puerta de entrada</a><br>Diciembre 2026 · Corvush</div>
@@ -92,6 +110,19 @@ fetch("semillero.json").then(r=>r.json()).then(D=>{
 
   document.querySelector("#origenes tbody").innerHTML = D.origenes.map(o=>`<tr><td><b>${o.origen}</b></td><td class="n">${o.n}</td><td>${o.destinos.join("; ")}</td></tr>`).join("");
   document.querySelector("#vins tbody").innerHTML = D.vinculos.map(v=>`<tr><td>${v.origen}</td><td>${v.destino}</td><td>${v.personas}<div class="note" style="margin-top:4px">${v.detalle||""}</div></td><td>${v.tipo}</td><td>${v.sigue_activa}</td><td class="n" style="white-space:normal">${v.fuente}</td><td>${v.confianza}</td></tr>`).join("");
+
+  const U = D.universidades;
+  const grupo = {cordoba:"Córdoba", fuera:"Fuera de Córdoba", sin_regional:"UTN sin regional"};
+  document.getElementById("ustats").innerHTML = [
+    {n:U.n_universo, l:"fundadores nombrados en el universo de este corte."},
+    {n:U.n_con_universidad, l:"tienen al menos una universidad con fuente pública."},
+    {n:U.n_sin_documentar, l:"siguen sin formación universitaria documentada."},
+    {n:U.n_vinculos, l:"vínculos fundador-universidad. Es un piso."}
+  ].map(x=>`<div class="st"><div class="n">${x.n}</div><div class="l">${x.l}</div></div>`).join("");
+  document.getElementById("unota").textContent = U.nota + " Sin casos documentados en este corte: " + U.sin_casos.join(", ") + ".";
+  document.querySelector("#uconteos tbody").innerHTML = U.conteos.map(c=>`<tr><td>${c.universidad}</td><td>${grupo[c.grupo]||c.grupo}</td><td class="n">${c.n}</td><td>${c.fundadores.join("; ")}</td></tr>`).join("");
+  document.querySelector("#uvincs tbody").innerHTML = U.vinculos.map(v=>`<tr><td>${v.fundador}</td><td>${v.empresa}</td><td>${v.universidad}</td><td>${v.detalle}</td><td>${v.nivel}</td><td><a href="${v.fuente}">fuente</a><div class="note">${v.fecha_fuente}</div></td></tr>`).join("");
+  document.getElementById("usin").textContent = "Formación sin documentar, n=" + U.n_sin_documentar + ": " + U.sin_documentar.join("; ") + ".";
 }).catch(err=>{
   document.body.insertAdjacentHTML("beforeend", "<p class='wrap note'>No se pudo cargar semillero.json.</p>");
   console.error(err);

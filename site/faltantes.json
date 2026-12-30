@@ -1,0 +1,78 @@
+{
+ "corte": "2026-12-30",
+ "agregadas": [
+  "Ualabee",
+  "Quantex",
+  "Yerbo",
+  "Siembro",
+  "Tiendoo",
+  "Wombo Academy",
+  "Qubik",
+  "Embryoxite",
+  "Tracestory",
+  "Aivo"
+ ],
+ "candidatas": [
+  {
+   "empresa": "Cucuru",
+   "motivo": "Hay vínculo de un cofundador con Córdoba y una ficha de base de datos con US$ 150 mil. No hay comunicado de prensa que cierre el monto.",
+   "fuente": "https://cordoba-inversiones.vercel.app/capital"
+  },
+  {
+   "empresa": "SiloReal",
+   "motivo": "Ronda pública de US$ 2,5 M en 2026. La sede publicada es Beccar, Buenos Aires.",
+   "fuente": "https://www.iproup.com/startups/66489-billetera-argentina-para-el-campo-levanta-us25-millones-usa-granos-para-prestamos"
+  },
+  {
+   "empresa": "Teramot",
+   "motivo": "Seed pública de US$ 1,1 M. La compañía es de Rosario.",
+   "fuente": "https://www.forbesargentina.com/innovacion/fisicos-argentinos-balseiro-cierran-una-ronda-us-21-millones-acelerar-adopcion-ia-empresas-n80407"
+  },
+  {
+   "empresa": "DeepAgro",
+   "motivo": "Seed pública de US$ 2 M. La sede es Casilda, Santa Fe.",
+   "fuente": "https://www.lanacion.com.ar/economia/campo/una-empresa-de-inteligencia-artificial-para-el-agro-obtuvo-us2-millones-y-pondra-un-pie-en-brasil-nid08122023/"
+  },
+  {
+   "empresa": "SIMA",
+   "motivo": "Ronda pública de US$ 2 M. La sede es Rosario.",
+   "fuente": "https://www.forbesargentina.com/negocios/la-argentina-sima-agtech-levanto-us-2-millones-crece-region-n18363"
+  },
+  {
+   "empresa": "Alquila Tu Cancha",
+   "motivo": "Empezó a operar en Córdoba. Las notas posteriores ubican a los fundadores y la operación principal fuera de una sede cordobesa confirmada.",
+   "fuente": "https://www.somospymes.com.ar/casos-exito/crearon-una-app-hacer-mas-facil-alquilar-una-cancha-y-tienen-mas-250-mil-usuarios-n5390925"
+  },
+  {
+   "empresa": "Master Me Up",
+   "motivo": "Hay pre-seed anunciada, sin monto publicado y sin sede cordobesa confirmada en esta pasada.",
+   "fuente": "https://mastermeup.com/revision-anual-2021/"
+  },
+  {
+   "empresa": "Uiflou",
+   "motivo": "Hay ronda pública con La Segunda. El monto de US$ 250.000 aparece en una cobertura y no en el anuncio de octubre de 2025.",
+   "fuente": "https://thestandardcio.com/2025/10/15/la-segunda-seguros-invierte-en-uiflou-de-ia-para-prevencion-de-riesgos-laborales/"
+  },
+  {
+   "empresa": "SkyBlue Analytics",
+   "motivo": "Ronda estratégica con monto no publicado. El vínculo con Córdoba no quedó fijado en esta pasada.",
+   "fuente": "https://www.prnewswire.com/news-releases/skyblue-analytics-announces-strategic-investment-round-to-expand-global-coverage-302641912.html"
+  },
+  {
+   "empresa": "Mobbex",
+   "motivo": "Fintech cordobesa visible. El tracker solo consigna un grant. La adquisición por Ualá aparece en un perfil público y no se tomó como exit verificado en prensa.",
+   "fuente": "https://www.bloomberglinea.com/2022/09/02/boom-del-ecosistema-startup-cordobes-estas-son-las-empresas-con-potencial-de-unicornio/"
+  },
+  {
+   "empresa": "Belo",
+   "motivo": "Serie A de US$ 14 M ya está en En Córdoba por equipo. La casa matriz publicada es Buenos Aires.",
+   "fuente": "https://latamlist.com/belo-raises-14m-series-a-led-by-tether/"
+  },
+  {
+   "empresa": "Full Audits",
+   "motivo": "Inversión del Fondo CCI sin monto publicado. Ya está en coinvertidas.",
+   "fuente": "https://fondocci.cordoba.gob.ar/la-municipalidad-de-cordoba-junto-a-bid-lab-anuncia-6-nuevas-startups-invertidas-por-el-fondo-cci/"
+  }
+ ],
+ "nota": "Las agregadas tienen ficha y fuente. Las candidatas quedan aparte porque falta sede, monto o una fuente primaria."
+}

@@ -15,7 +15,8 @@
     ["fundadores.html", "Fundadores", "De qué empresas salen"],
     ["plata.html", "Quién pone la plata", "Arquetipos de inversor en rondas cordobesas"],
     ["semillero.html", "Semillero", "Empresas que formaron fundadores y ángeles"],
-    ["puerta.html", "Puerta de entrada", "Docta Builders y las listas del foro"]
+    ["puerta.html", "Puerta de entrada", "Docta Builders y las listas del foro"],
+    ["fichas.html", "Fichas", "Empresas, rondas y vínculo con Córdoba"]
   ];
   var path = location.pathname.split("/").pop() || "index.html";
   if (path === "") path = "index.html";
