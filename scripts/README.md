@@ -1,10 +1,15 @@
 # Scripts
 
-Los que quedaron guardados. Todos tienen rutas absolutas de la máquina de Hermes: hay que ajustarlas.
+Rutas relativas a la raíz del repo.
 
-- `clean_universe2.py`: lee las listas del foro por edición y arma `universe_groups.json`. Es el paso que dejó el universo en 2.103: descarta marcadores («ninguna», «nadie», «startup»), fusiona sufijos societarios y variantes con `difflib` a umbral 0,94. Escribe en `/tmp/universe_groups.json`.
-- `build_empresas2.py`: toma `universe_groups.json`, `directorio26.json`, `coinvertidas.json` y `actores.json`; clasifica cada empresa por tipo (dominio del correo primero, después Monitor y Agencia, actor del tracker, nombre como desempate) y escribe `empresas.json` y `empresas.csv`.
-- `export_jobs.py`: toma los avisos de LinkedIn (`linkedin_cordoba.json` y `linkedin_cordoba2.json`), deduplica por empresa y puesto, les asigna categoría con listas curadas y escribe `avisos-tech-cordoba.csv`.
-- `xlsx_seriea.py`: convierte `seriea.json` en planilla XLSX.
+- `clean_universe2.py`: lee `datos/foro-ediciones/` y arma `datos/universe_groups.json`. Descarta marcadores, fusiona sufijos y variantes con umbral 0,94. Las listas publicadas ya no tienen correos; si hace falta, reusa los dominios del universo previo.
+- `build_empresas2.py`: toma `datos/universe_groups.json`, `datos/directorio26.json`, `datos/coinvertidas.json` y `datos/actores.json`; clasifica cada empresa y escribe `site/empresas.json`.
+- `export_jobs.py`: toma `datos/linkedin_cordoba.json` y `datos/linkedin_cordoba2.json`, deduplica y escribe `datos/avisos-tech-cordoba.csv`.
+- `xlsx_seriea.py`: convierte `site/seriea.json` en `datos/startups-serie-a-cordoba.xlsx`.
+- `aplicar_privacidad.py`: quita la columna de correos y reemplaza correos y teléfonos personales.
+- `verificar_privacidad.py`: exige 0 correos y 0 teléfonos en `datos/` y `site/`.
+- `unificar_addventure.py`: fusiona las variantes de ADDventure. Ya se aplicó en este corte.
+- `generar_capitulos.py`: arma `site/plata.json`, `site/semillero.json` y `site/puerta.json`.
+- `validar_aportes.py`: valida las plantillas de `aportes/`.
 
-Falta en este paquete el código de los capítulos que se armaron en celdas de la sesión: impacto, ranking, provincia, empleo, flujos, encordoba, cluster y fundadores. Sus resultados están en `site/` y sus insumos en `datos/`.
+Falta el código de algunos capítulos que se armaron en celdas de la sesión original. Sus resultados están en `site/` y sus insumos en `datos/`.

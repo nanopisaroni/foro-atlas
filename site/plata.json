@@ -1,0 +1,705 @@
+{
+ "n_rondas_con_monto": 9,
+ "n_empresas_capital": 21,
+ "oficial": {
+  "rondas_2012_2025": 280,
+  "startups_2012_2025": 147,
+  "capital_2025_usd_m": 10.7,
+  "startups_2025": 21,
+  "ticket_promedio_2025_usd_k": 509,
+  "mediana_2025_usd_k": 200,
+  "institucional_2025_pct": 75,
+  "fondos_locales_2025_pct": 63,
+  "fuente": "https://archivoprensa.cba.gov.ar/informacion-general/capital-emprendedor-en-cordoba-2025-cerro-como-el-tercer-ano-con-mayor-inversion-en-startups/"
+ },
+ "arquetipos": [
+  {
+   "id": "angeles",
+   "nombre": "Ángeles y clubes de ángeles",
+   "n_inversores": 3,
+   "n_rondas": 3,
+   "inversores": [
+    {
+     "nombre": "ángeles",
+     "rondas": [
+      "Avedian 2025",
+      "Comparaencasa 2019"
+     ]
+    },
+    {
+     "nombre": "Enlace",
+     "rondas": [
+      "Nippy 2023"
+     ]
+    },
+    {
+     "nombre": "ADDventure",
+     "rondas": [],
+     "nota": "Club de ángeles. En datos/capital.json no hay una ronda de las nueve con ADDventure como inversor nominado. El portfolio público citado en el relevamiento de ángeles nombra 12 invertidas en 2022, más Uiflou y Teramot. Esas rondas no están todas en capital.json."
+    }
+   ],
+   "rondas": [
+    "Avedian 2025",
+    "Nippy 2023",
+    "Comparaencasa 2019"
+   ],
+   "extra": {}
+  },
+  {
+   "id": "vc_regional",
+   "nombre": "VCs locales y regionales",
+   "n_inversores": 29,
+   "n_rondas": 16,
+   "inversores": [
+    {
+     "nombre": "Carao Ventures",
+     "rondas": [
+      "clicOH 2022"
+     ]
+    },
+    {
+     "nombre": "Fen Ventures",
+     "rondas": [
+      "Wibond 2022"
+     ]
+    },
+    {
+     "nombre": "Kalei Ventures",
+     "rondas": [
+      "Wibond 2022"
+     ]
+    },
+    {
+     "nombre": "Incutex",
+     "rondas": [
+      "Wibond 2022",
+      "Filadd 2021"
+     ]
+    },
+    {
+     "nombre": "Latitud",
+     "rondas": [
+      "Wibond 2022",
+      "Anyone AI 2022"
+     ]
+    },
+    {
+     "nombre": "FNV",
+     "rondas": [
+      "Wibond 2022"
+     ]
+    },
+    {
+     "nombre": "NOA Capital",
+     "rondas": [
+      "Wibond 2022"
+     ]
+    },
+    {
+     "nombre": "First Check",
+     "rondas": [
+      "Wibond 2022"
+     ]
+    },
+    {
+     "nombre": "Dalus Capital",
+     "rondas": [
+      "Satellites on Fire 2026"
+     ]
+    },
+    {
+     "nombre": "VitaminºC",
+     "rondas": [
+      "Satellites on Fire 2026"
+     ]
+    },
+    {
+     "nombre": "Draper Cygnus",
+     "rondas": [
+      "Satellites on Fire 2026"
+     ]
+    },
+    {
+     "nombre": "Meet Capital",
+     "rondas": [
+      "Avedian 2025"
+     ]
+    },
+    {
+     "nombre": "Magma Partners",
+     "rondas": [
+      "Anyone AI 2022"
+     ]
+    },
+    {
+     "nombre": "Lotux VC",
+     "rondas": [
+      "Anyone AI 2022"
+     ]
+    },
+    {
+     "nombre": "H20",
+     "rondas": [
+      "Anyone AI 2022"
+     ]
+    },
+    {
+     "nombre": "Boost",
+     "rondas": [
+      "Nippy 2023"
+     ]
+    },
+    {
+     "nombre": "Venture Do",
+     "rondas": [
+      "Nippy 2023"
+     ]
+    },
+    {
+     "nombre": "Sandbox",
+     "rondas": [
+      "Nippy 2023"
+     ]
+    },
+    {
+     "nombre": "Yield Lab",
+     "rondas": [
+      "Kilimo 2024"
+     ]
+    },
+    {
+     "nombre": "Salkantay",
+     "rondas": [
+      "Kilimo 2024"
+     ]
+    },
+    {
+     "nombre": "iThink",
+     "rondas": [
+      "Kilimo 2024"
+     ]
+    },
+    {
+     "nombre": "Alaya Capital",
+     "rondas": [
+      "Filadd 2021"
+     ]
+    },
+    {
+     "nombre": "NXTP",
+     "rondas": [
+      "Fligoo 2013"
+     ]
+    },
+    {
+     "nombre": "Alaya",
+     "rondas": [
+      "Fligoo 2013",
+      "Winclap",
+      "Mobbex 2019",
+      "Autotall"
+     ]
+    },
+    {
+     "nombre": "Xperiment",
+     "rondas": [
+      "Fligoo 2013"
+     ]
+    },
+    {
+     "nombre": "SF500",
+     "rondas": [
+      "PillAr"
+     ]
+    },
+    {
+     "nombre": "Emerging Ventures Fund",
+     "rondas": [
+      "Corvus"
+     ]
+    },
+    {
+     "nombre": "Explorer Latam VC",
+     "rondas": [
+      "One Infinite"
+     ]
+    },
+    {
+     "nombre": "EWA Capital",
+     "rondas": [
+      "WiseCX"
+     ]
+    }
+   ],
+   "rondas": [
+    "clicOH 2022",
+    "Wibond 2022",
+    "Satellites on Fire 2026",
+    "Avedian 2025",
+    "Anyone AI 2022",
+    "Nippy 2023",
+    "Kilimo 2024",
+    "Filadd 2021",
+    "Fligoo 2013",
+    "Winclap",
+    "Mobbex 2019",
+    "PillAr",
+    "Autotall",
+    "Corvus",
+    "One Infinite",
+    "WiseCX"
+   ],
+   "extra": {}
+  },
+  {
+   "id": "fondo_global",
+   "nombre": "Fondos globales",
+   "n_inversores": 7,
+   "n_rondas": 7,
+   "inversores": [
+    {
+     "nombre": "Tiger Global",
+     "rondas": [
+      "clicOH 2022"
+     ]
+    },
+    {
+     "nombre": "Draper Associates",
+     "rondas": [
+      "Satellites on Fire 2026"
+     ]
+    },
+    {
+     "nombre": "Global Founders Capital",
+     "rondas": [
+      "Anyone AI 2022"
+     ]
+    },
+    {
+     "nombre": "Canvas Ventures",
+     "rondas": [
+      "Anyone AI 2022"
+     ]
+    },
+    {
+     "nombre": "Emerald Technology Ventures",
+     "rondas": [
+      "Kilimo 2024"
+     ]
+    },
+    {
+     "nombre": "Y Combinator",
+     "rondas": [
+      "Sytex 2022",
+      "Filadd 2021"
+     ]
+    },
+    {
+     "nombre": "500 Global",
+     "rondas": [
+      "WiseCX"
+     ]
+    }
+   ],
+   "rondas": [
+    "clicOH 2022",
+    "Satellites on Fire 2026",
+    "Anyone AI 2022",
+    "Kilimo 2024",
+    "Sytex 2022",
+    "Filadd 2021",
+    "WiseCX"
+   ],
+   "extra": {}
+  },
+  {
+   "id": "familiar",
+   "nombre": "Grupos familiares y empresarios",
+   "n_inversores": 1,
+   "n_rondas": 1,
+   "inversores": [
+    {
+     "nombre": "family offices",
+     "rondas": [
+      "Avedian 2025"
+     ]
+    }
+   ],
+   "rondas": [
+    "Avedian 2025"
+   ],
+   "extra": {}
+  },
+  {
+   "id": "corporativo",
+   "nombre": "Corporativos y bancos",
+   "n_inversores": 3,
+   "n_rondas": 4,
+   "inversores": [
+    {
+     "nombre": "Kamay",
+     "rondas": [
+      "Kilimo 2024"
+     ]
+    },
+    {
+     "nombre": "Wayra",
+     "rondas": [
+      "Winclap",
+      "WiseCX"
+     ]
+    },
+    {
+     "nombre": "MELI Fund",
+     "rondas": [
+      "ForMe"
+     ]
+    }
+   ],
+   "rondas": [
+    "Kilimo 2024",
+    "Winclap",
+    "ForMe",
+    "WiseCX"
+   ],
+   "extra": {}
+  },
+  {
+   "id": "publico",
+   "nombre": "Sector público y desarrollo",
+   "n_inversores": 5,
+   "n_rondas": 5,
+   "inversores": [
+    {
+     "nombre": "BID",
+     "rondas": [
+      "Nippy 2023"
+     ]
+    },
+    {
+     "nombre": "Agencia Córdoba Innovar",
+     "rondas": [
+      "Nippy 2023"
+     ]
+    },
+    {
+     "nombre": "Endeavor Argentina",
+     "rondas": [
+      "Filadd 2021"
+     ]
+    },
+    {
+     "nombre": "Acelerar España",
+     "rondas": [
+      "Winclap",
+      "WiseCX"
+     ]
+    },
+    {
+     "nombre": "Start-Up Chile",
+     "rondas": [
+      "Mobbex 2019"
+     ]
+    }
+   ],
+   "rondas": [
+    "Nippy 2023",
+    "Filadd 2021",
+    "Winclap",
+    "Mobbex 2019",
+    "WiseCX"
+   ],
+   "extra": {
+    "coinvertidas_n": 89,
+    "coinvertidas_fuente": "datos/coinvertidas.json, 89 nombres reconstruidos"
+   }
+  },
+  {
+   "id": "sin_clasificar",
+   "nombre": "Sin clasificar",
+   "n_inversores": 0,
+   "n_rondas": 0,
+   "inversores": [],
+   "rondas": [],
+   "extra": {}
+  }
+ ],
+ "rondas": [
+  {
+   "empresa": "clicOH",
+   "anio": 2022,
+   "etapa": "serie A",
+   "monto_usd_m": 25.0,
+   "inversores": [
+    "Tiger Global",
+    "Carao Ventures"
+   ],
+   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Wibond",
+   "anio": 2022,
+   "etapa": "semilla",
+   "monto_usd_m": 6.0,
+   "inversores": [
+    "Fen Ventures",
+    "Kalei Ventures",
+    "Incutex",
+    "Latitud",
+    "FNV",
+    "NOA Capital",
+    "First Check"
+   ],
+   "fuente": "https://eleconomista.com.ar/negocios/wibond-cerro-ronda-inversiones-us-6-millones-n54429",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "anio": 2026,
+   "etapa": "semilla",
+   "monto_usd_m": 2.7,
+   "inversores": [
+    "Dalus Capital",
+    "Draper Associates",
+    "VitaminºC",
+    "Draper Cygnus"
+   ],
+   "fuente": "https://latamlist.com/satellites-on-fire-raises-2-7m/",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Avedian",
+   "anio": 2025,
+   "etapa": "semilla",
+   "monto_usd_m": 2.2,
+   "inversores": [
+    "Meet Capital",
+    "ángeles",
+    "family offices"
+   ],
+   "fuente": "https://www.latamrepublic.com/avedian-raises-usd-2-2m-led-by-meet-capital-to-accelerate-its-global-healthtech-expansion/",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Anyone AI",
+   "anio": 2022,
+   "etapa": "pre-semilla",
+   "monto_usd_m": 1.5,
+   "inversores": [
+    "Global Founders Capital",
+    "Canvas Ventures",
+    "Latitud",
+    "Magma Partners",
+    "Lotux VC",
+    "H20"
+   ],
+   "fuente": "https://latamlist.com/anyone-ai-secures-1-5-million-pre-seed-round/",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Nippy",
+   "anio": 2023,
+   "etapa": "pre-semilla",
+   "monto_usd_m": 1.0,
+   "inversores": [
+    "BID",
+    "Agencia Córdoba Innovar",
+    "Enlace",
+    "Boost",
+    "Venture Do",
+    "Sandbox"
+   ],
+   "fuente": "https://techla.pro/2023/01/30/nippy-levanta-su-ronda-pre-seed-para-ayudar-a-trabajadores-independientes/",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Kilimo",
+   "anio": 2024,
+   "etapa": "serie A",
+   "monto_usd_m": 7.5,
+   "inversores": [
+    "Emerald Technology Ventures",
+    "Yield Lab",
+    "Salkantay",
+    "Kamay",
+    "iThink"
+   ],
+   "fuente": "https://www.lavoz.com.ar/negocios/la-cordobesa-kilimo-sigue-levantando-capital-recaudo-us-75-millones-en-una-nueva-ronda-de-inversion/",
+   "confianza": "verificado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Sytex",
+   "anio": 2022,
+   "etapa": "semilla",
+   "monto_usd_m": 0.5,
+   "inversores": [
+    "Y Combinator"
+   ],
+   "fuente": "https://seedtable.com/companies/sytex",
+   "confianza": "declarado",
+   "origen": "datos/capital.json rondas"
+  },
+  {
+   "empresa": "Filadd",
+   "anio": 2021,
+   "etapa": "semilla",
+   "monto_usd_m": 0.325,
+   "inversores": [
+    "Alaya Capital",
+    "Incutex",
+    "Y Combinator",
+    "Endeavor Argentina"
+   ],
+   "fuente": "https://seedtable.com/companies/filadd",
+   "confianza": "declarado",
+   "origen": "datos/capital.json rondas"
+  }
+ ],
+ "empresas_extra": [
+  {
+   "empresa": "Fligoo",
+   "anio": 2013,
+   "etapa": "sin monto consistente",
+   "monto_usd_m": null,
+   "inversores": [
+    "NXTP",
+    "Alaya",
+    "Xperiment"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "Comparaencasa",
+   "anio": 2019,
+   "etapa": "con monto",
+   "monto_usd_m": 5.5,
+   "inversores": [
+    "ángeles"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "Winclap",
+   "anio": null,
+   "etapa": "con monto",
+   "monto_usd_m": 3.15,
+   "inversores": [
+    "Alaya",
+    "Wayra",
+    "Acelerar España"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "Mobbex",
+   "anio": 2019,
+   "etapa": "con monto (grant)",
+   "monto_usd_m": 0.04,
+   "inversores": [
+    "Start-Up Chile",
+    "Alaya"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "PillAr",
+   "anio": null,
+   "etapa": "sin monto público",
+   "monto_usd_m": null,
+   "inversores": [
+    "SF500"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "Autotall",
+   "anio": null,
+   "etapa": "sin monto público",
+   "monto_usd_m": null,
+   "inversores": [
+    "Alaya"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "Corvus",
+   "anio": null,
+   "etapa": "sin monto público",
+   "monto_usd_m": null,
+   "inversores": [
+    "Emerging Ventures Fund"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "One Infinite",
+   "anio": null,
+   "etapa": "sin monto público",
+   "monto_usd_m": null,
+   "inversores": [
+    "Explorer Latam VC"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "ForMe",
+   "anio": null,
+   "etapa": "sin monto público",
+   "monto_usd_m": null,
+   "inversores": [
+    "MELI Fund"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
+  {
+   "empresa": "WiseCX",
+   "anio": null,
+   "etapa": "con monto (acumulado)",
+   "monto_usd_m": 2.17,
+   "inversores": [
+    "Wayra",
+    "EWA Capital",
+    "Acelerar España",
+    "500 Global"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  }
+ ],
+ "actores_inversores_n": 65,
+ "fuentes": [
+  "datos/capital.json",
+  "datos/actores.json",
+  "datos/coinvertidas.json",
+  "datos/estudio.json",
+  "https://archivoprensa.cba.gov.ar/informacion-general/capital-emprendedor-en-cordoba-2025-cerro-como-el-tercer-ano-con-mayor-inversion-en-startups/"
+ ],
+ "nota": "Una ronda puede contar en más de un arquetipo. Los conteos son de nombres nominados en las fuentes, no un censo de cheques. Sin logos."
+}

@@ -1,14 +1,16 @@
 # Atlas del Foro de Inversiones de Córdoba
 
-Doce capítulos estáticos sobre el Foro de Inversiones de Córdoba (2018-2026): quién fue, con qué empresas, qué rondas hubo, qué pasó con el empleo y con el cluster tech. Sin backend ni base de datos: HTML, JSON y CSV que se sirven tal cual.
+Quince capítulos estáticos sobre el Foro de Inversiones de Córdoba (2018-2026): quién fue, con qué empresas, qué rondas hubo, qué pasó con el empleo y con el cluster tech, quién financia, de qué empresas salen fundadores y ángeles, y cómo llega gente desde comunidades locales. Sin backend ni base de datos: HTML, JSON y CSV que se sirven tal cual.
 
 Sitio publicado: https://foro-atlas.vercel.app
 
 ## Mapa
 
-- `site/`: los 12 capítulos, `nav.js` con la barra y los datos que cada uno lee (`*.json`, `*.csv`).
-- `datos/`: los insumos originales. Listas del foro por edición (CSV), directorio de startups 2026 (XLSX), universo normalizado (`universe_groups.json`, `directorio26.json`), avisos tech de LinkedIn (`avisos-tech-cordoba.csv`), coinvertidas de la Agencia, `actores.json`, `capital.json`, `estudio.json`.
-- `scripts/`: la parte del pipeline que quedó guardada como archivo. Ver `scripts/README.md`.
+- `site/`: los 15 capítulos, `nav.js` con la barra y los datos que cada uno lee (`*.json`, `*.csv`).
+- `datos/`: los insumos originales. Listas del foro por edición (CSV, sin columna de correos), directorio de startups 2026 (XLSX), universo normalizado (`universe_groups.json`, `directorio26.json`), avisos tech de LinkedIn (`avisos-tech-cordoba.csv`), coinvertidas de la Agencia, `actores.json`, `capital.json`, `estudio.json`.
+- `scripts/`: pipeline, privacidad y validación. Ver `scripts/README.md`.
+- `claude/`: instrucciones y skills para trabajar el repo con Claude.
+- `aportes/`: plantillas para correcciones y altas, más la bandeja de consultas.
 
 Capítulos, en orden:
 
@@ -19,11 +21,14 @@ Capítulos, en orden:
 5. `provincia.html` Provincia: política, industrias y comercio
 6. `empleo.html` Empleo: el stock privado registrado
 7. `flujos.html` Flujos: altas y bajas mes a mes
-8. `empresas.html` Empresas: las 2.103 de las listas
+8. `empresas.html` Empresas: las 2.098 de las listas
 9. `encordoba.html` En Córdoba: startups con ronda y rastro local
 10. `seriea.html` Serie A: con equipo o búsquedas en Córdoba
 11. `cluster.html` Cluster tech: oficinas y empleadores del sector
 12. `fundadores.html` Fundadores: de qué escuelas salieron y por dónde pasaron
+13. `plata.html` Quién pone la plata: arquetipos de inversor
+14. `semillero.html` Semillero: empresas que formaron fundadores y ángeles
+15. `puerta.html` Puerta de entrada: Docta Builders y las listas del foro
 
 ## Ver en local
 
@@ -42,24 +47,45 @@ Y abrir http://localhost:8000/index.html
 - Presencia en Córdoba: se publica con confianza por fila. Los titulares cuentan sólo confianza media o alta; lo dudoso va como indicio parcial.
 - Sin índice único. «Cualquier índice único es un juicio de valor disfrazado de número».
 - Sin atribución causal fuerte. El cruce del foro con rondas o empleo no prueba que el foro las haya causado.
-- Universo de empresas: 2.103 tras normalizar nombre (marcadores descartados, sufijos fusionados con umbral 0,94). No inflar.
+- Universo de empresas: 2.098 tras normalizar nombre y unificar ADDventure. El corte anterior era 2.103. No inflar.
 - Proyecciones: el título, la leyenda y la nota dicen que son proyección y con qué supuestos.
 - Escritura: sin negación paralela, sin preguntas retóricas, sin frases remate, sin guiones largos.
 
-## Qué está atado a la máquina de Hermes
+## Privacidad
 
-- **Publicar**: `deploy.py` usa el token de Vercel que vive en `/home/nanobot/.hermes/.env`. Ese token no va en este paquete. Para publicar en una cuenta propia, cada uno usa su token, o deploya el contenido de `site/` como sitio estático.
+El repo es público. No se publican correos ni teléfonos personales. Las listas del foro ya no tienen columna de email. Comprobar con:
+
+```
+python3 scripts/verificar_privacidad.py
+```
+
+Los correos siguen en el historial de git. Para borrarlos del todo hace falta reescribir historia o pasar el repo a privado.
+
+## Trabajar con Claude
+
+La carpeta `claude/` tiene `INSTRUCCIONES.md` y tres skills:
+
+- `revisar-cifra-atlas`
+- `sumar-dato-atlas`
+- `proponer-capitulo-atlas`
+
+Los aportes nuevos van a `aportes/` y se validan con `python3 scripts/validar_aportes.py`.
+
+## Qué queda atado a la máquina original
+
+- **Publicar**: el deploy original usaba un token que no está en este paquete. Para publicar, cada uno usa su hosting estático sobre `site/`.
 - **Credenciales**: Google Sheets, Airtable, Linear. Nada de eso se copia acá.
-- **Rutas absolutas**: los scripts tienen rutas `/home/nanobot/...` y leen archivos de `/tmp` que se copiaron a `datos/`. Hay que ajustar las rutas antes de correrlos.
-- **Trabajo no guardado como script**: varios capítulos se armaron con celdas de Python en la sesión de Hermes (impacto, ranking, provincia, empleo, flujos, encordoba, cluster, fundadores). Lo que se conserva de esos pasos es el resultado en `site/` y los insumos en `datos/`. Reconstruir un capítulo desde cero lleva tiempo; lo normal es retomar el JSON.
 - **LinkedIn**: bloquea la lectura de perfiles (HTTP 999). Lo que hay de trayectorias salió de prensa, bios y búsquedas.
 
 Todo lo demás es portable: son archivos.
 
 ## Estado
 
-- Última edición de los datos: 16 de diciembre de 2026.
-- Los hallazgos de la revisión de Grok (KAL-136) están aplicados: universo 2.103, titulares sólo con confianza media/alta, Monitor con n=55/159, proyecciones rotuladas, «4.241 únicos por edición».
-- Pendientes menores: fecha por aviso en la tabla de `cluster.html`; ubicar el origen de una cifra de «33%» que circuló en el estudio y que no está en los HTML.
+- Universo: 2.098 empresas. ADDventure unificado (7 variantes, 22 registros).
+- Fundadores de las listas: 34 roles confirmados, 28 dudosos, 1 excluido (antes 63).
+- El 33% se reconstruye como 11/33 inversores únicos de las nueve rondas con asistencia estrictamente anterior. No se usa como titular.
+- Monitor: capital n=55/163; empleados n=55/159.
+- Proyección de empleo: 1.295 por promedio, 757 por rangos.
+- Serie de empleo: pico en 4T23.
 
 Ver `BRIEF-para-revisar.md` para lo que se le pide a quien tome esto.
