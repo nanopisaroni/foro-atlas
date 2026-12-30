@@ -17,9 +17,10 @@
    "anio": 2022,
    "etapa": "serie A",
    "monto_usd_m": 25.0,
-   "inversores": "Tiger Global (lead), Carao Ventures",
-   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-",
-   "confianza": "verificado"
+   "inversores": "Tiger Global (lead), JAM Fund, Flexport, FundersClub, Vast VC",
+   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-apunta-a-colombia/",
+   "confianza": "verificado",
+   "nota": "Bloomberg Línea, 23/5/2022, nombra a Tiger Global, JAM Fund, Flexport, FundersClub y Vast VC. Carao Ventures no figura en esa nota."
   },
   {
    "empresa": "Wibond",
@@ -37,16 +38,18 @@
    "monto_usd_m": 2.7,
    "inversores": "Dalus Capital (lead), Draper Associates, VitaminºC, Draper Cygnus",
    "fuente": "https://latamlist.com/satellites-on-fire-raises-2-7m/",
-   "confianza": "verificado"
+   "confianza": "verificado",
+   "nota": "El monto y los inversores se sostienen. LA NACION, 7/4/2026, ubica a los fundadores en la Escuela Técnica ORT de Buenos Aires. La sede no queda en Córdoba."
   },
   {
    "empresa": "Avedian",
    "anio": 2025,
-   "etapa": "semilla",
+   "etapa": "ronda 2025",
    "monto_usd_m": 2.2,
    "inversores": "Meet Capital (lead), ángeles y family offices",
    "fuente": "https://www.latamrepublic.com/avedian-raises-usd-2-2m-led-by-meet-capital-to-accelerate-its-global-healthtech-expansion/",
-   "confianza": "verificado"
+   "confianza": "verificado",
+   "nota": "Latam Republic, 17/11/2025, no etiqueta la ronda como semilla."
   },
   {
    "empresa": "Anyone AI",
@@ -100,7 +103,7 @@
    "ciudad": "Córdoba",
    "primera_ronda": 2018,
    "capital_usd_m": 33.0,
-   "inversores": "Tiger Global, Carao Ventures",
+   "inversores": "Tiger Global, JAM Fund, Flexport, FundersClub, Vast VC",
    "estado_dato": "con monto",
    "estado": "opera",
    "empleados": "201-500",
@@ -108,14 +111,15 @@
   },
   {
    "empresa": "Splight",
-   "ciudad": "Córdoba",
+   "ciudad": "San Francisco; fundador cordobés",
    "primera_ronda": 2021,
    "capital_usd_m": 26.5,
-   "inversores": "sin dato",
+   "inversores": "Draper Cygnus, Blue Bear Capital, ZOMA Capital",
    "estado_dato": "con monto",
    "estado": "opera",
-   "empleados": "80",
-   "monitor": "no figura"
+   "empleados": "más de 80",
+   "monitor": "no figura",
+   "nota": "Forbes Argentina, mayo 2026: acumulado US$ 26,5 M y sede en Estados Unidos. PR Newswire, 26/8/2025: sede en San Francisco. El vínculo con Córdoba es Thomas Vadora, egresado de la UNC."
   },
   {
    "empresa": "Kilimo",
@@ -144,12 +148,13 @@
    "empresa": "Wibond",
    "ciudad": "Córdoba",
    "primera_ronda": 2019,
-   "capital_usd_m": 6.05,
+   "capital_usd_m": 6.0,
    "inversores": "Kalei, Incutex, Fen Ventures, Latitud, FNV, NOA, First Check",
    "estado_dato": "con monto",
    "estado": "opera",
    "empleados": "sin dato",
-   "monitor": "no figura"
+   "monitor": "no figura",
+   "nota": "El Economista, 30/6/2022: extensión de la seed hasta US$ 6 M. El 6,05 anterior no está en esa nota."
   },
   {
    "empresa": "Comparaencasa",
@@ -175,14 +180,15 @@
   },
   {
    "empresa": "Satellites on Fire",
-   "ciudad": "Córdoba",
+   "ciudad": "Buenos Aires; origen narrativo en incendios de Córdoba",
    "primera_ronda": 2026,
    "capital_usd_m": 2.7,
    "inversores": "Dalus, Draper Associates, VitaminºC, Draper Cygnus",
    "estado_dato": "con monto",
    "estado": "opera",
    "empleados": "sin dato",
-   "monitor": "no figura"
+   "monitor": "no figura",
+   "nota": "LA NACION, 7/4/2026: fundadores de la Escuela Técnica ORT. El tracker la ubicaba en Córdoba."
   },
   {
    "empresa": "Avedian",
@@ -192,8 +198,9 @@
    "inversores": "Meet Capital, ángeles",
    "estado_dato": "con monto",
    "estado": "opera",
-   "empleados": "sin dato",
-   "monitor": "directorio"
+   "empleados": "45",
+   "monitor": "directorio",
+   "nota": "iProUP, 15/11/2025: equipo de 45 personas. Los tres fundadores se graduaron en la UNC."
   },
   {
    "empresa": "Anyone AI",
@@ -286,13 +293,14 @@
   {
    "empresa": "One Infinite",
    "ciudad": "Córdoba",
-   "primera_ronda": null,
-   "capital_usd_m": null,
-   "inversores": "Explorer Latam VC",
-   "estado_dato": "sin monto público",
+   "primera_ronda": 2025,
+   "capital_usd_m": 1.2,
+   "inversores": "Alaya Capital, Draper Cygnus, Sancor Seguros Ventures, BYMA",
+   "estado_dato": "con monto",
    "estado": "opera",
    "empleados": "sin dato",
-   "monitor": "no figura"
+   "monitor": "no figura",
+   "nota": "iProUP, 28/9/2025, y Forbes Argentina, 9/10/2025: seed de US$ 1,2 M. El tracker no publicaba monto."
   },
   {
    "empresa": "ForMe",

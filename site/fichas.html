@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas del Foro: Fichas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f2eee4;--ink:#14120f;--mute:#6f6a60;--line:#cfc8b8;--accent:#b23a12;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  header.top{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:34px 0 60px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.9;letter-spacing:-.04em;margin:0 0 18px}
+  h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+  .dek{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.3;max-width:42ch;margin:0 0 46px}
+  .plate{border-top:1px solid var(--ink);padding-top:14px;margin-top:70px}
+  .ph{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .pn{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,34px);font-weight:600;letter-spacing:-.01em;margin:6px 0 6px}
+  .note{font-size:12.5px;line-height:1.55;color:var(--mute);max-width:76ch;margin-top:12px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:22px}
+  .st{padding:18px 16px 22px;border-right:1px solid var(--line)}
+  .st:last-child{border-right:0}
+  .st .n{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1}
+  .st .l{font-size:12px;color:#3a362f;margin-top:8px;line-height:1.45}
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  input,select{font:inherit;font-size:13px;padding:8px 10px;border:1px solid var(--line);background:transparent;color:var(--ink)}
+  .card{border-top:1px solid var(--line);padding:18px 0 8px}
+  .card h3{font-family:Fraunces,Georgia,serif;font-size:26px;margin:0 0 6px;font-weight:600}
+  .meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mute);letter-spacing:.04em}
+  .card p{font-size:13.5px;line-height:1.5;margin:8px 0}
+  table{width:100%;border-collapse:collapse;margin-top:12px}
+  th{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:1px solid var(--ink);font-weight:400}
+  td{padding:9px 6px;border-bottom:1px solid var(--line);font-size:12.5px;vertical-align:top}
+  .foot{margin-top:60px;border-top:1px solid var(--ink);padding:18px 0 60px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot .col{font-family:"IBM Plex Mono",monospace;font-size:10.5px;line-height:1.7;color:var(--mute);max-width:54ch}
+  @media (max-width:820px){.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>← Atlas del Foro</span><span>Placa XVI · Fichas</span></header>
+  <h1>Fichas de<br><em>empresas</em></h1>
+  <p class="dek">Qué hace cada empresa, quién la fundó, qué ronda tiene fuente y cómo se ata a Córdoba.</p>
+</div>
+
+<section class="wrap">
+  <div class="plate" style="margin-top:0">
+    <div class="ph"><span class="pn">El recorte</span><span class="pn">fichas.json</span></div>
+    <h2>Una ficha por empresa, con fuente</h2>
+  </div>
+  <div class="stats" id="stats"></div>
+  <p class="note">El estado y el vínculo se publican como están en la fuente. Si el año de fundación o un fundador no tiene fuente, la ficha lo deja vacío. Las candidatas sin evidencia suficiente están al final.</p>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Buscar empresa, fundador o sector">
+    <select id="sector"><option value="">Todos los sectores</option></select>
+    <select id="estado"><option value="">Todos los estados</option></select>
+    <select id="vinculo"><option value="">Todo vínculo</option></select>
+  </div>
+  <div id="lista"></div>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Validación</span><span class="pn">validacion.json</span></div>
+    <h2>Cifras cotejadas</h2>
+  </div>
+  <table id="val">
+    <thead><tr><th>Empresa</th><th>Campo</th><th>Antes</th><th>Después</th><th>Cambió</th><th>Nivel</th><th>Fuente</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Candidatas</span><span class="pn">faltantes.json</span></div>
+    <h2>Sin evidencia suficiente para sumarlas</h2>
+  </div>
+  <table id="cand">
+    <thead><tr><th>Empresa</th><th>Por qué queda afuera</th><th>Fuente</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<footer class="wrap foot">
+  <div class="col">Fuentes: site/fichas.json, site/validacion.json y site/faltantes.json. Cada ficha cita la URL de su ronda o de su vínculo.</div>
+  <div class="col"><a href="/">Atlas del Foro</a> · <a href="/semillero.html">Semillero</a> · <a href="/plata.html">Quién pone la plata</a><br>Diciembre 2026 · Corvush</div>
+</footer>
+
+<script>
+Promise.all([
+  fetch("fichas.json").then(r=>r.json()),
+  fetch("validacion.json").then(r=>r.json()),
+  fetch("faltantes.json").then(r=>r.json())
+]).then(([F,V,C])=>{
+  document.getElementById("stats").innerHTML = [
+    {n:F.n, l:"fichas en este corte."},
+    {n:F.n_nuevas, l:"empresas que no tenían ficha en el Atlas."},
+    {n:V.n_empresas, l:"empresas o personas con al menos una cifra cotejada."},
+    {n:V.n_correcciones, l:"correcciones sobre el corte anterior."}
+  ].map(x=>`<div class="st"><div class="n">${x.n}</div><div class="l">${x.l}</div></div>`).join("");
+
+  const uniq = (k)=>[...new Set(F.fichas.map(f=>f[k]).filter(Boolean))].sort();
+  const fill = (id, vals)=> vals.forEach(v=>{ const o=document.createElement("option"); o.value=v; o.textContent=v; document.getElementById(id).appendChild(o); });
+  fill("sector", uniq("sector"));
+  fill("estado", uniq("estado"));
+  fill("vinculo", uniq("vinculo_cordoba"));
+
+  const render = ()=>{
+    const q = document.getElementById("q").value.trim().toLowerCase();
+    const sector = document.getElementById("sector").value;
+    const estado = document.getElementById("estado").value;
+    const vinculo = document.getElementById("vinculo").value;
+    const rows = F.fichas.filter(f=>{
+      const blob = [f.empresa, f.sector, f.descripcion, (f.fundadores||[]).join(" ")].join(" ").toLowerCase();
+      return (!q || blob.includes(q)) && (!sector || f.sector===sector) && (!estado || f.estado===estado) && (!vinculo || f.vinculo_cordoba===vinculo);
+    });
+    document.getElementById("lista").innerHTML = rows.map(f=>`<article class="card">
+      <h3>${f.empresa}</h3>
+      <div class="meta">${f.sector} · ${f.estado} · vínculo: ${f.vinculo_cordoba} · ${f.nivel_evidencia}${f.anio_fundacion? " · "+f.anio_fundacion : ""}</div>
+      <p>${f.descripcion}</p>
+      <p>Fundadores: ${(f.fundadores&&f.fundadores.length)? f.fundadores.join(", ") : "sin nombre público en esta ficha"}.</p>
+      <p>${f.vinculo_detalle}</p>
+      <p>Tracción: ${f.traccion}</p>
+      <p>Rondas: ${(f.rondas&&f.rondas.length)? f.rondas.map(r=>`${r.ronda}, ${r.fecha}, ${r.monto}, ${r.lideres}`).join(" · ") : "sin ronda con monto en esta ficha"}.</p>
+      <p class="note">${(f.fuentes||[]).map(u=>`<a href="${u}">${u}</a>`).join("<br>")}</p>
+    </article>`).join("") || `<p class="note">Ninguna ficha coincide con el filtro.</p>`;
+  };
+  ["q","sector","estado","vinculo"].forEach(id=>document.getElementById(id).addEventListener("input", render));
+  render();
+
+  document.querySelector("#val tbody").innerHTML = V.filas.map(v=>`<tr><td>${v.empresa}</td><td>${v.campo}</td><td>${v.antes}</td><td>${v.despues}</td><td>${v.cambio?"sí":"no"}</td><td>${v.nivel}</td><td><a href="${v.fuente}">fuente</a><div class="note">${v.fecha_fuente}</div></td></tr>`).join("");
+  document.querySelector("#cand tbody").innerHTML = C.candidatas.map(c=>`<tr><td>${c.empresa}</td><td>${c.motivo}</td><td><a href="${c.fuente}">fuente</a></td></tr>`).join("");
+}).catch(err=>{
+  document.body.insertAdjacentHTML("beforeend", "<p class='wrap note'>No se pudieron cargar las fichas.</p>");
+  console.error(err);
+});
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>

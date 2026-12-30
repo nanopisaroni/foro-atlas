@@ -1,0 +1,178 @@
+{
+ "corte": "2026-12-30",
+ "n_filas": 17,
+ "n_empresas": 13,
+ "n_correcciones": 8,
+ "filas": [
+  {
+   "empresa": "clicOH",
+   "campo": "inversores Serie A",
+   "antes": "Tiger Global, Carao Ventures",
+   "despues": "Tiger Global, JAM Fund, Flexport, FundersClub, Vast VC",
+   "cambio": true,
+   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-apunta-a-colombia/",
+   "fecha_fuente": "2022-05-23",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "clicOH",
+   "campo": "monto Serie A",
+   "antes": "US$ 25 M",
+   "despues": "US$ 25 M",
+   "cambio": false,
+   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-apunta-a-colombia/",
+   "fecha_fuente": "2022-05-23",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Wibond",
+   "campo": "monto seed",
+   "antes": "US$ 6,0 M en la ronda; US$ 6,05 M en la ficha de empresa",
+   "despues": "US$ 6 M",
+   "cambio": true,
+   "fuente": "https://eleconomista.com.ar/negocios/wibond-cerro-ronda-inversiones-us-6-millones-n54429",
+   "fecha_fuente": "2022-06-30",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Wise CX",
+   "campo": "monto 2025",
+   "antes": "US$ 16 M como ronda",
+   "despues": "monto de la reinversión no publicado; US$ 16 M es ARR de 2024",
+   "cambio": true,
+   "fuente": "https://www.telefonica.com/es/sala-comunicacion/prensa/wayra-refuerza-apuesta-wise-cx-impulsar-crecimiento-brasil-espana/",
+   "fecha_fuente": "2025-02-13",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "campo": "sede",
+   "antes": "Córdoba",
+   "despues": "Buenos Aires; origen temático en incendios de Córdoba",
+   "cambio": true,
+   "fuente": "https://www.lanacion.com.ar/economia/campo/tiene-22-anos-y-es-ceo-creo-un-sistema-que-detecta-incendios-forestales-antes-que-la-nasa-y-levanto-nid07042026/",
+   "fecha_fuente": "2026-04-07",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "campo": "monto seed",
+   "antes": "US$ 2,7 M",
+   "despues": "US$ 2,7 M",
+   "cambio": false,
+   "fuente": "https://latamlist.com/satellites-on-fire-raises-2-7m/",
+   "fecha_fuente": "2026-04",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Splight",
+   "campo": "sede",
+   "antes": "Córdoba",
+   "despues": "San Francisco; fundador cordobés",
+   "cambio": true,
+   "fuente": "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html",
+   "fecha_fuente": "2025-08-26",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Splight",
+   "campo": "capital acumulado",
+   "antes": "US$ 26,5 M",
+   "despues": "US$ 26,5 M",
+   "cambio": false,
+   "fuente": "https://www.forbesargentina.com/negocios/renuncio-su-trabajo-argentina-mudo-silicon-valley-levanto-us-265-millones-su-startup-energia-n91291",
+   "fecha_fuente": "2026-05",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Avedian",
+   "campo": "etapa",
+   "antes": "semilla",
+   "despues": "ronda 2025, sin etiqueta de semilla en la fuente",
+   "cambio": true,
+   "fuente": "https://www.latamrepublic.com/avedian-raises-usd-2-2m-led-by-meet-capital-to-accelerate-its-global-healthtech-expansion/",
+   "fecha_fuente": "2025-11-17",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Avedian",
+   "campo": "monto",
+   "antes": "US$ 2,2 M",
+   "despues": "US$ 2,2 M",
+   "cambio": false,
+   "fuente": "https://www.iproup.com/economia-digital/61818-argentinos-usan-ia-y-big-data-para-revolucionar-la-salud",
+   "fecha_fuente": "2025-11-15",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Kilimo",
+   "campo": "monto Serie A",
+   "antes": "US$ 7,5 M",
+   "despues": "US$ 7,5 M",
+   "cambio": false,
+   "fuente": "https://www.lavoz.com.ar/negocios/la-cordobesa-kilimo-sigue-levantando-capital-recaudo-us-75-millones-en-una-nueva-ronda-de-inversion/",
+   "fecha_fuente": "2024-07-10",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Anyone AI",
+   "campo": "monto pre-seed",
+   "antes": "US$ 1,5 M",
+   "despues": "US$ 1,5 M",
+   "cambio": false,
+   "fuente": "https://latamlist.com/anyone-ai-secures-1-5-million-pre-seed-round/",
+   "fecha_fuente": "2022-06-28",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Nippy",
+   "campo": "monto pre-seed",
+   "antes": "US$ 1 M",
+   "despues": "US$ 1 M",
+   "cambio": false,
+   "fuente": "https://techla.pro/2023/01/30/nippy-levanta-su-ronda-pre-seed-para-ayudar-a-trabajadores-independientes/",
+   "fecha_fuente": "2023-01-30",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "ONE",
+   "campo": "monto",
+   "antes": "sin monto público",
+   "despues": "US$ 1,2 M seed, 2025",
+   "cambio": true,
+   "fuente": "https://www.iproup.com/finanzas/60430-one-paypal-argentina-cobro-rapido-global-economico-startup-usdt",
+   "fecha_fuente": "2025-09-28",
+   "nivel": "verificado"
+  },
+  {
+   "empresa": "Sytex",
+   "campo": "monto",
+   "antes": "US$ 0,5 M declarado",
+   "despues": "US$ 0,5 M, sigue en declarado",
+   "cambio": false,
+   "fuente": "https://seedtable.com/companies/sytex",
+   "fecha_fuente": "sin fecha de comunicado",
+   "nivel": "declarado"
+  },
+  {
+   "empresa": "Filadd",
+   "campo": "monto",
+   "antes": "US$ 0,325 M declarado",
+   "despues": "US$ 0,325 M, sigue en declarado",
+   "cambio": false,
+   "fuente": "https://seedtable.com/companies/filadd",
+   "fecha_fuente": "sin fecha de comunicado",
+   "nivel": "declarado"
+  },
+  {
+   "empresa": "Eduardo Coll",
+   "campo": "formación",
+   "antes": "Ingeniero en Sistemas, UNC",
+   "despues": "Ingeniero en Sistemas, UTN; MBA, UNC",
+   "cambio": true,
+   "fuente": "https://www.lavoz.com.ar/negocios/primera-tecnologica-calera-quiere-llevar-robots-fabricas-desarrolla-propio-vehiculo-autonomo_0_rTafZEnWKA.html",
+   "fecha_fuente": "2026-12-19",
+   "nivel": "verificado"
+  }
+ ]
+}

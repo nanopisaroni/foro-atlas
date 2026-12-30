@@ -1,12 +1,12 @@
 # Atlas del Foro de Inversiones de Córdoba
 
-Quince capítulos estáticos sobre el Foro de Inversiones de Córdoba (2018-2026): quién fue, con qué empresas, qué rondas hubo, qué pasó con el empleo y con el cluster tech, quién financia, de qué empresas salen fundadores y ángeles, y cómo llega gente desde comunidades locales. Sin backend ni base de datos: HTML, JSON y CSV que se sirven tal cual.
+Dieciséis capítulos estáticos sobre el Foro de Inversiones de Córdoba (2018-2026): quién fue, con qué empresas, qué rondas hubo, qué pasó con el empleo y con el cluster tech, quién financia, de qué empresas salen fundadores y ángeles, y cómo llega gente desde comunidades locales. Sin backend ni base de datos: HTML, JSON y CSV que se sirven tal cual.
 
 Sitio publicado: https://foro-atlas.vercel.app
 
 ## Mapa
 
-- `site/`: los 15 capítulos, `nav.js` con la barra y los datos que cada uno lee (`*.json`, `*.csv`).
+- `site/`: los 16 capítulos, `nav.js` con la barra y los datos que cada uno lee (`*.json`, `*.csv`).
 - `datos/`: los insumos originales. Listas del foro por edición (CSV, sin columna de correos), directorio de startups 2026 (XLSX), universo normalizado (`universe_groups.json`, `directorio26.json`), avisos tech de LinkedIn (`avisos-tech-cordoba.csv`), coinvertidas de la Agencia, `actores.json`, `capital.json`, `estudio.json`.
 - `scripts/`: pipeline, privacidad y validación. Ver `scripts/README.md`.
 - `claude/`: instrucciones y skills para trabajar el repo con Claude.
@@ -29,6 +29,7 @@ Capítulos, en orden:
 13. `plata.html` Quién pone la plata: arquetipos de inversor
 14. `semillero.html` Semillero: empresas que formaron fundadores y ángeles
 15. `puerta.html` Puerta de entrada: Docta Builders y las listas del foro
+16. `fichas.html` Fichas: empresas, rondas, validación y candidatas
 
 ## Ver en local
 

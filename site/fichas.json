@@ -1,0 +1,844 @@
+{
+ "corte": "2026-12-30",
+ "n": 25,
+ "n_nuevas": 10,
+ "nota": "Fichas de empresas con ronda, exit o protagonismo en el Atlas, más las que se suman en este corte. Cada fila lleva fuente. Lo que no tiene fuente queda dicho.",
+ "fichas": [
+  {
+   "empresa": "clicOH",
+   "descripcion": "Logística y envíos para comercio electrónico en América Latina.",
+   "anio_fundacion": 2018,
+   "fundadores": [
+    "Agustín Novillo Saravia",
+    "Emiliano Segura",
+    "Juan Altamirano"
+   ],
+   "sector": "Logística",
+   "rondas": [
+    {
+     "ronda": "Serie A",
+     "fecha": "2022-05",
+     "monto": "US$ 25 M",
+     "lideres": "Tiger Global",
+     "inversores": "JAM Fund, Flexport, FundersClub, Vast VC",
+     "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-apunta-a-colombia/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Tiger Global",
+    "JAM Fund",
+    "Flexport",
+    "FundersClub",
+    "Vast VC"
+   ],
+   "traccion": "Bloomberg Línea, 23/5/2022: operaciones en Argentina, México, Chile y Uruguay, y acumulado de US$ 33 M desde el inicio.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Fundada en la ciudad de Córdoba, según Bloomberg Línea.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-apunta-a-colombia/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Kilimo",
+   "descripcion": "Gestión de riego y financiamiento de ahorro de agua en agricultura.",
+   "anio_fundacion": 2014,
+   "fundadores": [
+    "Jairo Trad"
+   ],
+   "sector": "Agtech",
+   "rondas": [
+    {
+     "ronda": "Serie A",
+     "fecha": "2024-07",
+     "monto": "US$ 7,5 M",
+     "lideres": "Emerald Technology Ventures",
+     "inversores": "Yield Lab, Salkantay, Kamay, iThink",
+     "fuente": "https://www.lavoz.com.ar/negocios/la-cordobesa-kilimo-sigue-levantando-capital-recaudo-us-75-millones-en-una-nueva-ronda-de-inversion/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Emerald Technology Ventures",
+    "Yield Lab",
+    "Salkantay",
+    "Kamay",
+    "iThink"
+   ],
+   "traccion": "World Bank Connect4Impact, 22/11/2023: más de 2.000 productores en 6 países. La cifra es anterior a la Serie A.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "La Voz la presenta como la cordobesa Kilimo. El sitio de la empresa ubica a Jairo Trad como CEO.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.lavoz.com.ar/negocios/la-cordobesa-kilimo-sigue-levantando-capital-recaudo-us-75-millones-en-una-nueva-ronda-de-inversion/",
+    "https://kilimo.com/nosotros/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Wibond",
+   "descripcion": "Infraestructura fintech y pagos en cuotas sin tarjeta.",
+   "anio_fundacion": 2019,
+   "fundadores": [
+    "Ezequiel Bucai"
+   ],
+   "sector": "Fintech",
+   "rondas": [
+    {
+     "ronda": "Extensión de seed",
+     "fecha": "2022-06",
+     "monto": "US$ 6 M",
+     "lideres": "sin un único líder en la nota",
+     "inversores": "Fen Ventures, Kalei, Incutex, Latitud, Y Combinator y otros nombrados en la nota",
+     "fuente": "https://eleconomista.com.ar/negocios/wibond-cerro-ronda-inversiones-us-6-millones-n54429",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Fen Ventures",
+    "Kalei",
+    "Incutex",
+    "Latitud",
+    "Y Combinator"
+   ],
+   "traccion": "El Economista, 30/6/2022: más de 300 tiendas adheridas. Y Combinator lista sede en Córdoba.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "El Economista la llama fintech cordobesa. Y Combinator: Location Córdoba, Argentina.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://eleconomista.com.ar/negocios/wibond-cerro-ronda-inversiones-us-6-millones-n54429",
+    "https://www.ycombinator.com/companies/wibond"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Avedian",
+   "descripcion": "Datos e inteligencia artificial para hospitales, aseguradoras y gestión clínica.",
+   "anio_fundacion": 2017,
+   "fundadores": [
+    "Guillermo Tabares",
+    "Pablo Tabares",
+    "Facundo Tabares"
+   ],
+   "sector": "Healthtech",
+   "rondas": [
+    {
+     "ronda": "Ronda 2025",
+     "fecha": "2025-11",
+     "monto": "US$ 2,2 M",
+     "lideres": "Meet Capital",
+     "inversores": "ángeles y family offices",
+     "fuente": "https://www.latamrepublic.com/avedian-raises-usd-2-2m-led-by-meet-capital-to-accelerate-its-global-healthtech-expansion/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Meet Capital"
+   ],
+   "traccion": "iProUP, 15/11/2025: equipo de 45 personas.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "iProUP presenta a los fundadores como graduados de la UNC y describe el origen en un sanatorio familiar.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.latamrepublic.com/avedian-raises-usd-2-2m-led-by-meet-capital-to-accelerate-its-global-healthtech-expansion/",
+    "https://www.iproup.com/economia-digital/61818-argentinos-usan-ia-y-big-data-para-revolucionar-la-salud"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Anyone AI",
+   "descripcion": "Formación de talento en machine learning y datos para empleadores.",
+   "anio_fundacion": 2022,
+   "fundadores": [
+    "Agustín Caverzasi",
+    "Rafael Szuminski"
+   ],
+   "sector": "Edtech / IA",
+   "rondas": [
+    {
+     "ronda": "Pre-seed",
+     "fecha": "2022-06",
+     "monto": "US$ 1,5 M",
+     "lideres": "Global Founders Capital",
+     "inversores": "Canvas Ventures, Latitud, Magma Partners, Lotux VC, H20",
+     "fuente": "https://latamlist.com/anyone-ai-secures-1-5-million-pre-seed-round/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Global Founders Capital",
+    "Canvas Ventures",
+    "Latitud",
+    "Magma Partners",
+    "Lotux VC",
+    "H20"
+   ],
+   "traccion": "FAMAF reproduce una nota donde Caverzasi habla de más de 250 personas capacitadas. Es una declaración de la empresa en esa nota.",
+   "estado": "activa",
+   "vinculo_cordoba": "fundadores",
+   "vinculo_detalle": "Caverzasi hizo la tesis de ingeniería en la UNC. YesPress describe desarrollo en Córdoba y sede comercial afuera. El tracker la contaba como empresa de Córdoba.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://latamlist.com/anyone-ai-secures-1-5-million-pre-seed-round/",
+    "https://yespress.io/agustin-caverzasi"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Nippy",
+   "descripcion": "Beneficios y servicios para trabajadores de plataformas.",
+   "anio_fundacion": 2019,
+   "fundadores": [
+    "Diego Amondaray",
+    "Florencia Moroni"
+   ],
+   "sector": "Workertech",
+   "rondas": [
+    {
+     "ronda": "Pre-seed",
+     "fecha": "2023-01",
+     "monto": "US$ 1 M",
+     "lideres": "sin un único líder en la nota",
+     "inversores": "BID, Agencia Córdoba Innovar, Enlace, Boost, Venture Do, Sandbox",
+     "fuente": "https://techla.pro/2023/01/30/nippy-levanta-su-ronda-pre-seed-para-ayudar-a-trabajadores-independientes/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "BID",
+    "Agencia Córdoba Innovar",
+    "Enlace",
+    "Boost",
+    "Venture Do",
+    "Sandbox"
+   ],
+   "traccion": "sin cifra de usuarios con fuente en este corte",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "El tracker la ubica en Río Cuarto. El Cronista, 9/5/2022, dice que Amondaray se mudó a Córdoba.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://techla.pro/2023/01/30/nippy-levanta-su-ronda-pre-seed-para-ayudar-a-trabajadores-independientes/",
+    "https://www.cronista.com/infotechnology/entreprenerds/es-abogado-creo-una-plataforma-de-beneficios-para-trabajadores-de-apps-y-busca-us-10-m-para-crecer/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Wise CX",
+   "descripcion": "Plataforma de atención al cliente omnicanal y agentes de IA.",
+   "anio_fundacion": 2012,
+   "fundadores": [
+    "David Cabrera",
+    "Pablo Cavallo"
+   ],
+   "sector": "SaaS",
+   "rondas": [
+    {
+     "ronda": "Reinversión de Wayra",
+     "fecha": "2025-02",
+     "monto": "monto no publicado",
+     "lideres": "Wayra",
+     "inversores": "Wayra",
+     "fuente": "https://www.telefonica.com/es/sala-comunicacion/prensa/wayra-refuerza-apuesta-wise-cx-impulsar-crecimiento-brasil-espana/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Wayra",
+    "EWA Capital",
+    "Acelerar España",
+    "500 Global"
+   ],
+   "traccion": "Telefónica, 13/2/2025: ingresos recurrentes anuales de US$ 16 M en 2024, y más de 1.500 clientes. Endeavor, 5/8/2026: más de 160 colaboradores.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Casa matriz en Las Varillas. Endeavor describe operación entre Córdoba capital y Las Varillas.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.telefonica.com/es/sala-comunicacion/prensa/wayra-refuerza-apuesta-wise-cx-impulsar-crecimiento-brasil-espana/",
+    "https://www.endeavor.org.ar/blog-article-novedades-wisecx-scaleup-endeavor-crecimiento-exito-telecomunicaciones/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Splight",
+   "descripcion": "Software para operar redes eléctricas y sumar capacidad de transmisión.",
+   "anio_fundacion": 2021,
+   "fundadores": [
+    "Thomas Vadora",
+    "Fernando Llaver",
+    "Carlos Caldart"
+   ],
+   "sector": "Energía",
+   "rondas": [
+    {
+     "ronda": "Primera ronda",
+     "fecha": "sin mes en Forbes",
+     "monto": "US$ 1,5 M",
+     "lideres": "Draper Cygnus",
+     "inversores": "Draper Cygnus",
+     "fuente": "https://www.forbesargentina.com/negocios/renuncio-su-trabajo-argentina-mudo-silicon-valley-levanto-us-265-millones-su-startup-energia-n91291",
+     "nivel": "declarado"
+    },
+    {
+     "ronda": "SAFE",
+     "fecha": "2025-08",
+     "monto": "US$ 12,4 M",
+     "lideres": "Blue Bear Capital",
+     "inversores": "ZOMA Capital",
+     "fuente": "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Draper Cygnus",
+    "Blue Bear Capital",
+    "ZOMA Capital"
+   ],
+   "traccion": "Forbes Argentina, mayo 2026: acumulado US$ 26,5 M, más de 80 empleados, clientes Amazon, Enel y Acciona.",
+   "estado": "activa",
+   "vinculo_cordoba": "fundadores",
+   "vinculo_detalle": "Sede en San Francisco. Vadora es cordobés y egresado de la UNC. Llaver es de Rivadavia, Mendoza.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html",
+    "https://famaf.unc.edu.ar/la-facultad/institucional/secretar%C3%ADas/prosecretar%C3%ADa-de-comunicaci%C3%B3n-y-divulgaci%C3%B3n-cient%C3%ADfica/thomas-vadora-ofreciendo-soluciones-a-empresas-de-energ%C3%ADas-renovables-utilizando-inteligencia-artificial/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Satellites on Fire",
+   "descripcion": "Detección de incendios con satélites, cámaras e inteligencia artificial.",
+   "anio_fundacion": 2020,
+   "fundadores": [
+    "Franco Rodríguez Viau",
+    "Joaquín Chamo",
+    "Ulises López Pacholczak"
+   ],
+   "sector": "Climatech",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2026-04",
+     "monto": "US$ 2,7 M",
+     "lideres": "Dalus Capital",
+     "inversores": "Draper Associates, Vitamin C, Draper Cygnus",
+     "fuente": "https://www.lanacion.com.ar/economia/campo/tiene-22-anos-y-es-ceo-creo-un-sistema-que-detecta-incendios-forestales-antes-que-la-nasa-y-levanto-nid07042026/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Dalus Capital",
+    "Draper Associates",
+    "Vitamin C",
+    "Draper Cygnus"
+   ],
+   "traccion": "LA NACION, 7/4/2026: antes de esta ronda habían levantado US$ 900.000.",
+   "estado": "activa",
+   "vinculo_cordoba": "fundadores",
+   "vinculo_detalle": "El origen del proyecto son los incendios de las sierras de Córdoba. Los fundadores estudiaron en la Escuela Técnica ORT de Buenos Aires. La sede publicada no es Córdoba.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/campo/tiene-22-anos-y-es-ceo-creo-un-sistema-que-detecta-incendios-forestales-antes-que-la-nasa-y-levanto-nid07042026/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Sytex",
+   "descripcion": "Software de gestión de obras e infraestructura de campo.",
+   "anio_fundacion": null,
+   "fundadores": [
+    "Juan Álvarez",
+    "Juanjo Ferrero",
+    "Federico García Dura",
+    "Mariano Lisiotti"
+   ],
+   "sector": "SaaS",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2022",
+     "monto": "US$ 0,5 M",
+     "lideres": "Y Combinator",
+     "inversores": "Y Combinator",
+     "fuente": "https://seedtable.com/companies/sytex",
+     "nivel": "declarado"
+    }
+   ],
+   "inversores": [
+    "Y Combinator"
+   ],
+   "traccion": "sin cifra de clientes con fuente primaria en este corte",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "El tracker y el Monitor la ubican en Córdoba. El monto sale de un agregador, no de un comunicado.",
+   "nivel_evidencia": "declarado",
+   "fuentes": [
+    "https://www.ycombinator.com/companies/sytex",
+    "https://seedtable.com/companies/sytex"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Filadd",
+   "descripcion": "Clases de apoyo y preparación de exámenes.",
+   "anio_fundacion": null,
+   "fundadores": [
+    "Guillermo Bruchmann",
+    "Agustín Trombotto",
+    "Nicolás Ferrer",
+    "Joaquín Olmedo"
+   ],
+   "sector": "Edtech",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2021",
+     "monto": "US$ 0,325 M acumulado",
+     "lideres": "sin líder único en la ficha",
+     "inversores": "Alaya Capital, Incutex, Y Combinator, Endeavor Argentina",
+     "fuente": "https://seedtable.com/companies/filadd",
+     "nivel": "declarado"
+    }
+   ],
+   "inversores": [
+    "Alaya Capital",
+    "Incutex",
+    "Y Combinator",
+    "Endeavor Argentina"
+   ],
+   "traccion": "sin cifra con fuente primaria en este corte",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Incutex la presenta como startup cordobesa seleccionada por Y Combinator.",
+   "nivel_evidencia": "declarado",
+   "fuentes": [
+    "https://www.incutex.com.ar/blog/la-startup-cordobesa-filadd-fue-seleccionada-por-y-combinator"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "ONE",
+   "descripcion": "Checkout global con liquidación en USDT.",
+   "anio_fundacion": 2022,
+   "fundadores": [
+    "Atilio Cerban",
+    "Alejandro Pasccon"
+   ],
+   "sector": "Fintech",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2025-09",
+     "monto": "US$ 1,2 M",
+     "lideres": "Alaya Capital",
+     "inversores": "Draper Cygnus, Sancor Seguros Ventures, BYMA",
+     "fuente": "https://www.iproup.com/finanzas/60430-one-paypal-argentina-cobro-rapido-global-economico-startup-usdt",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Alaya Capital",
+    "Draper Cygnus",
+    "Sancor Seguros Ventures",
+    "BYMA"
+   ],
+   "traccion": "iProUP, 28/9/2025: clientes en Argentina, Brasil, Colombia, España, Inglaterra, Perú y Uruguay, sin nombrarlos. Meta declarada: US$ 30 M de volumen en 2027.",
+   "estado": "activa",
+   "vinculo_cordoba": "fundadores",
+   "vinculo_detalle": "Cerban fue CEO de Mobbex, con sede en Córdoba según su perfil público. iProUP no fija la sede de ONE en una ciudad.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.iproup.com/finanzas/60430-one-paypal-argentina-cobro-rapido-global-economico-startup-usdt",
+    "https://www.forbesargentina.com/negocios/esta-fintech-argentina-anuncia-una-ronda-us-12-millones-acelera-su-plan-simplificar-pagos-internacionales-n79541"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Ualabee",
+   "descripcion": "Datos de transporte público y movilidad urbana.",
+   "anio_fundacion": 2017,
+   "fundadores": [
+    "Joaquín Di Mario",
+    "Alexis Picón"
+   ],
+   "sector": "Movilidad",
+   "rondas": [
+    {
+     "ronda": "Pre-seed municipal",
+     "fecha": "2022-09",
+     "monto": "US$ 117.288",
+     "lideres": "Municipalidad de Córdoba y BID Lab",
+     "inversores": "Municipalidad de Córdoba, BID Lab",
+     "fuente": "https://inversorlatam.com/ualabee-recibira-una-inversion-de-usd-117-288/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Municipalidad de Córdoba",
+    "BID Lab"
+   ],
+   "traccion": "Forbes Argentina, 18/8/2021: 15 personas además de los socios, y facturación esperada de US$ 350.000 en 2021. Es una proyección de esa nota.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Forbes y la UTN FRC ubican el origen en Córdoba. Ya figuraba en coinvertidas; no tenía ficha de ronda.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.forbesargentina.com/negocios/de-cordoba-latam-crearon-waze-transporte-publico-crecen-region-n7455",
+    "https://inversorlatam.com/ualabee-recibira-una-inversion-de-usd-117-288/"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Quantex",
+   "descripcion": "Liquidez y renta fija en el mercado OTC.",
+   "anio_fundacion": null,
+   "fundadores": [
+    "Marco Dibo"
+   ],
+   "sector": "Fintech",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2022-05",
+     "monto": "US$ 0,5 M",
+     "lideres": "BYMA",
+     "inversores": "BYMA",
+     "fuente": "https://www.cronista.com/finanzas-mercados/startup-cordobesa-recibio-una-inversion-de-us-500000-y-un-apoyo-clave-de-un-actor-del-mercado/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "BYMA"
+   ],
+   "traccion": "sin cifra operativa con fuente en este corte",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "El Cronista la llama startup cordobesa.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.cronista.com/finanzas-mercados/startup-cordobesa-recibio-una-inversion-de-us-500000-y-un-apoyo-clave-de-un-actor-del-mercado/",
+    "https://www.byma.com.ar/newsroom/byma-invirti-en-la-fintech-quantex"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Yerbo",
+   "descripcion": "Herramientas de bienestar y prevención de burnout para equipos de tecnología.",
+   "anio_fundacion": 2019,
+   "fundadores": [
+    "Marcos Spontón"
+   ],
+   "sector": "Healthtech",
+   "rondas": [
+    {
+     "ronda": "Pre-seed",
+     "fecha": "2021-11",
+     "monto": "US$ 455.000",
+     "lideres": "Newtopia Ventures",
+     "inversores": "Newtopia Ventures, ángeles",
+     "fuente": "https://forbes.co/2021/11/29/emprendedores/yerbo-propone-atender-la-salud-mental-de-los-equipos-de-tecnologia-arranca-con-inversion-de-us455-000",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Newtopia Ventures"
+   ],
+   "traccion": "iProUP, 3/9/2020: 155 mil testeos en Burnoutindex. Es una cifra de ese año.",
+   "estado": "cerrada",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "iProUP la presenta como app cordobesa. El cierre de operaciones se anunció en 2024.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.iproup.com/innovacion/16476-ee-uu-furor-por-una-app-que-busca-prevenir-el-burnout",
+    "https://forbes.co/2021/11/29/emprendedores/yerbo-propone-atender-la-salud-mental-de-los-equipos-de-tecnologia-arranca-con-inversion-de-us455-000"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Siembro",
+   "descripcion": "Financiamiento agro en el punto de venta.",
+   "anio_fundacion": 2017,
+   "fundadores": [
+    "Nicolás Simonassi"
+   ],
+   "sector": "Agfintech",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2021-06",
+     "monto": "US$ 0,3 M",
+     "lideres": "Kirchner Impact Foundation y Cacao Capital",
+     "inversores": "Seedstars",
+     "fuente": "https://kirchnerimpact.com/kirchner-impact-foundation-announces-investment-in-innovative-lending-platform/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Kirchner Impact Foundation",
+    "Cacao Capital",
+    "Seedstars"
+   ],
+   "traccion": "Agencia Córdoba Innovar, 10/7/2023: más de US$ 30 M en créditos y más de 100 puntos de venta. Es una declaración recogida por la Agencia.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "El Cronista, 11/11/2018: Siembro nació en Río Cuarto.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.cronista.com/finanzas-mercados/una-fintech-ofrece-al-agro-financiar-materias-primas-con-pagare-bursatil/",
+    "https://kirchnerimpact.com/kirchner-impact-foundation-announces-investment-in-innovative-lending-platform/"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Tiendoo",
+   "descripcion": "Supermercado digital.",
+   "anio_fundacion": null,
+   "fundadores": [
+    "Nicolás Arévalo",
+    "Sebastián Gaviglio",
+    "Gustavo Freytes"
+   ],
+   "sector": "Comercio",
+   "rondas": [
+    {
+     "ronda": "Seed",
+     "fecha": "2021-07",
+     "monto": "US$ 180.000 informados después, sin desglose",
+     "lideres": "Incutex",
+     "inversores": "Incutex, ángeles",
+     "fuente": "https://www.incutex.com.ar/blog/tiendoo-la-nueva-startup-invertida-por-incutex-que-apuesta-al-consumo-masivo",
+     "nivel": "declarado"
+    }
+   ],
+   "inversores": [
+    "Incutex"
+   ],
+   "traccion": "sin cifra con fuente en este corte",
+   "estado": "sin dato",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Figura en coinvertidas de la Agencia. El estado actual no tiene un cierre público confirmado en prensa abierta.",
+   "nivel_evidencia": "declarado",
+   "fuentes": [
+    "https://www.incutex.com.ar/blog/tiendoo-la-nueva-startup-invertida-por-incutex-que-apuesta-al-consumo-masivo"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Wombo Academy",
+   "descripcion": "Formación en e-sports.",
+   "anio_fundacion": null,
+   "fundadores": [
+    "Leandro Chiaria",
+    "Gianni Oliva",
+    "Fermín Bessolo"
+   ],
+   "sector": "Edtech",
+   "rondas": [
+    {
+     "ronda": "Cheque de aceleradora",
+     "fecha": "2021-10",
+     "monto": "US$ 60.000",
+     "lideres": "500 Global",
+     "inversores": "500 Global",
+     "fuente": "https://www.forbesargentina.com/negocios/cuales-son-tres-empresas-argentinas-invertira-500-global-n9374",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "500 Global"
+   ],
+   "traccion": "sin cifra con fuente en este corte",
+   "estado": "sin dato",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "El relevamiento de Demo Days la ubica en Córdoba. Forbes confirma el cheque de 500 Global a una empresa argentina de ese nombre.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.forbesargentina.com/negocios/cuales-son-tres-empresas-argentinas-invertira-500-global-n9374"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Qubik",
+   "descripcion": "Logística 4PL y plataforma de operadores.",
+   "anio_fundacion": null,
+   "fundadores": [
+    "Matías Jalil"
+   ],
+   "sector": "Logística",
+   "rondas": [
+    {
+     "ronda": "Fondo Córdoba Ciudad Inteligente",
+     "fecha": "2024-10",
+     "monto": "monto no publicado",
+     "lideres": "Fondo CCI",
+     "inversores": "Fondo CCI, BID Lab",
+     "fuente": "https://fondocci.cordoba.gob.ar/la-municipalidad-de-cordoba-junto-a-bid-lab-anuncia-6-nuevas-startups-invertidas-por-el-fondo-cci/",
+     "nivel": "verificado"
+    }
+   ],
+   "inversores": [
+    "Fondo Córdoba Ciudad Inteligente",
+    "BID Lab"
+   ],
+   "traccion": "Forbes Argentina, 17/2/2022, habla de facturación mensual. Esa cifra no se reutiliza acá porque el corte de esta ficha no la volvió a cotejar línea por línea.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Forbes la llama startup cordobesa. Ya estaba en coinvertidas.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.forbesargentina.com/negocios/como-qubik-startup-cordobesa-factura-10000000-mes-prepara-su-expansion-regional-n12847",
+    "https://fondocci.cordoba.gob.ar/la-municipalidad-de-cordoba-junto-a-bid-lab-anuncia-6-nuevas-startups-invertidas-por-el-fondo-cci/"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Embryoxite",
+   "descripcion": "Test no invasivo con IA para tratamientos de fertilización.",
+   "anio_fundacion": null,
+   "fundadores": [],
+   "sector": "Biotech",
+   "rondas": [
+    {
+     "ronda": "Pre-seed",
+     "fecha": "2022-07",
+     "monto": "US$ 200.000",
+     "lideres": "GridX",
+     "inversores": "GridX",
+     "fuente": "https://www.puntal.com.ar/embryoxite/embryoxite-revoluciona-los-tratamientos-fertilidad-asistida-el-uso-la-inteligencia-artificial-n210195",
+     "nivel": "declarado"
+    }
+   ],
+   "inversores": [
+    "GridX"
+   ],
+   "traccion": "sin cifra clínica con fuente en este corte",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Puntal cubre el caso desde el sur de Córdoba. Ya estaba en coinvertidas.",
+   "nivel_evidencia": "declarado",
+   "fuentes": [
+    "https://www.puntal.com.ar/embryoxite/embryoxite-revoluciona-los-tratamientos-fertilidad-asistida-el-uso-la-inteligencia-artificial-n210195"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Tracestory",
+   "descripcion": "Trazabilidad del origen de alimentos.",
+   "anio_fundacion": null,
+   "fundadores": [],
+   "sector": "Agtech",
+   "rondas": [
+    {
+     "ronda": "Pre-seed",
+     "fecha": "sin fecha inequívoca en la nota",
+     "monto": "US$ 300.000",
+     "lideres": "Xperiment",
+     "inversores": "Xperiment",
+     "fuente": "https://www.perfil.com/noticias/cordoba/tracestory-logra-ser-invertido-por-el-fondo-de-agtech-mas-importante-del-pais-us-300-mil-en-ronda-pre-semilla.phtml",
+     "nivel": "declarado"
+    }
+   ],
+   "inversores": [
+    "Xperiment"
+   ],
+   "traccion": "sin cifra con fuente en este corte",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Perfil Córdoba cubre el caso. Ya estaba en coinvertidas. La fecha de la nota pide una segunda lectura.",
+   "nivel_evidencia": "declarado",
+   "fuentes": [
+    "https://www.perfil.com/noticias/cordoba/tracestory-logra-ser-invertido-por-el-fondo-de-agtech-mas-importante-del-pais-us-300-mil-en-ronda-pre-semilla.phtml"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Aivo",
+   "descripcion": "Chatbots y atención automatizada.",
+   "anio_fundacion": null,
+   "fundadores": [],
+   "sector": "SaaS",
+   "rondas": [],
+   "inversores": [],
+   "traccion": "Adquirida por Engageware en 2023. El monto no fue divulgado.",
+   "estado": "adquirida",
+   "vinculo_cordoba": "fundadores",
+   "vinculo_detalle": "Mundo Empresas, 28/8/2023: el emprendedor es de Leones, Córdoba.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://mundoempresas.com.ar/la-empresa-de-un-emprendedor-de-leones-fue-adquirida-por-una-de-estados-unidos/"
+   ],
+   "en_atlas_antes": false
+  },
+  {
+   "empresa": "Exomindset",
+   "descripcion": "Desarrollo de software, datos e inteligencia artificial.",
+   "anio_fundacion": 2019,
+   "fundadores": [
+    "Eduardo Coll",
+    "Leonardo Milocco"
+   ],
+   "sector": "Software",
+   "rondas": [],
+   "inversores": [],
+   "traccion": "La Voz, 19/12/2026: más de 40 clientes y 95 colaboradores.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Sede en La Calera, Córdoba.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.lavoz.com.ar/negocios/primera-tecnologica-calera-quiere-llevar-robots-fabricas-desarrolla-propio-vehiculo-autonomo_0_rTafZEnWKA.html"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Wilab",
+   "descripcion": "Ingeniería de datos para redes de telecomunicaciones y agentes sobre datos de la empresa.",
+   "anio_fundacion": 2018,
+   "fundadores": [
+    "Tomás Achával",
+    "Javier Roberts",
+    "Emeric Ureel"
+   ],
+   "sector": "Telecom",
+   "rondas": [],
+   "inversores": [],
+   "traccion": "LA NACION, 10/2/2022: clientes en Estados Unidos, Uruguay, Paraguay y Filipinas, y arranque en Noruega.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "LA NACION la presenta como startup cordobesa.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/comercio-exterior/una-startup-cordobesa-busca-simplificar-la-industria-nid10022022/"
+   ],
+   "en_atlas_antes": true
+  },
+  {
+   "empresa": "Kenility",
+   "descripcion": "Desarrollo de software para otras empresas.",
+   "anio_fundacion": 2019,
+   "fundadores": [
+    "Pablo Abbate",
+    "Vanesa Teruel"
+   ],
+   "sector": "Software",
+   "rondas": [],
+   "inversores": [],
+   "traccion": "Punto a Punto, 12/11/2021: de 13 colaboradores en 2019 a 28 en 2020, con proyección de 100. La proyección no se toma como dato cerrado.",
+   "estado": "activa",
+   "vinculo_cordoba": "sede",
+   "vinculo_detalle": "Punto a Punto: fundada en Córdoba en 2019.",
+   "nivel_evidencia": "verificado",
+   "fuentes": [
+    "https://puntoapunto.com.ar/https-puntoapunto-com-ar-kenility-proyecta-llegar-a-100-empleados-y-poner-un-pie-en-eeuu"
+   ],
+   "en_atlas_antes": true
+  }
+ ]
+}

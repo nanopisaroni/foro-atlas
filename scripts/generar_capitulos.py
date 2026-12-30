@@ -31,6 +31,10 @@ ARQUETIPO = {
 MAPA = {
     "tiger global": "fondo_global",
     "carao ventures": "vc_regional",
+    "jam fund": "fondo_global",
+    "flexport": "corporativo",
+    "fundersclub": "fondo_global",
+    "vast vc": "vc_regional",
     "fen ventures": "vc_regional",
     "kalei ventures": "vc_regional",
     "kalei": "vc_regional",
@@ -92,6 +96,10 @@ MAPA = {
     "meli fund": "corporativo",
     "inversores angeles s d": "angeles",
     "addventure": "angeles",
+    "blue bear capital": "fondo_global",
+    "zoma capital": "familiar",
+    "sancor seguros ventures": "corporativo",
+    "byma": "corporativo",
 }
 
 

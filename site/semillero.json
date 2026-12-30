@@ -148,7 +148,7 @@
    "destino": "Sytex",
    "personas": "Juan Álvarez; Juanjo Ferrero; Federico García Dura; Mariano Lisiotti",
    "detalle": "Sin dato público.",
-   "fuente": "—",
+   "fuente": "sin fuente en esta fila",
    "confianza": "sin dato",
    "tipo": "fundador",
    "sigue_activa": "sin dato en esta tabla"
@@ -158,7 +158,7 @@
    "destino": "Filadd",
    "personas": "Guillermo Bruchmann T.; Agustín Trombotto; Nicolás Ferrer; Joaquín Olmedo",
    "detalle": "Sin dato público.",
-   "fuente": "—",
+   "fuente": "sin fuente en esta fila",
    "confianza": "sin dato",
    "tipo": "fundador",
    "sigue_activa": "sin dato en esta tabla"
@@ -421,5 +421,451 @@
  "cita": {
   "wef": "World Economic Forum, sobre el aporte de una empresa con VC al ecosistema que deja.",
   "rappi": "Esteban Gutiérrez, sobre la red de exempleados de Rappi. Se usa como analogía de método, no como dato de Córdoba."
+ },
+ "universidades": {
+  "piso": true,
+  "n_universo": 67,
+  "n_con_universidad": 19,
+  "n_sin_documentar": 48,
+  "n_vinculos": 25,
+  "conteos": [
+   {
+    "universidad": "Universidad Nacional de Córdoba",
+    "n": 8,
+    "fundadores": [
+     "Agustín Caverzasi",
+     "Eduardo Coll",
+     "Facundo Tabares",
+     "Guillermo Tabares",
+     "Jairo Trad",
+     "Leonardo Milocco",
+     "Pablo Tabares",
+     "Thomas Vadora"
+    ],
+    "grupo": "cordoba"
+   },
+   {
+    "universidad": "Universidad Católica de Córdoba",
+    "n": 3,
+    "fundadores": [
+     "Ezequiel Bucai",
+     "Marcos Spontón",
+     "Tomás Achával"
+    ],
+    "grupo": "cordoba"
+   },
+   {
+    "universidad": "UTN Facultad Regional Córdoba",
+    "n": 2,
+    "fundadores": [
+     "Joaquín Di Mario",
+     "Pablo Abbate"
+    ],
+    "grupo": "cordoba"
+   },
+   {
+    "universidad": "Babson College",
+    "n": 1,
+    "fundadores": [
+     "Guillermo Tabares"
+    ],
+    "grupo": "fuera"
+   },
+   {
+    "universidad": "Colegio Universitario IES",
+    "n": 1,
+    "fundadores": [
+     "Atilio Cerban"
+    ],
+    "grupo": "cordoba"
+   },
+   {
+    "universidad": "Instituto Balseiro",
+    "n": 1,
+    "fundadores": [
+     "Carlos Caldart"
+    ],
+    "grupo": "fuera"
+   },
+   {
+    "universidad": "UTN Facultad Regional Villa María",
+    "n": 1,
+    "fundadores": [
+     "David Cabrera"
+    ],
+    "grupo": "cordoba"
+   },
+   {
+    "universidad": "UTN, perfil público indica Regional Avellaneda",
+    "n": 1,
+    "fundadores": [
+     "Pablo Cavallo"
+    ],
+    "grupo": "fuera"
+   },
+   {
+    "universidad": "UTN, regional no indicada",
+    "n": 1,
+    "fundadores": [
+     "Franco Scapin"
+    ],
+    "grupo": "sin_regional"
+   },
+   {
+    "universidad": "UTN, regional no indicada en La Voz",
+    "n": 1,
+    "fundadores": [
+     "Eduardo Coll"
+    ],
+    "grupo": "sin_regional"
+   },
+   {
+    "universidad": "Universidad Nacional de Quilmes",
+    "n": 1,
+    "fundadores": [
+     "Carlos Caldart"
+    ],
+    "grupo": "fuera"
+   },
+   {
+    "universidad": "Universidad Siglo 21",
+    "n": 1,
+    "fundadores": [
+     "Pablo Abbate"
+    ],
+    "grupo": "cordoba"
+   },
+   {
+    "universidad": "Universidad de Buenos Aires",
+    "n": 1,
+    "fundadores": [
+     "Diego Amondaray"
+    ],
+    "grupo": "fuera"
+   },
+   {
+    "universidad": "Universidad de Mendoza",
+    "n": 1,
+    "fundadores": [
+     "Carlos Caldart"
+    ],
+    "grupo": "fuera"
+   },
+   {
+    "universidad": "University of Toronto",
+    "n": 1,
+    "fundadores": [
+     "Thomas Vadora"
+    ],
+    "grupo": "fuera"
+   }
+  ],
+  "vinculos": [
+   {
+    "fundador": "Jairo Trad",
+    "empresa": "Kilimo",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Ingeniero en Computación",
+    "fuente": "https://kilimo.com/nosotros/",
+    "fecha_fuente": "sin fecha en la página",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Guillermo Tabares",
+    "empresa": "Avedian",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Médico cirujano",
+    "fuente": "https://www.iproup.com/economia-digital/61818-argentinos-usan-ia-y-big-data-para-revolucionar-la-salud",
+    "fecha_fuente": "2025-11-15",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Pablo Tabares",
+    "empresa": "Avedian",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Abogado; la nota dice que los tres hermanos se graduaron en la UNC",
+    "fuente": "https://www.iproup.com/economia-digital/61818-argentinos-usan-ia-y-big-data-para-revolucionar-la-salud",
+    "fecha_fuente": "2025-11-15",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Facundo Tabares",
+    "empresa": "Avedian",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Contador; la nota dice que los tres hermanos se graduaron en la UNC",
+    "fuente": "https://www.iproup.com/economia-digital/61818-argentinos-usan-ia-y-big-data-para-revolucionar-la-salud",
+    "fecha_fuente": "2025-11-15",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Agustín Caverzasi",
+    "empresa": "Anyone AI",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Tesis de ingeniería en computación",
+    "fuente": "https://yespress.io/agustin-caverzasi",
+    "fecha_fuente": "2026-12-16",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Thomas Vadora",
+    "empresa": "Splight",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Licenciatura y maestría en Ciencias de la Computación, FAMAF",
+    "fuente": "https://famaf.unc.edu.ar/la-facultad/institucional/secretar%C3%ADas/prosecretar%C3%ADa-de-comunicaci%C3%B3n-y-divulgaci%C3%B3n-cient%C3%ADfica/thomas-vadora-ofreciendo-soluciones-a-empresas-de-energ%C3%ADas-renovables-utilizando-inteligencia-artificial/",
+    "fecha_fuente": "2023-09-11",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Eduardo Coll",
+    "empresa": "Exomindset",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "MBA",
+    "fuente": "https://www.lavoz.com.ar/negocios/primera-tecnologica-calera-quiere-llevar-robots-fabricas-desarrolla-propio-vehiculo-autonomo_0_rTafZEnWKA.html",
+    "fecha_fuente": "2026-12-19",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Leonardo Milocco",
+    "empresa": "Exomindset",
+    "universidad": "Universidad Nacional de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Licenciado en Administración de Empresas",
+    "fuente": "https://www.lavoz.com.ar/negocios/primera-tecnologica-calera-quiere-llevar-robots-fabricas-desarrolla-propio-vehiculo-autonomo_0_rTafZEnWKA.html",
+    "fecha_fuente": "2026-12-19",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Ezequiel Bucai",
+    "empresa": "Wibond",
+    "universidad": "Universidad Católica de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Licenciado en Administración y contador público",
+    "fuente": "https://www.crunchbase.com/person/ezequiel-bucai",
+    "fecha_fuente": "perfil público consultado en diciembre de 2026",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Tomás Achával",
+    "empresa": "Wilab",
+    "universidad": "Universidad Católica de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Ingeniero electrónico. LA NACION confirma el título y no nombra la universidad; The Org nombra la UCC.",
+    "fuente": "https://theorg.com/org/wilab/org-chart/tomas-achaval",
+    "fecha_fuente": "perfil público",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Marcos Spontón",
+    "empresa": "Yerbo",
+    "universidad": "Universidad Católica de Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Crunchbase dice que asistió a la UCC. CorLab lo presenta como licenciado en Ciencia Política y no nombra la universidad.",
+    "fuente": "https://www.crunchbase.com/person/marcos-sponton",
+    "fecha_fuente": "perfil público",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Joaquín Di Mario",
+    "empresa": "Ualabee",
+    "universidad": "UTN Facultad Regional Córdoba",
+    "grupo": "cordoba",
+    "detalle": "Ingeniería en Sistemas. CorLab dice UTN de Córdoba; el Departamento de Sistemas de la FRC reproduce la nota.",
+    "fuente": "https://corlab.cordoba.gob.ar/actividad/nuevo-capitulo-de-experiencias-emprendedoras-okrs-y-movilidad-inteligente/",
+    "fecha_fuente": "2020-09-05",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Pablo Abbate",
+    "empresa": "Kenility",
+    "universidad": "UTN Facultad Regional Córdoba",
+    "grupo": "cordoba",
+    "detalle": "El propio fundador llama alma mater a la UTN Facultad Regional Córdoba en una publicación pública.",
+    "fuente": "https://www.linkedin.com/posts/psabbate_thrilled-to-be-back-at-my-alma-mater-utn-activity-7240432725520732160-eIWZ",
+    "fecha_fuente": "2024-09-13",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Pablo Abbate",
+    "empresa": "Kenility",
+    "universidad": "Universidad Siglo 21",
+    "grupo": "cordoba",
+    "detalle": "MBA",
+    "fuente": "https://www.linkedin.com/in/psabbate",
+    "fecha_fuente": "perfil público",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "David Cabrera",
+    "empresa": "Wise CX",
+    "universidad": "UTN Facultad Regional Villa María",
+    "grupo": "cordoba",
+    "detalle": "Ingeniería en Sistemas",
+    "fuente": "https://www.lavoz.com.ar/negocios/varillas-mundo-historia-cordobeses-conquistaron-espana-ia-ahora-buscan-us-20-millones_0_7gYfAhXWcJ.html",
+    "fecha_fuente": "2026-07-04",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Eduardo Coll",
+    "empresa": "Exomindset",
+    "universidad": "UTN, regional no indicada en La Voz",
+    "grupo": "sin_regional",
+    "detalle": "Ingeniero en Sistemas. La Voz nombra la UTN y no la regional. No se atribuye a la FRC.",
+    "fuente": "https://www.lavoz.com.ar/negocios/primera-tecnologica-calera-quiere-llevar-robots-fabricas-desarrolla-propio-vehiculo-autonomo_0_rTafZEnWKA.html",
+    "fecha_fuente": "2026-12-19",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Franco Scapin",
+    "empresa": "Rocbird",
+    "universidad": "UTN, regional no indicada",
+    "grupo": "sin_regional",
+    "detalle": "Ingeniero en Sistemas. El perfil público nombra la UTN y no la regional.",
+    "fuente": "https://www.zoominfo.com/p/Franco-Scapin/8556841712",
+    "fecha_fuente": "perfil público",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Atilio Cerban",
+    "empresa": "ONE",
+    "universidad": "Colegio Universitario IES",
+    "grupo": "cordoba",
+    "detalle": "Diseño gráfico, estudios no terminados. El sitio de IES usa también el nombre IES Siglo 21. No se cuenta como título de la Universidad Siglo 21.",
+    "fuente": "https://www.linkedin.com/in/atiliocerban",
+    "fecha_fuente": "perfil público",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Thomas Vadora",
+    "empresa": "Splight",
+    "universidad": "University of Toronto",
+    "grupo": "fuera",
+    "detalle": "Especialización en inteligencia artificial",
+    "fuente": "https://www.lanacion.com.ar/tecnologia/energia-artificial-es-argentino-tiene-24-anos-y-creo-una-empresa-que-recauda-millones-nid12092023/",
+    "fecha_fuente": "2023-09-12",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Carlos Caldart",
+    "empresa": "Splight",
+    "universidad": "Instituto Balseiro",
+    "grupo": "fuera",
+    "detalle": "Magíster en Física. El Balseiro está en Bariloche.",
+    "fuente": "https://www.iproup.com/startups/49227-argentinos-desarrollan-inteligencia-artificial-para-mejorar-red-electrica",
+    "fecha_fuente": "2024-08-10",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Carlos Caldart",
+    "empresa": "Splight",
+    "universidad": "Universidad Nacional de Quilmes",
+    "grupo": "fuera",
+    "detalle": "Doctorado en Ciencia y Tecnología",
+    "fuente": "https://www.iproup.com/startups/49227-argentinos-desarrollan-inteligencia-artificial-para-mejorar-red-electrica",
+    "fecha_fuente": "2024-08-10",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Carlos Caldart",
+    "empresa": "Splight",
+    "universidad": "Universidad de Mendoza",
+    "grupo": "fuera",
+    "detalle": "Ingeniería biomédica",
+    "fuente": "http://depts.washington.edu/delaiglesialab/wordpress/carlos-caldart/",
+    "fecha_fuente": "página del laboratorio",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Diego Amondaray",
+    "empresa": "Nippy",
+    "universidad": "Universidad de Buenos Aires",
+    "grupo": "fuera",
+    "detalle": "Abogado",
+    "fuente": "https://www.cronista.com/infotechnology/entreprenerds/es-abogado-creo-una-plataforma-de-beneficios-para-trabajadores-de-apps-y-busca-us-10-m-para-crecer/",
+    "fecha_fuente": "2022-05-09",
+    "nivel": "verificado"
+   },
+   {
+    "fundador": "Pablo Cavallo",
+    "empresa": "Wise CX",
+    "universidad": "UTN, perfil público indica Regional Avellaneda",
+    "grupo": "fuera",
+    "detalle": "Ingeniería en Sistemas. No se atribuye a una regional de Córdoba.",
+    "fuente": "https://www.linkedin.com/in/pablocavallo",
+    "fecha_fuente": "perfil público",
+    "nivel": "declarado"
+   },
+   {
+    "fundador": "Guillermo Tabares",
+    "empresa": "Avedian",
+    "universidad": "Babson College",
+    "grupo": "fuera",
+    "detalle": "Estudios de negocios",
+    "fuente": "https://avedian.tech/team/guillermo-tabaras/",
+    "fecha_fuente": "2023-03-25",
+    "nivel": "declarado"
+   }
+  ],
+  "sin_documentar": [
+   "Agustín Novillo Saravia",
+   "Agustín Trombotto",
+   "Alejandro Bezdjian",
+   "Alejandro Pasccon",
+   "Alexis Picón",
+   "Bruno Magnano Marinelli",
+   "Cecilia Mariani",
+   "Emeric Ureel",
+   "Emiliano Segura",
+   "Federico García Dura",
+   "Fermín Bessolo",
+   "Fernando Llaver",
+   "Florencia Moroni",
+   "Franco Rodríguez Viau",
+   "Gastón Di Giuseppe",
+   "Gianni Oliva",
+   "Guillermo",
+   "Guillermo Bruchmann",
+   "Guillermo Bruchmann T.",
+   "Gustavo Freytes",
+   "Ignacio Berardi",
+   "Javier Roberts",
+   "Jesús De Gruttola",
+   "Joaquín Chamo",
+   "Joaquín Olmedo",
+   "Juan Altamirano",
+   "Juan Martín Altamirano",
+   "Juan Álvarez",
+   "Juanjo Ferrero",
+   "Leandro Chiaria",
+   "Marcelo Gutiérrez",
+   "Marco Dibo",
+   "Mariano Lisiotti",
+   "Matías Jalil",
+   "Mauricio Kremer",
+   "Nicolás Arévalo",
+   "Nicolás Ferrer",
+   "Nicolás Simonassi",
+   "Pablo",
+   "Rafael Szuminski",
+   "Santiago Porta",
+   "Sebastián García",
+   "Sebastián Gaviglio",
+   "Teo Zavalia Gahan",
+   "Tomás Marconi",
+   "Ulises López Pacholczak",
+   "Vanesa Teruel",
+   "Waldemar Krumrick"
+  ],
+  "sin_casos": [
+   "Universidad Blas Pascal",
+   "IUA / UNDEF"
+  ],
+  "nota": "Cada vínculo tiene una fuente pública propia. Un archivo interno se usó solo como pista y no se publica. Y Combinator, Digital House, Founder Institute y otros cursos no entran como universidad. UTN sin regional no se atribuye a la FRC. Es un piso."
  }
 }

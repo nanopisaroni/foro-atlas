@@ -161,8 +161,9 @@
    "con_inversor_previo": 6,
    "monto_total": 46.72500000000001,
    "monto_con_previo": 19.7,
-   "inversores_unicos": 33,
-   "inversores_en_listas": 10
+   "inversores_unicos": 36,
+   "inversores_en_listas": 10,
+   "nota_inversores": "Tras cotejar Bloomberg Línea, la Serie A de clicOH suma JAM Fund, Flexport, FundersClub y Vast VC, y sale Carao Ventures. El denominador pasa de 33 a 36. Los 11 con asistencia estrictamente anterior no cambian: ninguno de los cuatro nuevos figura en las listas."
   },
   "timing": {
    "pre": 5,

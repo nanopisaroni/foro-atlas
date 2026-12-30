@@ -29,6 +29,7 @@ Leé también `README.md` y `BRIEF-para-revisar.md` antes de cambiar una cifra.
 13. `plata.html` Quién pone la plata
 14. `semillero.html` Semillero
 15. `puerta.html` Puerta de entrada
+16. `fichas.html` Fichas
 
 Para ver el sitio: `cd site && python3 -m http.server 8000`.
 

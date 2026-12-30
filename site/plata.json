@@ -48,11 +48,11 @@
   {
    "id": "vc_regional",
    "nombre": "VCs locales y regionales",
-   "n_inversores": 29,
-   "n_rondas": 16,
+   "n_inversores": 28,
+   "n_rondas": 17,
    "inversores": [
     {
-     "nombre": "Carao Ventures",
+     "nombre": "Vast VC",
      "rondas": [
       "clicOH 2022"
      ]
@@ -116,7 +116,9 @@
     {
      "nombre": "Draper Cygnus",
      "rondas": [
-      "Satellites on Fire 2026"
+      "Satellites on Fire 2026",
+      "Splight 2021",
+      "One Infinite 2025"
      ]
     },
     {
@@ -182,7 +184,8 @@
     {
      "nombre": "Alaya Capital",
      "rondas": [
-      "Filadd 2021"
+      "Filadd 2021",
+      "One Infinite 2025"
      ]
     },
     {
@@ -219,12 +222,6 @@
      ]
     },
     {
-     "nombre": "Explorer Latam VC",
-     "rondas": [
-      "One Infinite"
-     ]
-    },
-    {
      "nombre": "EWA Capital",
      "rondas": [
       "WiseCX"
@@ -240,13 +237,14 @@
     "Nippy 2023",
     "Kilimo 2024",
     "Filadd 2021",
+    "Splight 2021",
     "Fligoo 2013",
     "Winclap",
     "Mobbex 2019",
     "PillAr",
     "Autotall",
     "Corvus",
-    "One Infinite",
+    "One Infinite 2025",
     "WiseCX"
    ],
    "extra": {}
@@ -254,11 +252,23 @@
   {
    "id": "fondo_global",
    "nombre": "Fondos globales",
-   "n_inversores": 7,
-   "n_rondas": 7,
+   "n_inversores": 10,
+   "n_rondas": 8,
    "inversores": [
     {
      "nombre": "Tiger Global",
+     "rondas": [
+      "clicOH 2022"
+     ]
+    },
+    {
+     "nombre": "JAM Fund",
+     "rondas": [
+      "clicOH 2022"
+     ]
+    },
+    {
+     "nombre": "FundersClub",
      "rondas": [
       "clicOH 2022"
      ]
@@ -295,6 +305,12 @@
      ]
     },
     {
+     "nombre": "Blue Bear Capital",
+     "rondas": [
+      "Splight 2021"
+     ]
+    },
+    {
      "nombre": "500 Global",
      "rondas": [
       "WiseCX"
@@ -308,6 +324,7 @@
     "Kilimo 2024",
     "Sytex 2022",
     "Filadd 2021",
+    "Splight 2021",
     "WiseCX"
    ],
    "extra": {}
@@ -315,27 +332,40 @@
   {
    "id": "familiar",
    "nombre": "Grupos familiares y empresarios",
-   "n_inversores": 1,
-   "n_rondas": 1,
+   "n_inversores": 2,
+   "n_rondas": 2,
    "inversores": [
     {
      "nombre": "family offices",
      "rondas": [
       "Avedian 2025"
      ]
+    },
+    {
+     "nombre": "ZOMA Capital",
+     "rondas": [
+      "Splight 2021"
+     ]
     }
    ],
    "rondas": [
-    "Avedian 2025"
+    "Avedian 2025",
+    "Splight 2021"
    ],
    "extra": {}
   },
   {
    "id": "corporativo",
    "nombre": "Corporativos y bancos",
-   "n_inversores": 3,
-   "n_rondas": 4,
+   "n_inversores": 6,
+   "n_rondas": 6,
    "inversores": [
+    {
+     "nombre": "Flexport",
+     "rondas": [
+      "clicOH 2022"
+     ]
+    },
     {
      "nombre": "Kamay",
      "rondas": [
@@ -350,6 +380,18 @@
      ]
     },
     {
+     "nombre": "Sancor Seguros Ventures",
+     "rondas": [
+      "One Infinite 2025"
+     ]
+    },
+    {
+     "nombre": "BYMA",
+     "rondas": [
+      "One Infinite 2025"
+     ]
+    },
+    {
      "nombre": "MELI Fund",
      "rondas": [
       "ForMe"
@@ -357,8 +399,10 @@
     }
    ],
    "rondas": [
+    "clicOH 2022",
     "Kilimo 2024",
     "Winclap",
+    "One Infinite 2025",
     "ForMe",
     "WiseCX"
    ],
@@ -432,9 +476,12 @@
    "monto_usd_m": 25.0,
    "inversores": [
     "Tiger Global",
-    "Carao Ventures"
+    "JAM Fund",
+    "Flexport",
+    "FundersClub",
+    "Vast VC"
    ],
-   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-",
+   "fuente": "https://www.bloomberglinea.com/2022/05/23/startup-cordobesa-clicoh-cierra-ronda-por-us25-millones-y-apunta-a-colombia/",
    "confianza": "verificado",
    "origen": "datos/capital.json rondas"
   },
@@ -474,7 +521,7 @@
   {
    "empresa": "Avedian",
    "anio": 2025,
-   "etapa": "semilla",
+   "etapa": "ronda 2025",
    "monto_usd_m": 2.2,
    "inversores": [
     "Meet Capital",
@@ -564,6 +611,20 @@
   }
  ],
  "empresas_extra": [
+  {
+   "empresa": "Splight",
+   "anio": 2021,
+   "etapa": "con monto",
+   "monto_usd_m": 26.5,
+   "inversores": [
+    "Draper Cygnus",
+    "Blue Bear Capital",
+    "ZOMA Capital"
+   ],
+   "fuente": "datos/capital.json empresas",
+   "confianza": "declarado",
+   "origen": "datos/capital.json empresas"
+  },
   {
    "empresa": "Fligoo",
    "anio": 2013,
@@ -655,11 +716,14 @@
   },
   {
    "empresa": "One Infinite",
-   "anio": null,
-   "etapa": "sin monto público",
-   "monto_usd_m": null,
+   "anio": 2025,
+   "etapa": "con monto",
+   "monto_usd_m": 1.2,
    "inversores": [
-    "Explorer Latam VC"
+    "Alaya Capital",
+    "Draper Cygnus",
+    "Sancor Seguros Ventures",
+    "BYMA"
    ],
    "fuente": "datos/capital.json empresas",
    "confianza": "declarado",
