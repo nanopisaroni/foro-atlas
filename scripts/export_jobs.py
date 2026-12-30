@@ -1,6 +1,15 @@
-import json, csv, collections
+#!/usr/bin/env python3
+"""Deduplica avisos de LinkedIn y escribe datos/avisos-tech-cordoba.csv."""
+from __future__ import annotations
 
-J = json.load(open("/tmp/linkedin_cordoba2.json")) + json.load(open("/tmp/linkedin_cordoba.json"))
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+J = json.loads((ROOT / "datos" / "linkedin_cordoba2.json").read_text(encoding="utf-8")) + json.loads(
+    (ROOT / "datos" / "linkedin_cordoba.json").read_text(encoding="utf-8")
+)
 seen = {}
 for j in J:
     seen[(j["company"], j["title"])] = j
@@ -12,17 +21,25 @@ fin = {"Naranja X","Banco Supervielle","IOL Inversiones","Grupo Sancor Seguros",
 industria = {"Grupo Arcor","Molinos Fénix Alimentos","Porta Hnos. S.A.","BIC","Sika","Veolia | Water Tech","Cervecería y Maltería Quilmes","Grupo Cepas","Laboratorio Elea","Grido","Adecoagro","CALYCON S.A.","GS BIO Implantes Quirúrgicos S.A","SanCor Salud Grupo de Medicina Privada","Sanatorio Allende S.A.","SIPSSA Medicina Personalizada"}
 edu = {"Universidad Siglo 21","Universia Argentina","Universidad Blas Pascal","CITES","Universidad Católica De Córdoba","UNC"}
 
+
 def cat(co):
-    if co in edu: return "Universidades"
-    if co in fin: return "Fintech, banca y seguros"
-    if co in factory: return "Software factory y agencias"
-    if co in techmult: return "Multinacionales tech y producto"
-    if co in industria: return "Industria, agro y consumo"
+    if co in edu:
+        return "Universidades"
+    if co in fin:
+        return "Fintech, banca y seguros"
+    if co in factory:
+        return "Software factory y agencias"
+    if co in techmult:
+        return "Multinacionales tech y producto"
+    if co in industria:
+        return "Industria, agro y consumo"
     return "Logística, comercio y servicios"
 
-with open("/home/nanobot/avisos-tech-cordoba.csv", "w", newline="", encoding="utf-8") as fh:
+
+out = ROOT / "datos" / "avisos-tech-cordoba.csv"
+with out.open("w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh)
     w.writerow(["empresa", "categoria", "puesto", "fecha", "ubicacion", "url"])
     for r in sorted(rows, key=lambda x: (cat(x["company"]), x["company"], x["title"])):
         w.writerow([r["company"], cat(r["company"]), r["title"], r["date"], r["loc"], r["url"]])
-print("ok", len(rows))
+print("ok", len(rows), out)

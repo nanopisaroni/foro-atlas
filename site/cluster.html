@@ -60,7 +60,7 @@
 <section class="wrap">
   <div class="plate" style="margin-top:0">
     <div class="ph"><span class="pn">El tamaño</span><span class="pn">Últimos datos públicos disponibles</span></div>
-    <h2>Un sector de servicios que exporta y que ya no solo contrata desarrolladores</h2>
+    <h2>Un sector de servicios que exporta y contrata más perfiles que desarrollo</h2>
   </div>
   <div class="stats">
     <div class="st"><div class="n">16.500</div><div class="l">puestos y 600 empresas en el polo de alta tecnología (Semana TIC 2021).</div></div>
@@ -74,10 +74,22 @@
 <section class="wrap">
   <div class="plate">
     <div class="ph"><span class="pn">Quién publica avisos</span><span class="pn">261 búsquedas de 131 empresas con ubicación Córdoba o remoto Argentina, consultadas el 15 de diciembre de 2026</span></div>
-    <h2>Manda la software factory: un tercio de los avisos</h2>
+    <h2>Software factory y agencias: 89 de 261 avisos</h2>
   </div>
   <div class="hb" id="cats"></div>
-  <p class="note">10 de los 261 avisos tienen ubicación «Argentina» y 52 son anteriores a noviembre de 2026. Categoría asignada por empresa. Software factory y agencias incluye desarrollo a medida, consultoras de TI y staff augmentation. Multinacionales tech y producto incluye Mercado Libre, Claro, Marvell, Cloudbeds y similares. Logística, comercio y servicios agrupa empresas grandes que contratan en Córdoba sin ser del rubro.</p>
+  <p class="note">10 de los 261 avisos tienen ubicación «Argentina» y 52 son anteriores a noviembre de 2026. Categoría asignada por empresa. Software factory y agencias incluye desarrollo a medida, consultoras de TI y staff augmentation. Multinacionales tech y producto incluye Mercado Libre, Claro, Marvell, Cloudbeds y similares. Logística, comercio y servicios agrupa empresas grandes que contratan en Córdoba sin ser del rubro. El JSON anterior tenía 81 y 79 en las dos primeras categorías; el CSV da 89 y 81.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Cada aviso</span><span class="pn">Fecha de publicación en LinkedIn Jobs</span></div>
+    <h2>Los 261 avisos, con fecha</h2>
+  </div>
+  <table id="avisos">
+    <thead><tr><th>Fecha</th><th>Empresa</th><th>Puesto</th><th>Categoría</th><th>Ubicación</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note">La fecha sale de datos/avisos-tech-cordoba.csv. El rango observado va del 22 de enero de 2026 al 15 de diciembre de 2026. n=261.</p>
 </section>
 
 <section class="wrap">
@@ -119,10 +131,10 @@
     <h2>Dos capas: la fábrica y el producto</h2>
   </div>
   <div class="read">
-    <p>La economía del conocimiento cordobesa se sostiene en servicios. Las software factories exportan y emplean a miles: 89 de 261 avisos vienen de ahí, y tres de las cinco empresas con más búsquedas son consultoras. Son la parte grande del sector y la que paga la mayor parte de los salarios.</p>
-    <p>El producto es una capa fina. En el atlas hay 16 startups con Serie A y rastro local, de las cuales solo tres nacieron en Córdoba. Las startups no explican el empleo del sector; lo explican las consultoras y las multinacionales que instalan centros de delivery.</p>
-    <p>Las multinacionales llegaron para quedarse. Accenture pasó de 300 a 720 empleados en tres años y busca 1.000; Globant abrió oficina y anunció 700 contrataciones en 2022; Santex sumó 125 con nuevas oficinas; EPAM compró Vates en marzo de 2024. Córdoba funciona como base de operaciones para clientes de afuera.</p>
-    <p>La tensión es el costo de operar acá. Mercado Libre cerró su oficina por las tasas municipales. Si la presión impositiva sigue, el modelo se vuelve más remoto y más difícil de contar: los empleados quedan, pero la oficina desaparece.</p>
+    <p>En los 261 avisos, 89 corresponden a software factory y agencias. Tres de las empresas con más búsquedas en el top son consultoras. El Monitor 2026 declara 3.400 empleos en 205 startups relevadas. Esos dos recortes miden cosas distintas: avisos abiertos y empleo declarado.</p>
+    <p>En el atlas hay 16 startups con Serie A y rastro local, de las cuales tres nacieron en Córdoba. El empleo del sector, en las fuentes de este capítulo, aparece sobre todo en consultoras y en centros de delivery. Esa lectura describe la composición de avisos y de sedes listadas. No mide la nómina completa.</p>
+    <p>Accenture declara 720 empleados en Córdoba en junio de 2026 y una búsqueda de 1.000. Globant anunció 700 contrataciones en 2022. Santex informó 125 posiciones nuevas. EPAM adquirió Vates en marzo de 2024. Son hechos de prensa y de avisos, cada uno con su fecha.</p>
+    <p>Mercado Libre cerró su oficina en Capitalinas en julio de 2025 y pasó a modo remoto para su centro de desarrollo. En diciembre de 2026 tenía cuatro búsquedas activas. El cierre de oficina y la continuidad de búsquedas se listan juntos. El dato no alcanza para proyectar el régimen de las demás empresas.</p>
   </div>
 </section>
 
@@ -137,6 +149,8 @@ fetch("cluster.json").then(r=>r.json()).then(D=>{
   mk("cats",D.cats,false);
   mk("top",D.top,true);
   document.querySelector("#offices tbody").innerHTML=D.offices.map(o=>`<tr><td><strong>${o[0]}</strong></td><td>${o[1]}</td><td>${o[2]}</td><td class="n">${o[3]}</td></tr>`).join("");
+  const avisos=(D.avisos||[]).slice().sort((a,b)=> (b.fecha||"").localeCompare(a.fecha||"") || a.empresa.localeCompare(b.empresa));
+  document.querySelector("#avisos tbody").innerHTML=avisos.map(a=>`<tr><td class="n">${a.fecha||"s/d"}</td><td>${a.empresa}</td><td>${a.puesto}</td><td>${a.categoria}</td><td>${a.ubicacion}</td></tr>`).join("");
 });
 </script>
 <script src="/nav.js"></script>

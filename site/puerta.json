@@ -1,0 +1,212 @@
+{
+ "comunidad": {
+  "nombre": "Docta Builders",
+  "url": "https://doctabuilders.tech/",
+  "perfiles": 86,
+  "corte": "21/12/2026",
+  "fuente": "uploads/docta-builders.md, directorio público https://doctabuilders.tech/builders"
+ },
+ "en_foro_n": 7,
+ "en_foro": [
+  {
+   "nombre": "Mariano Miles",
+   "docta": 76,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2025",
+     "empresa": "Clúster de Industrias Creativas y Culturales",
+     "cargo": ""
+    },
+    {
+     "anio": "2025",
+     "empresa": "Aceleradora de Ventas 360",
+     "cargo": ""
+    },
+    {
+     "anio": "2026",
+     "empresa": "Suplai Sales - IA para Distribuidoras Inteligentes",
+     "cargo": "CEO"
+    },
+    {
+     "anio": "2026",
+     "empresa": "Suplai Sales",
+     "cargo": "CEO"
+    }
+   ],
+   "nota": "",
+   "evidencia": "declarado"
+  },
+  {
+   "nombre": "Ignacio García",
+   "docta": 3,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2025",
+     "empresa": "Bautista Garcés agency",
+     "cargo": ""
+    },
+    {
+     "anio": "2025",
+     "empresa": "Retrip",
+     "cargo": ""
+    },
+    {
+     "anio": "2026",
+     "empresa": "Empirical LLC",
+     "cargo": "AI Engineer"
+    }
+   ],
+   "nota": "Hay más de un Ignacio García en las listas. El cruce con Retrip 2025 se apoya también en La Voz (15/7/2025). En 2026 figura Ignacio Garcia con Empirical LLC, AI Engineer.",
+   "evidencia": "declarado"
+  },
+  {
+   "nombre": "Leandro Teitelman",
+   "docta": 78,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2026",
+     "empresa": "Grovex",
+     "cargo": "Founder - CTO"
+    }
+   ],
+   "nota": "",
+   "evidencia": "declarado"
+  },
+  {
+   "nombre": "Enrique Dutra",
+   "docta": 63,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2026",
+     "empresa": "Punto Net Soluciones",
+     "cargo": "Socio Gerente"
+    }
+   ],
+   "nota": "",
+   "evidencia": "declarado"
+  },
+  {
+   "nombre": "Valentino Galfré",
+   "docta": 4,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2026",
+     "empresa": "Freelance",
+     "cargo": "Desarrollador"
+    }
+   ],
+   "nota": "",
+   "evidencia": "declarado"
+  },
+  {
+   "nombre": "Franco Colares",
+   "docta": 62,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2023",
+     "empresa": "ArgyLabs",
+     "cargo": ""
+    },
+    {
+     "anio": "2025",
+     "empresa": "Hospital Córdoba",
+     "cargo": ""
+    }
+   ],
+   "nota": "En 2023 figura con ArgyLabs. En 2025 hay un Franco Emmanuel Colares con Hospital Córdoba; no se afirma que sea la misma persona.",
+   "evidencia": "declarado"
+  },
+  {
+   "nombre": "Santiago Villarruel",
+   "docta": 32,
+   "en_foro": true,
+   "apariciones": [
+    {
+     "anio": "2023",
+     "empresa": "Xcapit",
+     "cargo": ""
+    }
+   ],
+   "nota": "",
+   "evidencia": "declarado"
+  }
+ ],
+ "proyectos": [
+  {
+   "proyecto": "Restonline",
+   "persona": "Juan Pablo González",
+   "docta": 75,
+   "que": "SaaS de gestión para restaurantes. Métricas publicadas por la empresa.",
+   "ronda": "sin ronda pública hallada",
+   "fuente": "https://www.restonline.com.ar",
+   "evidencia": "declarado"
+  },
+  {
+   "proyecto": "IURA",
+   "persona": "Dario Volkmann",
+   "docta": 53,
+   "que": "Legaltech SaaS. Convenio publicado con el Colegio de Abogados de San Isidro.",
+   "ronda": "sin ronda pública hallada",
+   "fuente": "https://iura.ar",
+   "evidencia": "declarado"
+  },
+  {
+   "proyecto": "Suplai Sales / Provendia",
+   "persona": "Mariano Miles",
+   "docta": 76,
+   "que": "IA para ventas de distribuidoras. En Lanzadera figura como CMO; en el Foro 2026, CEO.",
+   "ronda": "sin ronda pública hallada",
+   "fuente": "https://lanzadera.es/startups/suplai-sales-ia-para-distribuidores-inteligentes/",
+   "evidencia": "declarado"
+  },
+  {
+   "proyecto": "Ualabee",
+   "persona": "Luis Lenta",
+   "docta": 84,
+   "que": "Movilidad. CTO en la comunidad. Acumulado público ~US$ 1,2 M.",
+   "ronda": "seed US$ 500 mil en 2025, según el relevamiento de capital",
+   "fuente": "datos/capital.json; ecosistema-no-invertidas.md",
+   "evidencia": "verificado en notas previas"
+  },
+  {
+   "proyecto": "Habita",
+   "persona": "Renzo Battaglino",
+   "docta": 85,
+   "que": "Software para inmobiliarias. El portfolio del autor habla de unos 400 usuarios.",
+   "ronda": "sin ronda pública hallada",
+   "fuente": "https://habita.ar",
+   "evidencia": "declarado"
+  },
+  {
+   "proyecto": "Retrip",
+   "persona": "Ignacio García",
+   "docta": 3,
+   "que": "IA para agencias de viajes. La Voz nombra el equipo.",
+   "ronda": "sin ronda pública hallada",
+   "fuente": "https://www.lavoz.com.ar/ciudadanos/retrip-la-startup-cordobesa-que-busca-transformar-el-trabajo-de-las-agencias-de-viajes/",
+   "evidencia": "verificado"
+  },
+  {
+   "proyecto": "Córdoba MCP",
+   "persona": "Franco Colares",
+   "docta": 62,
+   "que": "Servidor MCP con datos abiertos. Repo público MIT.",
+   "ronda": "sin ronda pública hallada",
+   "fuente": "https://github.com/francocolares/cordoba-mcp",
+   "evidencia": "verificado"
+  }
+ ],
+ "rondas_publicas_en_comunidad": 1,
+ "nota": "Solo nombres y datos públicos. El cruce usa las listas por edición sin correos. 7 de 86 perfiles aparecen en alguna lista del foro, con las salvedades de homónimos. Una sola startup de la comunidad tiene ronda pública en este corte: Ualabee, y ya estaba mapeada.",
+ "fuentes": [
+  "datos/foro-ediciones/*.csv",
+  "uploads/docta-builders.md",
+  "https://doctabuilders.tech/"
+ ]
+}

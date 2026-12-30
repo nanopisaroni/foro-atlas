@@ -1,14 +1,22 @@
-import csv, json, re, unicodedata, collections
+#!/usr/bin/env python3
+"""Clasifica el universo y escribe site/empresas.json."""
+from __future__ import annotations
 
-B = "/home/nanobot/projects/cordoba-inversiones/"
-U = json.load(open("/tmp/universe_groups.json"))
+import collections
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+U = json.loads((ROOT / "datos" / "universe_groups.json").read_text(encoding="utf-8"))
 mon = {}
-for x in json.load(open("/tmp/directorio26.json")):
+for x in json.loads((ROOT / "datos" / "directorio26.json").read_text(encoding="utf-8")):
     k = unicodedata.normalize("NFKD", x["nombre"]).encode("ascii", "ignore").decode().lower()
     mon[re.sub(r"[^a-z0-9 ]+", " ", k).strip()] = x
 coins = {unicodedata.normalize("NFKD", c["nombre"]).encode("ascii", "ignore").decode().lower()
-         for c in json.load(open("/home/nanobot/coins/coinvertidas.json"))}
-actores = json.load(open(B + "data/actores.json"))["actores"]
+         for c in json.loads((ROOT / "datos" / "coinvertidas.json").read_text(encoding="utf-8"))}
+actores = json.loads((ROOT / "datos" / "actores.json").read_text(encoding="utf-8"))["actores"]
 act = {}
 for a in actores:
     for nm in (a.get("nombre"), a.get("corto")):
@@ -50,14 +58,14 @@ for k, v in U.items():
     name = v["disp"].lower()
     n = " " + re.sub(r"[^a-z0-9 ]+", " ", name).strip() + " "
     doms = v["domains"]
-    tipo = None; rule = None
+    tipo = None
+    rule = None
     if any(d.endswith(".edu.ar") for d in doms):
         tipo, rule = "Institución educativa", "dominio"
     elif any(d.endswith(".gob.ar") or d.endswith(".gov.ar") for d in doms):
         tipo, rule = "Sector público", "dominio"
     elif k in act:
-        a = k
-        tipo, rule = ACT_MAP.get(act[a], "Corporación"), "actor"
+        tipo, rule = ACT_MAP.get(act[k], "Corporación"), "actor"
     elif k in mon or k in coins:
         tipo, rule = "Startup", "cruce"
     elif wb(n, CAM):
@@ -100,8 +108,15 @@ data = {
                 "sectores": collections.Counter((r["sector"] or "s/d").split(",")[0].strip() for r in rows if r["monitor"]).most_common(10)},
     "empresas": rows,
 }
-json.dump(data, open("/home/nanobot/foro-atlas/empresas.json", "w"), ensure_ascii=False)
-json.dump(data, open("/home/nanobot/foro-atlas/empresas.json", "w"), ensure_ascii=False)
+out = ROOT / "site" / "empresas.json"
+# keep cohortes if present
+if out.exists():
+    prev = json.loads(out.read_text(encoding="utf-8"))
+    if "cohortes" in prev:
+        data["cohortes"] = prev["cohortes"]
+    if "addventure_merge" in prev:
+        data["addventure_merge"] = prev["addventure_merge"]
+out.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 print(len(rows), tc.most_common(8), rules.most_common())
 print("monitor", data["monitor"]["n"], data["monitor"]["con_empleados"], data["monitor"]["con_capital"])
-print("rec", data["recurrencia"], "first", data["primeras"])
+print("wrote", out)

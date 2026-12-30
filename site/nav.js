@@ -8,16 +8,26 @@
     ["provincia.html", "Provincia", "Política, industrias y comercio"],
     ["empleo.html", "Empleo", "El stock privado registrado"],
     ["flujos.html", "Flujos", "Altas y bajas mes a mes"],
-    ["empresas.html", "Empresas", "Las 2.103 de las listas"],
+    ["empresas.html", "Empresas", "Las 2.098 de las listas"],
     ["encordoba.html", "En Córdoba", "Startups con ronda y rastro local"],
     ["seriea.html", "Serie A", "Con equipo o búsquedas en Córdoba"],
     ["cluster.html", "Cluster tech", "Oficinas y empleadores del sector"],
-    ["fundadores.html", "Fundadores", "De qué empresas salen"]
+    ["fundadores.html", "Fundadores", "De qué empresas salen"],
+    ["plata.html", "Quién pone la plata", "Arquetipos de inversor en rondas cordobesas"],
+    ["semillero.html", "Semillero", "Empresas que formaron fundadores y ángeles"],
+    ["puerta.html", "Puerta de entrada", "Docta Builders y las listas del foro"]
   ];
   var path = location.pathname.split("/").pop() || "index.html";
   if (path === "") path = "index.html";
   var idx = chapters.findIndex(function (c) { return c[0] === path; });
   if (idx < 0) idx = 0;
+
+  if (!document.querySelector("link[rel='icon']")) {
+    var icon = document.createElement("link");
+    icon.rel = "icon";
+    icon.href = "data:,";
+    document.head.appendChild(icon);
+  }
 
   var css = document.createElement("style");
   css.textContent = [

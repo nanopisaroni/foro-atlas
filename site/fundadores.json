@@ -650,7 +650,7 @@
   "foro_personas": 3510,
   "matches": 182,
   "pct": 5.2,
-  "founders": 85,
+  "founders": 34,
   "hojas": 27,
   "repiten": 50,
   "repiten_pct": 27.5,
@@ -684,7 +684,9 @@
     "2026",
     75
    ]
-  ]
+  ],
+  "founders_antes": 85,
+  "founders_nota": "El 85 venia del filtro que tomaba director como cto. El 63 corrigio ese filtro y todavia incluia filas sin cargo de fundador, CEO o CTO. El corte confirmado queda en 34."
  },
  "listado": [
   {
@@ -692,441 +694,639 @@
    "e": "Moltar",
    "r": "CEO & Founder",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Agustin Alvarez",
    "e": "Jemer",
    "r": "Managing Director & Co-founder",
    "y": "2023, 2024, 2025, 2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Agustin Caverzasi",
    "e": "Anyone AI",
    "r": "Founder & CEO",
    "y": "2026",
-   "a": "Deep Vision AI"
-  },
-  {
-   "n": "Agustin Schiavio",
-   "e": "Mycorium Biotech",
-   "r": "CEO",
-   "y": "2023, 2025",
-   "a": ""
+   "a": "Deep Vision AI",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Agustín Ramello de la Vega",
    "e": "Invera",
    "r": "Founder & CEO",
    "y": "2023",
-   "a": ""
-  },
-  {
-   "n": "Agustín Baca",
-   "e": "Ulifeon",
-   "r": "CCO/ Cofounder",
-   "y": "2024, 2025",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Alejandro Robles",
    "e": "Omaly AI",
    "r": "CEO & Co-Founder",
    "y": "2025",
-   "a": ""
-  },
-  {
-   "n": "Andrea Rodriguez Valdez",
-   "e": "Proptech Latam",
-   "r": "Founder",
-   "y": "2025",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "CAROLINA FOGLIATO",
    "e": "CTX0",
    "r": "Founder",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Carlos Cesar",
    "e": "UX CAPITAL",
    "r": "Founder & CEO",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Cefe Lascano",
    "e": "Sublimis",
    "r": "Co-Founder & CEO",
    "y": "2019",
-   "a": ""
-  },
-  {
-   "n": "Connie Ansaldi",
-   "e": "Cux IA",
-   "r": "Foundress - CEO",
-   "y": "2024",
-   "a": ""
-  },
-  {
-   "n": "Cristian Senyl",
-   "e": "Ascentio Technologies",
-   "r": "CEO",
-   "y": "2023",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Damian Rivadeneira",
    "e": "ReForest Latam",
    "r": "CEO & Founder",
    "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Dan Hirsch",
-   "e": "Skater Elephant",
-   "r": "Co-founder & CPO",
-   "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Dante Pusiol",
-   "e": "Spinlock",
-   "r": "CEO",
-   "y": "2024",
-   "a": ""
-  },
-  {
-   "n": "David Sferco",
-   "e": "Aimanager",
-   "r": "CEO & Chief Commercial Officer",
-   "y": "2025",
-   "a": ""
-  },
-  {
-   "n": "Diego Casali",
-   "e": "Dicsys",
-   "r": "Co Founder & President",
-   "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Diego Cohen",
    "e": "Propin",
    "r": "CEO & Co-Founder",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Diego Ponce",
    "e": "agrohub",
    "r": "CEO AgroHub",
    "y": "2023",
-   "a": ""
-  },
-  {
-   "n": "EZEQUIEL LISTOFFSKY",
-   "e": "somosrecurso.com",
-   "r": "Founder Stam",
-   "y": "2019",
-   "a": ""
-  },
-  {
-   "n": "Emanuel Bravi",
-   "e": "Avansys",
-   "r": "CEO & Co-Founder",
-   "y": "2025",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Enzo Moriconi",
    "e": "PILL.AR",
    "r": "Co-founder & CEO",
    "y": "2024",
-   "a": ""
-  },
-  {
-   "n": "Gaston Fonzo",
-   "e": "Digital Hub",
-   "r": "Founder & CEO",
-   "y": "2024",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Germán Serrano",
    "e": "Ab Astra",
    "r": "CEO & Co-Founder",
    "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Hernan Haro",
-   "e": "MrPink VC",
-   "r": "Founder",
-   "y": "2023",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Ignacio Arguello Ontiveros",
    "e": "Omnimed AI",
    "r": "CEO and Co-founder",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Iñaki Apezteguia",
    "e": "Crossing Capital",
    "r": "Co Founder / Chief Research Officer",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Jairo Trad",
    "e": "Kilimo",
    "r": "CEO & Co-Founder",
    "y": "2023, 2026",
-   "a": "Desarrollo de hardware"
+   "a": "Desarrollo de hardware",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Joaquin Di Mario",
    "e": "Ualabee",
    "r": "CEO & CO FOUNDER",
    "y": "2019, 2023",
-   "a": "Movilidad desde 2015"
+   "a": "Movilidad desde 2015",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Jose Luis Romanutti",
    "e": "AR Consultores",
    "r": "Managing Partner and CEO at AR Consultores",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Juan Assenza",
    "e": "NETBEL S.A.",
    "r": "CEO",
    "y": "2019",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Juan Avila",
    "e": "Creativos Digitales",
    "r": "Co-Founder, CEO",
    "y": "2025",
-   "a": ""
-  },
-  {
-   "n": "Juan Cabrera",
-   "e": "Xperiment Ventures",
-   "r": "Co-Founder",
-   "y": "2023",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Juan Cruz Forgioni",
    "e": "Motivia",
    "r": "Co-Founder & CEO",
    "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Juan Cruz Valdez Rojas",
-   "e": "iThink VC",
-   "r": "Founder & General Partner",
-   "y": "2023",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Juan Pablo Rybecky",
    "e": "Mosca App",
    "r": "Mosca App — CEO & Co-Founder",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Julia Mensa",
    "e": "NUNATAK BIOTECH",
    "r": "Co-founder & CEO",
    "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Julián Aguirre Littvik",
-   "e": "Masterbrand.ai",
-   "r": "CEO/Founder en MasterBrand.ai",
-   "y": "2025",
-   "a": ""
-  },
-  {
-   "n": "Lucas Lezcano Velez",
-   "e": "IMITAB ( CONICET- UNVM)",
-   "r": "CEO & Co-founder",
-   "y": "2025",
-   "a": ""
-  },
-  {
-   "n": "Lucas Pesse",
-   "e": "Terrand",
-   "r": "Co-founder & CEO",
-   "y": "2023",
-   "a": ""
-  },
-  {
-   "n": "Lucas Posada",
-   "e": "Takenos",
-   "r": "Co-founder & CEO",
-   "y": "2023",
-   "a": "Trabajo corporativo previo"
-  },
-  {
-   "n": "Luciano Joaquín Alfonso",
-   "e": "bravilo AI",
-   "r": "Founder",
-   "y": "2025",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Luciano Ranzoni",
    "e": "Aurelia",
    "r": "CEO",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Marcelo Moreno",
    "e": "PayFun",
    "r": "Founder y CEO",
    "y": "2026",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Marcos Heyd",
    "e": "PACKGO",
    "r": "CEO",
    "y": "2019",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Marcos Lozada Freytes",
    "e": "BircleAI",
    "r": "Co-Founder",
    "y": "2024",
-   "a": ""
-  },
-  {
-   "n": "Maria Martinez Plinio",
-   "e": "We chill out",
-   "r": "CEO & Founder",
-   "y": "2024",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Mariano Sáenz",
    "e": "Winclap",
    "r": "Co-founder & CEO",
    "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Marina Baima",
-   "e": "Ennoia.lat",
-   "r": "Co-Founder",
-   "y": "2025",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Maximiliano Tourmente",
    "e": "Gameet",
    "r": "CEO",
    "y": "2024, 2025, 2026",
-   "a": "Biólogo, investigador del CONICET"
-  },
-  {
-   "n": "Michael Basch",
-   "e": "Atento Capital",
-   "r": "Founder, Chief Executive Officer, General Partner",
-   "y": "2024",
-   "a": ""
+   "a": "Biólogo, investigador del CONICET",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Nico Ramos",
    "e": "Eureka Labs",
    "r": "Managing Partner and CEO",
    "y": "2026",
-   "a": "Aivo (gerente general) y Endeavor"
-  },
-  {
-   "n": "Nicolas Fiorillo",
-   "e": "Aston",
-   "r": "CEO",
-   "y": "2024",
-   "a": ""
-  },
-  {
-   "n": "Pablo Romero",
-   "e": "Calice",
-   "r": "CFO & COO Co-Founder",
-   "y": "2023, 2024",
-   "a": "10 años en pharma y tech"
-  },
-  {
-   "n": "Paolo Bianciotti",
-   "e": "DRIMCOM",
-   "r": "Founder & CEO",
-   "y": "2022",
-   "a": ""
+   "a": "Aivo (gerente general) y Endeavor",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Sebastián Zaera",
    "e": "BioBlends",
    "r": "CEO & Co-founder",
    "y": "2026",
-   "a": "Producteca y Delterra"
-  },
-  {
-   "n": "Simon Carpman",
-   "e": "EffiCast inc",
-   "r": "CEO & Founder",
-   "y": "2024",
-   "a": ""
+   "a": "Producteca y Delterra",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Tamara Halac",
    "e": "Co-innova",
    "r": "President and Co-founder",
    "y": "2018, 2019, 2022",
-   "a": "Coworking, desde 2015"
+   "a": "Coworking, desde 2015",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "Teófilo Beato",
    "e": "Andén Tech",
    "r": "Co-founder & Chief Public Affairs",
    "y": "2026",
-   "a": ""
-  },
-  {
-   "n": "Tomás Sarmiento",
-   "e": "narwhal hub",
-   "r": "Co-Founder",
-   "y": "2025",
-   "a": ""
-  },
-  {
-   "n": "Yas Garcia",
-   "e": "Jump",
-   "r": "CEO- Director Data e Inteligencia Artificial",
-   "y": "2023",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   },
   {
    "n": "javier surra",
    "e": "Duo0",
    "r": "Founder & CEO",
    "y": "2023",
-   "a": ""
+   "a": "",
+   "estado": "confirmado",
+   "nota": "Rol de fundador, CEO o CTO en la lista del foro o nombre de CEO en el Monitor 2026.",
+   "evidencia": "declarado"
   }
- ]
+ ],
+ "listado_dudosos": [
+  {
+   "n": "Agustin Schiavio",
+   "e": "Mycorium Biotech",
+   "r": "CEO",
+   "y": "2023, 2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Agustín Baca",
+   "e": "Ulifeon",
+   "r": "CCO/ Cofounder",
+   "y": "2024, 2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Andrea Rodriguez Valdez",
+   "e": "Proptech Latam",
+   "r": "Founder",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Connie Ansaldi",
+   "e": "Cux IA",
+   "r": "Foundress - CEO",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Cristian Senyl",
+   "e": "Ascentio Technologies",
+   "r": "CEO",
+   "y": "2023",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Dan Hirsch",
+   "e": "Skater Elephant",
+   "r": "Co-founder & CPO",
+   "y": "2026",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Hay cargo CTO - Founder en 2025, con otra empresa (Alusmar). La fila de la lista lo asocia a Skater Elephant."
+  },
+  {
+   "n": "Dante Pusiol",
+   "e": "Spinlock",
+   "r": "CEO",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "David Sferco",
+   "e": "Aimanager",
+   "r": "CEO & Chief Commercial Officer",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Diego Casali",
+   "e": "Dicsys",
+   "r": "Co Founder & President",
+   "y": "2026",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Emanuel Bravi",
+   "e": "Avansys",
+   "r": "CEO & Co-Founder",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Gaston Fonzo",
+   "e": "Digital Hub",
+   "r": "Founder & CEO",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Hernan Haro",
+   "e": "MrPink VC",
+   "r": "Founder",
+   "y": "2023",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Juan Cabrera",
+   "e": "Xperiment Ventures",
+   "r": "Co-Founder",
+   "y": "2023",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Juan Cruz Valdez Rojas",
+   "e": "iThink VC",
+   "r": "Founder & General Partner",
+   "y": "2023",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Julián Aguirre Littvik",
+   "e": "Masterbrand.ai",
+   "r": "CEO/Founder en MasterBrand.ai",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Lucas Lezcano Velez",
+   "e": "IMITAB ( CONICET- UNVM)",
+   "r": "CEO & Co-founder",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Lucas Pesse",
+   "e": "Terrand",
+   "r": "Co-founder & CEO",
+   "y": "2023",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Lucas Posada",
+   "e": "Takenos",
+   "r": "Co-founder & CEO",
+   "y": "2023",
+   "a": "Trabajo corporativo previo",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Luciano Joaquín Alfonso",
+   "e": "bravilo AI",
+   "r": "Founder",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Maria Martinez Plinio",
+   "e": "We chill out",
+   "r": "CEO & Founder",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Marina Baima",
+   "e": "Ennoia.lat",
+   "r": "Co-Founder",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Michael Basch",
+   "e": "Atento Capital",
+   "r": "Founder, Chief Executive Officer, General Partner",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Nicolas Fiorillo",
+   "e": "Aston",
+   "r": "CEO",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Pablo Romero",
+   "e": "Calice",
+   "r": "CFO & COO Co-Founder",
+   "y": "2023, 2024",
+   "a": "10 años en pharma y tech",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Paolo Bianciotti",
+   "e": "DRIMCOM",
+   "r": "Founder & CEO",
+   "y": "2022",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Simon Carpman",
+   "e": "EffiCast inc",
+   "r": "CEO & Founder",
+   "y": "2024",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Tomás Sarmiento",
+   "e": "narwhal hub",
+   "r": "Co-Founder",
+   "y": "2025",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  },
+  {
+   "n": "Yas Garcia",
+   "e": "Jump",
+   "r": "CEO- Director Data e Inteligencia Artificial",
+   "y": "2023",
+   "a": "",
+   "estado": "dudoso",
+   "nota": "Figura en las listas, con cargo vacío o distinto. El rol de fundador, CEO o CTO no se sostiene solo con esa fila.",
+   "evidencia": "sin evidencia publica en la lista"
+  }
+ ],
+ "listado_excluidos": [
+  {
+   "n": "EZEQUIEL LISTOFFSKY",
+   "e": "somosrecurso.com",
+   "r": "Founder Stam",
+   "y": "2019",
+   "a": "",
+   "estado": "excluido",
+   "nota": "En la lista 2019 el cargo declarado es Director. No entra como fundador, CEO o CTO."
+  }
+ ],
+ "stats_fundadores_foro": {
+  "antes": 63,
+  "confirmados": 34,
+  "dudosos": 28,
+  "excluidos": 1,
+  "regla": "Queda confirmado si el cargo de la lista dice fundador, CEO o CTO, o si el Monitor 2026 nombra a esa persona como CEO de la misma empresa. Director no cuenta. Los dudosos se listan aparte."
+ }
 }

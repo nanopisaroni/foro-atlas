@@ -98,6 +98,15 @@
 
 <section class="wrap">
   <div class="plate">
+    <div class="ph"><span class="pn">Escuelas</span><span class="pn">Empleadores que se repiten en la cohorte documentada</span></div>
+    <h2>Seis escuelas o empleadores con más de un caso</h2>
+  </div>
+  <div class="sch" id="sch"></div>
+  <p class="note">El conteo k es la cantidad de empresas de la tabla anterior asociadas a esa escuela. Trece antecedentes no alcanzan para un ranking.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
     <div class="ph"><span class="pn">Los fundadores</span><span class="pn">Monitor 2026 · 853 socios en 319 startups</span></div>
     <h2>Veintiuna trayectorias, una por una</h2>
   </div>
@@ -113,30 +122,42 @@
 
 <section class="wrap">
   <div class="plate">
-    <div class="ph"><span class="pn">Los fundadores</span><span class="pn">Rol declarado de fundador, CEO o CTO</span></div>
-    <h2>Sesenta y tres fundadores más de las listas del foro</h2>
+    <div class="ph"><span class="pn">Los fundadores</span><span class="pn">Rol de fundador, CEO o CTO con fuente en la lista o en el Monitor</span></div>
+    <h2>Treinta y cuatro roles confirmados de las listas del foro</h2>
   </div>
   <table id="l63">
-    <thead><tr><th>Fundador</th><th>Empresa</th><th>Rol</th><th>Ediciones</th><th>Antes</th></tr></thead>
+    <thead><tr><th>Fundador</th><th>Empresa</th><th>Rol</th><th>Ediciones</th><th>Antes</th><th>Evidencia</th></tr></thead>
     <tbody></tbody>
   </table>
-  <p class="note">Son las personas con rol de fundador, CEO o CTO que figuran en las listas del foro entre 2018 y 2026. La columna «Antes» solo se completa cuando hay fuente pública; en las otras 54 no se encontró trayectoria anterior. El conteo anterior de 85 incluía «director» porque la palabra contiene «cto»; con la regla corregida quedan 63.</p>
+  <p class="note">El conteo de 85 tomaba «director» como «cto». El de 63 corrigió ese filtro y todavía incluía filas con cargo vacío o con un rol que la lista no sostiene. Quedan 34 confirmados: cargo de fundador, CEO o CTO en la lista, o nombre de CEO en el Monitor 2026 para la misma empresa. La columna «Antes» solo se completa cuando hay fuente pública.</p>
 </section>
 
 <section class="wrap">
   <div class="plate">
-    <div class="ph"><span class="pn">Método</span><span class="pn">Cómo se identifica una mafia sin pasar por padrón</span></div>
-    <h2>Cinco pasos para nuclear las redes</h2>
+    <div class="ph"><span class="pn">Dudosos</span><span class="pn">Estaban en la lista de 63 y el rol no cierra</span></div>
+    <h2>Veintiocho filas quedan marcadas como dudosas</h2>
+  </div>
+  <table id="ldud">
+    <thead><tr><th>Persona</th><th>Empresa</th><th>Rol en la lista previa</th><th>Ediciones</th><th>Nota</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note">Ezequiel Listoffsky figuraba como Founder Stam; en la lista 2019 el cargo es Director y sale del conteo. Diego Casali figura como Presidente de Dicsys en 2026. Paolo Bianciotti figura como Director de Estrategia. Esas filas no entran al titular.</p>
+</section>
+
+<section class="wrap">
+  <div class="plate">
+    <div class="ph"><span class="pn">Método</span><span class="pn">Cómo se listan redes de origen sin padrón</span></div>
+    <h2>Cinco pasos para armar el mapa de trayectorias</h2>
   </div>
   <div class="read">
     <ol>
       <li><b>Campo en la encuesta.</b> El Monitor 2026 no pregunta dónde trabajó cada fundador. Con esa pregunta, 333 fichas darían el mapa completo sin depender de LinkedIn.</li>
       <li><b>LinkedIn por sesión.</b> La sección de experiencia es pública por perfil y prohibida a los rastreadores sin cuenta. Se releva a mano para veinte fundadores o con una sesión autorizada; no hay API libre.</li>
       <li><b>Prensa de fundación.</b> Las notas suelen decir «se conocieron trabajando en». Es la fuente más común para Córdoba.</li>
-      <li><b>Grafo y medidas.</b> Cada fundador es una arista entre su empresa anterior y la fundada. Se cuentan empresas que comparten al menos un empleador, el tamaño del componente y la densidad. Una mafia es un componente con tres o más aristas y un nodo con dos o más salidas.</li>
+      <li><b>Grafo y medidas.</b> Cada fundador es una arista entre su empresa anterior y la fundada. Se cuentan empresas que comparten al menos un empleador, el tamaño del componente y la densidad. Un componente con tres o más aristas y un nodo con dos o más salidas se lista como red, sin atribuir un efecto causal.</li>
       <li><b>Alumni oficial.</b> Santex, Claro y Globant tienen páginas de exempleados; ahí se puede ponderar por tamaño de la empresa de origen y no por reputación.</li>
     </ol>
-    <p>Con lo que hay hoy el componente más grande sigue siendo Motorola. En la cohorte reciente, ninguna escuela tiene más de dos salidas.</p>
+    <p>Con lo documentado hoy, Motorola / Intel es la escuela con más menciones en la cohorte previa. En la cohorte reciente de trece antecedentes, ninguna escuela tiene más de dos salidas. El mapa de origen está en el capítulo Semillero.</p>
   </div>
 </section>
 
@@ -152,7 +173,8 @@ fetch("fundadores.json").then(r=>r.json()).then(D=>{
   document.getElementById("pgrid").innerHTML = D.perfiles.map(p=>`<div class="pc"><h3>${p.n}</h3><div class="role">${p.e} · ${p.r}</div><div class="form">${p.f}</div><ul>${p.t.map(t=>`<li><span class="y">${t[0]}</span><span>${t[1]}</span></li>`).join("")}</ul><div class="why">${p.d}</div></div>`).join("");
 
 
-  document.querySelector("#l63 tbody").innerHTML = D.listado.map(x=>`<tr><td><b>${x.n}</b></td><td>${x.e}</td><td>${x.r}</td><td class="n">${x.y}</td><td>${x.a || "—"}</td></tr>`).join("");
+  document.querySelector("#l63 tbody").innerHTML = D.listado.map(x=>`<tr><td><b>${x.n}</b></td><td>${x.e}</td><td>${x.r}</td><td class="n">${x.y}</td><td>${x.a || "s/d"}</td><td>${x.evidencia || "declarado"}</td></tr>`).join("");
+  document.querySelector("#ldud tbody").innerHTML = (D.listado_dudosos||[]).map(x=>`<tr><td><b>${x.n}</b></td><td>${x.e}</td><td>${x.r}</td><td class="n">${x.y}</td><td>${x.nota || ""}</td></tr>`).join("");
   document.getElementById("sch").innerHTML = D.escuelas.map(x=>`<div class="sc"><div class="sn">${x.n}</div><div class="sk">${x.k}</div><div class="sd">${x.d}</div></div>`).join("");
 });
 </script>

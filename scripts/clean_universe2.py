@@ -1,7 +1,23 @@
-import csv, json, re, unicodedata, collections, difflib
+#!/usr/bin/env python3
+"""Arma universe_groups.json desde las listas del foro.
 
-B = "/home/nanobot/projects/cordoba-inversiones/"
-OUT = "/home/nanobot/foro-atlas/"
+Las listas publicadas ya no tienen columna de correo. Los dominios del
+universo previo se conservan si existe datos/universe_groups.json.
+"""
+from __future__ import annotations
+
+import csv
+import collections
+import difflib
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATOS = ROOT / "datos"
+EDICIONES = DATOS / "foro-ediciones"
+OUT = DATOS / "universe_groups.json"
 
 MARKERS = {"ninguna", "nadie", "estudiante", "no aplica", "no aplicable", "startup", "startups", "emprendedor",
            "emprendedora", "particular", "independiente", "profesional independiente", "autonomo", "freelance",
@@ -23,23 +39,30 @@ def strip_suffix(k):
     return k2
 
 
+prev_domains = {}
+if OUT.exists():
+    prev = json.loads(OUT.read_text(encoding="utf-8"))
+    prev_domains = {k: v.get("domains") or {} for k, v in prev.items()}
+
 raw = collections.defaultdict(lambda: {"years": set(), "n": 0, "disp": "", "domains": collections.Counter()})
 for y in ["2018", "2019", "2022", "2023", "2024", "2025", "2026"]:
-    for r in csv.DictReader(open(B + f"data/foro/ediciones/{y}.csv")):
-        k = norm(r.get("empresa"))
-        if not k:
-            continue
-        rec = raw[k]; rec["years"].add(int(y)); rec["n"] += 1
-        if not rec["disp"] or len(r["empresa"]) < len(rec["disp"]):
-            rec["disp"] = r["empresa"].strip().title()
-        em = (r.get("email") or "").lower().strip()
-        if "@" in em:
-            rec["domains"][em.split("@")[-1]] += 1
+    with (EDICIONES / f"{y}.csv").open(encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            k = norm(r.get("empresa"))
+            if not k:
+                continue
+            rec = raw[k]
+            rec["years"].add(int(y))
+            rec["n"] += 1
+            if not rec["disp"] or len(r["empresa"]) < len(rec["disp"]):
+                rec["disp"] = r["empresa"].strip().title()
+            em = (r.get("email") or "").lower().strip()
+            if "@" in em:
+                rec["domains"][em.split("@")[-1]] += 1
 
 dropped = {k for k in raw if k in MARKERS or len(k) < 3}
 keys = [k for k in raw if k not in dropped]
 
-# union-find: suffix + fuzzy >= 0.94
 allkeys = set(keys) | {strip_suffix(k) for k in keys}
 parent = {k: k for k in allkeys}
 
@@ -72,12 +95,19 @@ groups = collections.defaultdict(list)
 for k in keys:
     groups[find(k)].append(k)
 
-# merge records per group
 merc = {}
 for root, ks in groups.items():
-    yrs = set(); n = 0; dom = collections.Counter(); disp = ""
+    yrs = set()
+    n = 0
+    dom = collections.Counter()
+    disp = ""
     for k in ks:
-        yrs |= raw[k]["years"]; n += raw[k]["n"]; dom.update(raw[k]["domains"])
+        yrs |= raw[k]["years"]
+        n += raw[k]["n"]
+        if raw[k]["domains"]:
+            dom.update(raw[k]["domains"])
+        elif k in prev_domains:
+            dom.update(prev_domains[k])
         d = raw[k]["disp"]
         if not disp or len(d) < len(disp):
             disp = d
@@ -88,8 +118,6 @@ rec = collections.Counter(min(len(v["years"]), 4) for v in merc.values())
 print("recurrencia", {k: rec.get(k, 0) for k in [1, 2, 3, 4]})
 first = collections.Counter(min(v["years"]) for v in merc.values())
 print("primera", dict(sorted(first.items())))
-edu = sum(1 for v in merc.values() if any(d.endswith(".edu.ar") or d == "edu.ar" for d in v["domains"]))
-gob = sum(1 for v in merc.values() if any(d.endswith(".gob.ar") or d.endswith(".gov.ar") for d in v["domains"]))
-print("edu domains", edu, "gob", gob)
 json.dump({k: {"disp": v["disp"], "years": sorted(v["years"]), "n": v["n"], "domains": dict(v["domains"])} for k, v in merc.items()},
-          open("/tmp/universe_groups.json", "w"), ensure_ascii=False)
+          OUT.open("w", encoding="utf-8"), ensure_ascii=False)
+print("wrote", OUT)

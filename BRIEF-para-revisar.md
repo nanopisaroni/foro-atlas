@@ -8,19 +8,19 @@ Concentrarse en lo que puede estar mal:
 
 1. Cifras que no cierren entre capítulos o contra la fuente citada.
 2. En `fundadores.html` y `cluster.html`: toda afirmación que pase la evidencia. Las trayectorias salen de prensa, no de LinkedIn, que bloquea perfiles.
-3. La lista de 63 fundadores con rol de fundador, CEO o CTO: el filtro anterior contaba «director» como «cto». Si queda alguno que no corresponde, marcarlo.
+3. La lista de fundadores con rol de fundador, CEO o CTO: el filtro viejo contaba «director» como «cto» y dejó 85. El corte de 63 todavía incluía filas sin cargo sostenible. El titular actual es 34 confirmados, con 28 dudosos listados aparte.
 4. La proyección de empleo (1.295 por promedio, 757 por rangos) y sus supuestos.
 5. El punto de partida del empleo: pico 4T23 y caída desde ahí, con la serie OEDE y SIPA mezcladas donde corresponde.
 6. Cualquier frase de encuadre que suene a conclusión no sostenida. El pedido original fue «sin conclusiones boludas»: listar, no cerrar.
 
 ## Para continuar (si el rol es tomar el trabajo)
 
-- Fecha por aviso en `cluster.html`: la tabla no dice cuándo se publicó cada aviso; los datos están en `avisos-tech-cordoba.csv` con fecha.
-- Origen del «33%» que circuló en el estudio y no aparece en ningún HTML. Revisar `datos/estudio.json` y los CSV.
+- Fecha por aviso en `cluster.html`: ya está, tomada de `avisos-tech-cordoba.csv`.
+- El «33%» se reconstruye como 11/33 en `datos/estudio.json`. Queda anotado; no es titular.
 - Los 54 fundadores sin trayectoria anterior documentada. Requiere sesión de LinkedIn o relevamiento manual.
 - Empleo por empresa: el Monitor 2026 da agregados y rangos; no hay dotación por empresa.
 - Una placa con los 11 inversores mencionados en las listas: quedó como decisión pendiente.
-- Los 63 fundadores son los de las listas del foro; si se consigue trayectoria, se suman a la tabla.
+- Los fundadores confirmados de las listas del foro son 34; si se consigue trayectoria o cargo, se revisan los 28 dudosos.
 
 ## Cómo contribuir sin la máquina
 
